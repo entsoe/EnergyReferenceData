@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/DC-Espheim-Svedala_VF-EQ> a provcim:Model ;
+    dcterms:description "DC-Espheim-Svedala Verification results for Core Equipment (EQ) for the Frame DC-Espheim-Svedala-Transmission."@en ;
+    dcterms:identifier "60ff9e63-d3fd-4843-8506-6d1e815d66a3" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/DC-Espheim-Svedala-Transmission> ;
+    skos:prefLabel "DC-Espheim-Svedala_Verification-EquipmentCore."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/DCSO-Espheim-Svedala> .
+

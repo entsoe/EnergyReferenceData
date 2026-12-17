@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/SR-EQBD> a provcim:Modeling ;
+    dcterms:description "Structural model data complying to Equipment Boundary (EQBD) profile."@en ;
+    dcterms:identifier "e0a04325-63b8-4fff-8ba9-cbc69562550e" ;
+    skos:notation "SR-EQBD" ;
+    skos:prefLabel "Structural Representation - Equipment Boundary"@en .
+

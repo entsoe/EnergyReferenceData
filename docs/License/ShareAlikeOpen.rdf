@@ -1,0 +1,8 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <dcterms:LicenseDocument rdf:about="https://energy.referencedata.eu/License/ShareAlikeOpen">
+    <skos:definition xml:lang="en">Dataset may be used and redistributed, including commercially, but derivative works must be licensed under the same terms.</skos:definition>
+    <skos:exactMatch rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/"/>
+    <skos:prefLabel xml:lang="en">Open - Share Alike</skos:prefLabel>
+    <dcterms:source rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/"/>
+  </dcterms:LicenseDocument>
+</rdf:RDF>

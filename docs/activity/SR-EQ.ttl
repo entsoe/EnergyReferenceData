@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/SR-EQ> a provcim:Modeling ;
+    dcterms:description "Structural model data complying to Core Equipment (EQ) profile."@en ;
+    dcterms:identifier "fc47623a-ddc3-4dec-80cc-bef95f5044a4" ;
+    skos:notation "SR-EQ" ;
+    skos:prefLabel "Structural Representation - Core Equipment"@en .
+

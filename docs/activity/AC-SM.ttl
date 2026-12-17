@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/AC-SM> a provcim:Modeling ;
+    dcterms:description "Analytical results complying to Sensitivity Matrix (SM) profile."@en ;
+    dcterms:identifier "3a2f5ec8-2959-400c-8148-da11accb208a" ;
+    skos:notation "AC-SM" ;
+    skos:prefLabel "Analytical Computation - Sensitivity Matrix"@en .
+

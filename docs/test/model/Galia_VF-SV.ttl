@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/Galia_VF-SV> a provcim:Model ;
+    dcterms:description "TSO-Galia Verification results for State Variables (SV) for the Frame Galia-Transmission."@en ;
+    dcterms:identifier "774534a6-c9fc-420d-bb35-a3470d5a5d44" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/Galia-Transmission> ;
+    skos:prefLabel "Galia_Verification-StateVariables."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/TSO-Galia> .
+

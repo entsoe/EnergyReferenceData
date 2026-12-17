@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/SR-MCE> a provcim:Modeling ;
+    dcterms:description "Structural model data complying to Market Congestion Entities (MCE) profile."@en ;
+    dcterms:identifier "808f0950-d690-401e-bad4-c9e75fc09dd9" ;
+    skos:notation "SR-MCE" ;
+    skos:prefLabel "Structural Representation - Market Congestion Entities"@en .
+

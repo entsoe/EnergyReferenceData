@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/VF-DL> a provcim:Assessment ;
+    dcterms:description "Verification results for Diagram Layout (DL)."@en ;
+    dcterms:identifier "0292eada-2133-4afc-93c8-3ebf8f7b35f4" ;
+    skos:notation "VF-DL" ;
+    skos:prefLabel "Verification - Diagram Layout"@en .
+

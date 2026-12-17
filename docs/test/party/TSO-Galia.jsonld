@@ -1,0 +1,29 @@
+{
+    "@id": "https://energy.referencedata.eu/test/party/TSO-Galia",
+    "@type": [
+        "http://www.w3.org/ns/prov#Agent",
+        "https://cim4.eu/ns/nc#TransmissionSystemOperator"
+    ],
+    "https://cim.ucaiug.io/ns#IdentifiedObject.description": "Transmission System Operator (TSO) post and function performed by Galia",
+    "https://cim.ucaiug.io/ns#IdentifiedObject.mRID": "2ec42376-eee2-4ab9-b79a-165e1df2a185",
+    "https://cim.ucaiug.io/ns#IdentifiedObject.name": "TSO-Galia",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Recognized party acting as the transmission system operator for Galia."
+    },
+    "http://purl.org/dc/terms/identifier": "2ec42376-eee2-4ab9-b79a-165e1df2a185",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "TSO-Galia"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@nc": "https://cim4.eu/ns/nc#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@cim": "https://cim.ucaiug.io/ns#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

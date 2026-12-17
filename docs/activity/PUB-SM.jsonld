@@ -1,0 +1,23 @@
+{
+    "@id": "https://energy.referencedata.eu/activity/PUB-SM",
+    "@type": "https://cim4.eu/ns/provcim#Transaction",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Published authoritative data complying to Sensitivity Matrix (SM) profile."
+    },
+    "http://purl.org/dc/terms/identifier": "51f06006-8b2d-4d7d-a8ff-d38bbdb2d372",
+    "http://www.w3.org/2004/02/skos/core#notation": "PUB-SM",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Publication - Sensitivity Matrix"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@dcat": "http://www.w3.org/ns/dcat#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    }
+}

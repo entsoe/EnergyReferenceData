@@ -1,0 +1,29 @@
+{
+    "@id": "https://energy.referencedata.eu/Confidentiality/Sensitive",
+    "@type": "http://purl.org/dc/terms/RightsStatement",
+    "http://www.w3.org/2004/02/skos/core#definition": {
+        "@language": "en",
+        "@value": "Dataset contains sensitive information and shall be protected against unauthorised access, disclosure, or redistribution."
+    },
+    "http://www.w3.org/2004/02/skos/core#exactMatch": {
+        "@id": "http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC"
+    },
+    "http://purl.org/dc/terms/identifier": "c28079e4-02ba-4a08-9093-8247ebe57f21",
+    "http://www.w3.org/2004/02/skos/core#notation": "SENSITIVE",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Sensitive"
+    },
+    "http://www.w3.org/2002/07/owl#sameAs": {
+        "@id": "http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@owl": "http://www.w3.org/2002/07/owl#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

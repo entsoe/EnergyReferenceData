@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/Belgovia_SR-RA> a provcim:Model ;
+    dcterms:description "TSO-Belgovia Structural model data complying to Remedial Action (RA) for the Frame Belgovia-Transmission."@en ;
+    dcterms:identifier "1f330021-560f-45f4-83a0-dbdb3f8aa302" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/Belgovia-Transmission> ;
+    skos:prefLabel "Belgovia_StructuralRepresentation-RemedialAction."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/TSO-Belgovia> .
+

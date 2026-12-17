@@ -1,0 +1,23 @@
+{
+    "@id": "https://energy.referencedata.eu/activity/PUB-SR",
+    "@type": "https://cim4.eu/ns/provcim#Transaction",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Published authoritative data complying to Simulation Results (SR) profile."
+    },
+    "http://purl.org/dc/terms/identifier": "3622202d-83fa-46f4-a39d-2fc264f50a27",
+    "http://www.w3.org/2004/02/skos/core#notation": "PUB-SR",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Publication - Simulation Results"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@dcat": "http://www.w3.org/ns/dcat#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    }
+}

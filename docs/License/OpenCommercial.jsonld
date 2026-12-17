@@ -1,0 +1,32 @@
+{
+    "@id": "https://energy.referencedata.eu/License/OpenCommercial",
+    "@type": "http://purl.org/dc/terms/LicenseDocument",
+    "http://www.w3.org/2004/02/skos/core#definition": {
+        "@language": "en",
+        "@value": "Dataset may be published, copied, used, transformed, and incorporated into other datasets, including for commercial purposes."
+    },
+    "http://www.w3.org/2004/02/skos/core#notation": "OPEN-COMMERCIAL",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Open - Commercial Use Allowed"
+    },
+    "http://www.w3.org/2002/07/owl#sameAs": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "http://www.w3.org/2004/02/skos/core#scopeNote": {
+        "@language": "en",
+        "@value": "This concept is intended for datasets that are openly reusable, including in commercial products and services. Attribution obligations may still apply through the underlying legal license."
+    },
+    "http://purl.org/dc/terms/source": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@owl": "http://www.w3.org/2002/07/owl#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

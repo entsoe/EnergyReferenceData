@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/PUB-RAS> a provcim:Transaction ;
+    dcterms:description "Published authoritative data complying to Remedial Action Schedule (RAS) profile."@en ;
+    dcterms:identifier "fdbe781a-7831-478a-a4e4-b5df9c564738" ;
+    skos:notation "PUB-RAS" ;
+    skos:prefLabel "Publication - Remedial Action Schedule"@en .
+

@@ -1,0 +1,23 @@
+{
+    "@id": "https://energy.referencedata.eu/activity/VF-PR",
+    "@type": "https://cim4.eu/ns/provcim#Assessment",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Verification results for Provenance (PR)."
+    },
+    "http://purl.org/dc/terms/identifier": "da1fdf48-ea37-424f-b8f5-bd5c92e790f3",
+    "http://www.w3.org/2004/02/skos/core#notation": "VF-PR",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Verification - Provenance"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@dcat": "http://www.w3.org/ns/dcat#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    }
+}

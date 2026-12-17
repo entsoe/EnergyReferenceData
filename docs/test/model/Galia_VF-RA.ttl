@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/Galia_VF-RA> a provcim:Model ;
+    dcterms:description "TSO-Galia Verification results for Remedial Action (RA) for the Frame Galia-Transmission."@en ;
+    dcterms:identifier "595285a5-6d7a-4801-a54b-d62513bf5d49" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/Galia-Transmission> ;
+    skos:prefLabel "Galia_Verification-RemedialAction."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/TSO-Galia> .
+

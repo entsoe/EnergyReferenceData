@@ -1,0 +1,8 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <provcim:Assessment rdf:about="https://energy.referencedata.eu/activity/VF-AE">
+    <dcterms:description xml:lang="en">Verification results for Assessed Element (AE).</dcterms:description>
+    <dcterms:identifier>e69e3af0-1a7a-4dc1-a7e6-c2ab52a5858e</dcterms:identifier>
+    <skos:notation>VF-AE</skos:notation>
+    <skos:prefLabel xml:lang="en">Verification - Assessed Element</skos:prefLabel>
+  </provcim:Assessment>
+</rdf:RDF>

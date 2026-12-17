@@ -1,0 +1,12 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <dcterms:RightsStatement rdf:about="https://energy.referencedata.eu/Confidentiality/SensitivePersonal">
+    <dcat:applicableLegislation rdf:resource="http://data.europa.eu/eli/reg/2016/679/oj"/>
+    <skos:broadMatch rdf:resource="http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC"/>
+    <skos:definition xml:lang="en">Dataset contains personal data, including special categories of personal data, and shall be processed in accordance with Regulation (EU) 2016/679 (GDPR), including strict controls on access, processing, disclosure, and retention.</skos:definition>
+    <dcterms:identifier>ec8c443e-edab-4256-80b2-4a7824f754ab</dcterms:identifier>
+    <dcterms:isPartOf rdf:resource="https://energy.referencedata.eu/Confidentiality/Sensitive"/>
+    <skos:notation>SENSITIVE_PERSONAL_DATA</skos:notation>
+    <skos:prefLabel xml:lang="en">Sensitive Personal Data</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Includes special categories of personal data as defined in Article 9 of Regulation (EU) 2016/679 (GDPR).</skos:scopeNote>
+  </dcterms:RightsStatement>
+</rdf:RDF>

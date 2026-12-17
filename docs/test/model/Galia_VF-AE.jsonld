@@ -1,0 +1,28 @@
+{
+    "@id": "https://energy.referencedata.eu/test/model/Galia_VF-AE",
+    "@type": "https://cim4.eu/ns/provcim#Model",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "TSO-Galia Verification results for Assessed Element (AE) for the Frame Galia-Transmission."
+    },
+    "http://purl.org/dc/terms/identifier": "8f01a53e-2c4b-454d-9753-0d198840a85a",
+    "https://cim4.eu/ns/provcim#modelAuthority": {
+        "@id": "https://energy.referencedata.eu/test/party/TSO-Galia"
+    },
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Galia_Verification-AssessedElement."
+    },
+    "http://purl.org/dc/terms/spatial": {
+        "@id": "https://energy.referencedata.eu/test/frame/Galia-Transmission"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/SD-SHS> a provcim:Modeling ;
+    dcterms:description "Planned schedule data complying to Steady State Hypothesis Schedule (SHS) profile."@en ;
+    dcterms:identifier "62b9f879-0c5f-49b9-b5b7-d94202b3506d" ;
+    skos:notation "SD-SHS" ;
+    skos:prefLabel "Schedule Definition - Steady State Hypothesis Schedule"@en .
+

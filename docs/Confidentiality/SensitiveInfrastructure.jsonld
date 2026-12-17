@@ -1,0 +1,43 @@
+{
+    "@id": "https://energy.referencedata.eu/Confidentiality/SensitiveInfrastructure",
+    "@type": "http://purl.org/dc/terms/RightsStatement",
+    "http://www.w3.org/ns/dcat#applicableLegislation": [
+        {
+            "@id": "http://data.europa.eu/eli/dir/2022/2557/oj"
+        },
+        {
+            "@id": "http://data.europa.eu/eli/dir/2022/2555/oj"
+        },
+        {
+            "@id": "https://lovdata.no/dokument/NL/lov/2018-06-01-24"
+        }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": {
+        "@id": "http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC"
+    },
+    "http://www.w3.org/2004/02/skos/core#broader": {
+        "@id": "https://energy.referencedata.eu/Confidentiality/Sensitive"
+    },
+    "http://www.w3.org/2004/02/skos/core#definition": {
+        "@language": "en",
+        "@value": "Dataset contains information about critical or sensitive infrastructure and shall be protected against unauthorised access, disclosure, or redistribution."
+    },
+    "http://purl.org/dc/terms/identifier": "251e7f88-dbd3-48e0-aea6-669f8cd67e8c",
+    "http://purl.org/dc/terms/isPartOf": {
+        "@id": "https://energy.referencedata.eu/Confidentiality/Sensitive"
+    },
+    "http://www.w3.org/2004/02/skos/core#notation": "SENSITIVE_INFRASTRUCTURE",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Sensitive Infrastructure Data"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@owl": "http://www.w3.org/2002/07/owl#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

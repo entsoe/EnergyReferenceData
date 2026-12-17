@@ -1,0 +1,27 @@
+{
+    "@id": "https://energy.referencedata.eu/License/PublicDomain",
+    "@type": "http://purl.org/dc/terms/LicenseDocument",
+    "http://www.w3.org/2004/02/skos/core#definition": {
+        "@language": "en",
+        "@value": "Dataset is dedicated to the public domain and may be used without any restrictions, including without attribution."
+    },
+    "http://www.w3.org/2004/02/skos/core#exactMatch": {
+        "@id": "https://opendatacommons.org/licenses/pddl/1-0/"
+    },
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Public Domain (No Restrictions)"
+    },
+    "http://purl.org/dc/terms/source": {
+        "@id": "https://opendatacommons.org/licenses/pddl/1-0/"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@owl": "http://www.w3.org/2002/07/owl#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

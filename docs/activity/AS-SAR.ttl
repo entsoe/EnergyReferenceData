@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/AS-SAR> a provcim:Assessment ;
+    dcterms:description "Assessment results complying to Security Analysis Results (SAR) profile."@en ;
+    dcterms:identifier "c8891baa-f684-4979-b8cb-63caad80a009" ;
+    skos:notation "AS-SAR" ;
+    skos:prefLabel "Assessment - Security Analysis Results"@en .
+

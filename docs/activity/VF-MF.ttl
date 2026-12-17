@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/VF-MF> a provcim:Assessment ;
+    dcterms:description "Verification results for Manifest (MF)."@en ;
+    dcterms:identifier "95c6e31a-c627-4768-832e-8a73dab21773" ;
+    skos:notation "VF-MF" ;
+    skos:prefLabel "Verification - Manifest"@en .
+

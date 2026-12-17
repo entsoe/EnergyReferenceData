@@ -1,0 +1,23 @@
+{
+    "@id": "https://energy.referencedata.eu/activity/AD-MCI",
+    "@type": "https://cim4.eu/ns/provcim#Modeling",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Assumed operating conditions complying to Market Congestion Instruction (MCI) profile."
+    },
+    "http://purl.org/dc/terms/identifier": "e2f18b95-ff0b-4683-825e-b316cb5c6b5f",
+    "http://www.w3.org/2004/02/skos/core#notation": "AD-MCI",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Assumption Definition - Market Congestion Instruction"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@dcat": "http://www.w3.org/ns/dcat#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    }
+}

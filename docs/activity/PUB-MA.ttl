@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/PUB-MA> a provcim:Transaction ;
+    dcterms:description "Published authoritative data complying to Monitoring Area (MA) profile."@en ;
+    dcterms:identifier "bffc3eb1-8631-498c-9487-5dcdbf57c98b" ;
+    skos:notation "PUB-MA" ;
+    skos:prefLabel "Publication - Monitoring Area"@en .
+

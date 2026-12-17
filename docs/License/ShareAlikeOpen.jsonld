@@ -1,0 +1,27 @@
+{
+    "@id": "https://energy.referencedata.eu/License/ShareAlikeOpen",
+    "@type": "http://purl.org/dc/terms/LicenseDocument",
+    "http://www.w3.org/2004/02/skos/core#definition": {
+        "@language": "en",
+        "@value": "Dataset may be used and redistributed, including commercially, but derivative works must be licensed under the same terms."
+    },
+    "http://www.w3.org/2004/02/skos/core#exactMatch": {
+        "@id": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Open - Share Alike"
+    },
+    "http://purl.org/dc/terms/source": {
+        "@id": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@owl": "http://www.w3.org/2002/07/owl#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

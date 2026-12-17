@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/VF-RA> a provcim:Assessment ;
+    dcterms:description "Verification results for Remedial Action (RA)."@en ;
+    dcterms:identifier "d664540d-c75a-40df-9bb3-2c7a8cc773d5" ;
+    skos:notation "VF-RA" ;
+    skos:prefLabel "Verification - Remedial Action"@en .
+

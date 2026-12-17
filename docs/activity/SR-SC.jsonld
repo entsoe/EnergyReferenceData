@@ -1,0 +1,23 @@
+{
+    "@id": "https://energy.referencedata.eu/activity/SR-SC",
+    "@type": "https://cim4.eu/ns/provcim#Modeling",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Structural model data complying to Equipment Short Circuit (SC) profile."
+    },
+    "http://purl.org/dc/terms/identifier": "36b9f516-a58f-4016-8918-5b6dcaaecc9e",
+    "http://www.w3.org/2004/02/skos/core#notation": "SR-SC",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Structural Representation - Equipment Short Circuit"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@dcat": "http://www.w3.org/ns/dcat#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    }
+}

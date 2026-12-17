@@ -1,0 +1,33 @@
+{
+    "@id": "https://energy.referencedata.eu/test/frame/Espheim-Portheim-Transmission",
+    "@type": "https://cim4.eu/ns/provcim#BoundaryFrame",
+    "https://cim4.eu/ns/provcim#connectsFrame": [
+        {
+            "@id": "https://energy.referencedata.eu/test/frame/Espheim-Transmission"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/frame/Portheim-Transmission"
+        }
+    ],
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Recognized boundary frame as dcterms:spatial between Espeheim and Portheim Transmission grid that a provcim:Model can fit into."
+    },
+    "http://purl.org/dc/terms/identifier": "d1fdeb95-df48-47d9-ae1b-1a733b6d44b1",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Espheim-Portheim-Transmission"
+    },
+    "@context": {
+        "@qudt": "http://qudt.org/schema/qudt/",
+        "@unit": "http://qudt.org/vocab/unit/",
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@geo": "http://www.opengis.net/ont/geosparql#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

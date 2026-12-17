@@ -1,0 +1,28 @@
+{
+    "@id": "https://energy.referencedata.eu/test/model/Portheim_VF-SV",
+    "@type": "https://cim4.eu/ns/provcim#Model",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "TSO-Portheim Verification results for State Variables (SV) for the Frame Portheim-Transmission."
+    },
+    "http://purl.org/dc/terms/identifier": "fd21bf3a-8f94-459d-b6b2-a8aa04369db9",
+    "https://cim4.eu/ns/provcim#modelAuthority": {
+        "@id": "https://energy.referencedata.eu/test/party/TSO-Portheim"
+    },
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Portheim_Verification-StateVariables."
+    },
+    "http://purl.org/dc/terms/spatial": {
+        "@id": "https://energy.referencedata.eu/test/frame/Portheim-Transmission"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

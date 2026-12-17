@@ -1,0 +1,29 @@
+{
+    "@id": "https://energy.referencedata.eu/test/party/TSO-Svedala",
+    "@type": [
+        "http://www.w3.org/ns/prov#Agent",
+        "https://cim4.eu/ns/nc#TransmissionSystemOperator"
+    ],
+    "https://cim.ucaiug.io/ns#IdentifiedObject.description": "Transmission System Operator (TSO) post and function performed by Svedala",
+    "https://cim.ucaiug.io/ns#IdentifiedObject.mRID": "b9fbb881-573b-4e98-9b7b-31f00a45ebe0",
+    "https://cim.ucaiug.io/ns#IdentifiedObject.name": "TSO-Svedala",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Recognized party acting as the transmission system operator for Svedala."
+    },
+    "http://purl.org/dc/terms/identifier": "b9fbb881-573b-4e98-9b7b-31f00a45ebe0",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "TSO-Svedala"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@nc": "https://cim4.eu/ns/nc#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@cim": "https://cim.ucaiug.io/ns#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

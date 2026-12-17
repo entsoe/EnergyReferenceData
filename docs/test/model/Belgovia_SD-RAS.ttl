@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/Belgovia_SD-RAS> a provcim:Model ;
+    dcterms:description "TSO-Belgovia Planned schedule data complying to Remedial Action Schedule (RAS) for the Frame Belgovia-Transmission."@en ;
+    dcterms:identifier "96d9d42a-a8ae-4785-8145-a40dba3da9ca" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/Belgovia-Transmission> ;
+    skos:prefLabel "Belgovia_ScheduleDefinition-RemedialActionSchedule."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/TSO-Belgovia> .
+

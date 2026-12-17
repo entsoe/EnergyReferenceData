@@ -1,0 +1,41 @@
+{
+    "@id": "https://energy.referencedata.eu/Confidentiality/MarketSensitive",
+    "@type": "http://purl.org/dc/terms/RightsStatement",
+    "http://www.w3.org/ns/dcat#applicableLegislation": [
+        {
+            "@id": "http://data.europa.eu/eli/reg/2013/543/oj"
+        },
+        {
+            "@id": "http://data.europa.eu/eli/reg/2011/1227/oj"
+        }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": {
+        "@id": "http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC"
+    },
+    "http://www.w3.org/2004/02/skos/core#definition": {
+        "@language": "en",
+        "@value": "Dataset contains commercially or regulatorily sensitive market information, including information that may influence competition, market behaviour, trading positions, prices, or transparency obligations if disclosed inappropriately."
+    },
+    "http://purl.org/dc/terms/identifier": "4cd9b326-1275-4da7-9724-28c5e1deeb87",
+    "http://purl.org/dc/terms/isPartOf": {
+        "@id": "https://energy.referencedata.eu/Confidentiality/Sensitive"
+    },
+    "http://www.w3.org/2004/02/skos/core#notation": "MARKET_SENSITIVE",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Market Sensitive Data"
+    },
+    "http://www.w3.org/2004/02/skos/core#scopeNote": {
+        "@language": "en",
+        "@value": "Includes inside information as defined in REMIT. Some data may be confidential prior to publication but become mandatory public under transparency obligations."
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@owl": "http://www.w3.org/2002/07/owl#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

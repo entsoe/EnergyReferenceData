@@ -1,0 +1,22 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/FrameScheme/NCP/1.0#collection_ncp_frame> a prov:Collection ;
+    dcterms:identifier "b0c0950a-2dcf-44f6-8a82-d47305b9987e" ;
+    skos:prefLabel "Collection of recognized frames identities for NCP."@en ;
+    prov:hadMember <https://energy.referencedata.eu/test/frame/Belgovia-Transmission>,
+        <https://energy.referencedata.eu/test/frame/Britheim-Transmission>,
+        <https://energy.referencedata.eu/test/frame/DC-Espheim-Svedala-Transmission>,
+        <https://energy.referencedata.eu/test/frame/DC-Nordheim-Galia-Transmission>,
+        <https://energy.referencedata.eu/test/frame/Espheim-DC-Espheim-Svedala-Transmission>,
+        <https://energy.referencedata.eu/test/frame/Espheim-Portheim-Transmission>,
+        <https://energy.referencedata.eu/test/frame/Espheim-Transmission>,
+        <https://energy.referencedata.eu/test/frame/Galia-DC-Nordheim-Galia-Transmission>,
+        <https://energy.referencedata.eu/test/frame/Galia-Transmission>,
+        <https://energy.referencedata.eu/test/frame/Nordheim-DC-Nordheim-Galia-Transmission>,
+        <https://energy.referencedata.eu/test/frame/Nordheim-Transmission>,
+        <https://energy.referencedata.eu/test/frame/Portheim-Transmission>,
+        <https://energy.referencedata.eu/test/frame/Svedala-DC-Espheim-Svedala-Transmission>,
+        <https://energy.referencedata.eu/test/frame/Svedala-Transmission> .
+

@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/PUB-IAM> a provcim:Transaction ;
+    dcterms:description "Published authoritative data complying to Impact Assessment Matrix (IAM) profile."@en ;
+    dcterms:identifier "6aee35c0-8d3c-48e6-b278-97cab5e35aa5" ;
+    skos:notation "PUB-IAM" ;
+    skos:prefLabel "Publication - Impact Assessment Matrix"@en .
+

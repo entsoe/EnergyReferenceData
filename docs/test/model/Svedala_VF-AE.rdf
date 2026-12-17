@@ -1,0 +1,9 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <provcim:Model rdf:about="https://energy.referencedata.eu/test/model/Svedala_VF-AE">
+    <dcterms:description xml:lang="en">TSO-Svedala Verification results for Assessed Element (AE) for the Frame Svedala-Transmission.</dcterms:description>
+    <dcterms:identifier>a0cfb8b0-74cf-4d89-8c8d-4b2f6f528fc1</dcterms:identifier>
+    <provcim:modelAuthority rdf:resource="https://energy.referencedata.eu/test/party/TSO-Svedala"/>
+    <skos:prefLabel xml:lang="en">Svedala_Verification-AssessedElement.</skos:prefLabel>
+    <dcterms:spatial rdf:resource="https://energy.referencedata.eu/test/frame/Svedala-Transmission"/>
+  </provcim:Model>
+</rdf:RDF>

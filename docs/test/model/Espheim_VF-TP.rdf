@@ -1,0 +1,9 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <provcim:Model rdf:about="https://energy.referencedata.eu/test/model/Espheim_VF-TP">
+    <dcterms:description xml:lang="en">TSO-Espheim Verification results for Topology (TP) for the Frame Espheim-Transmission.</dcterms:description>
+    <dcterms:identifier>f1a7921c-ff76-4a1a-b582-fdb750d7820e</dcterms:identifier>
+    <provcim:modelAuthority rdf:resource="https://energy.referencedata.eu/test/party/TSO-Espheim"/>
+    <skos:prefLabel xml:lang="en">Espheim_Verification-Topology.</skos:prefLabel>
+    <dcterms:spatial rdf:resource="https://energy.referencedata.eu/test/frame/Espheim-Transmission"/>
+  </provcim:Model>
+</rdf:RDF>

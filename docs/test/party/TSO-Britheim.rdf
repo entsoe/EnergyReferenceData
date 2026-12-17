@@ -1,0 +1,11 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:nc="https://cim4.eu/ns/nc#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:cim="https://cim.ucaiug.io/ns#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <prov:Agent rdf:about="https://energy.referencedata.eu/test/party/TSO-Britheim">
+    <cim:IdentifiedObject.description>Transmission System Operator (TSO) post and function performed by Britheim</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.mRID>6ec5a811-870d-4d0c-bc3c-a30bf2e90c36</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>TSO-Britheim</cim:IdentifiedObject.name>
+    <dcterms:description xml:lang="en">Recognized party acting as the transmission system operator for Britheim.</dcterms:description>
+    <dcterms:identifier>6ec5a811-870d-4d0c-bc3c-a30bf2e90c36</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">TSO-Britheim</skos:prefLabel>
+    <rdf:type rdf:resource="https://cim4.eu/ns/nc#TransmissionSystemOperator"/>
+  </prov:Agent>
+</rdf:RDF>

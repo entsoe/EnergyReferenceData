@@ -1,0 +1,9 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <provcim:Model rdf:about="https://energy.referencedata.eu/test/model/Galia_AC-SV">
+    <dcterms:description xml:lang="en">TSO-Galia Analytical results complying to State Variables (SV) for the Frame Galia-Transmission.</dcterms:description>
+    <dcterms:identifier>a64d9f09-b6af-4ffc-bdf9-c09f40f68536</dcterms:identifier>
+    <provcim:modelAuthority rdf:resource="https://energy.referencedata.eu/test/party/TSO-Galia"/>
+    <skos:prefLabel xml:lang="en">Galia_AnalyticalComputation-StateVariables.</skos:prefLabel>
+    <dcterms:spatial rdf:resource="https://energy.referencedata.eu/test/frame/Galia-Transmission"/>
+  </provcim:Model>
+</rdf:RDF>

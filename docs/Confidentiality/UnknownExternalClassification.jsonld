@@ -1,0 +1,27 @@
+{
+    "@id": "https://energy.referencedata.eu/Confidentiality/UnknownExternalClassification",
+    "@type": "http://purl.org/dc/terms/RightsStatement",
+    "http://www.w3.org/2004/02/skos/core#definition": {
+        "@language": "en",
+        "@value": "The dataset is owned or originated by another organisation, and no confidentiality classification is available to the publishing or cataloguing party. The applicable access rights are therefore not known."
+    },
+    "http://purl.org/dc/terms/identifier": "51378918-8ef6-4cce-9711-4af4539f1ef5",
+    "http://www.w3.org/2004/02/skos/core#notation": "UNKNOWN_EXTERNAL_CLASSIFICATION",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Unknown External Classification"
+    },
+    "http://www.w3.org/2004/02/skos/core#scopeNote": {
+        "@language": "en",
+        "@value": "This value records lack of known classification because responsibility lies with another organisation. It should not be interpreted as permission to disclose the dataset."
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@owl": "http://www.w3.org/2002/07/owl#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

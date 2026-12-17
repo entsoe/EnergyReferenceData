@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/VF-SC> a provcim:Assessment ;
+    dcterms:description "Verification results for Equipment Short Circuit (SC)."@en ;
+    dcterms:identifier "4bbefb52-5883-4173-95cb-5ea91530e85c" ;
+    skos:notation "VF-SC" ;
+    skos:prefLabel "Verification - Equipment Short Circuit"@en .
+

@@ -1,0 +1,9 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <provcim:Model rdf:about="https://energy.referencedata.eu/test/model/Galia_VF-SSH">
+    <dcterms:description xml:lang="en">TSO-Galia Verification results for Steady-State Hypothesis (SSH) for the Frame Galia-Transmission.</dcterms:description>
+    <dcterms:identifier>15650079-2ec2-4b3a-a3b8-b259e60552f5</dcterms:identifier>
+    <provcim:modelAuthority rdf:resource="https://energy.referencedata.eu/test/party/TSO-Galia"/>
+    <skos:prefLabel xml:lang="en">Galia_Verification-SteadyStateHypothesis.</skos:prefLabel>
+    <dcterms:spatial rdf:resource="https://energy.referencedata.eu/test/frame/Galia-Transmission"/>
+  </provcim:Model>
+</rdf:RDF>

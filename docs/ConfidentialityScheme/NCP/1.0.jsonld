@@ -1,0 +1,380 @@
+{
+    "@graph": [
+        {
+            "@id": "https://energy.referencedata.eu/Confidentiality/OPDEConfidential",
+            "@type": "http://purl.org/dc/terms/RightsStatement",
+            "http://www.w3.org/2004/02/skos/core#broadMatch": {
+                "@id": "http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC"
+            },
+            "http://www.w3.org/2004/02/skos/core#definition": {
+                "@language": "en",
+                "@value": "Dataset contains sensitive information and shall be protected against unauthorised access, disclosure, or redistribution."
+            },
+            "http://purl.org/dc/terms/identifier": "4cd9b326-1275-4da7-9724-28c5e1deeb87",
+            "http://purl.org/dc/terms/isPartOf": {
+                "@id": "https://energy.referencedata.eu/Confidentiality/Sensitive"
+            },
+            "http://www.w3.org/2004/02/skos/core#notation": "OPDE_CONFIDENTIAL",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "OPDE Confidential"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/Confidentiality/NCP/1.0#collection_confidentiality",
+            "@type": "http://www.w3.org/ns/prov#Collection",
+            "http://www.w3.org/ns/prov#hadMember": [
+                {
+                    "@id": "https://energy.referencedata.eu/Confidentiality/Public"
+                },
+                {
+                    "@id": "https://energy.referencedata.eu/Confidentiality/SensitiveEnergy"
+                },
+                {
+                    "@id": "https://energy.referencedata.eu/Confidentiality/Unclassified"
+                },
+                {
+                    "@id": "https://energy.referencedata.eu/Confidentiality/MarketSensitive"
+                },
+                {
+                    "@id": "https://energy.referencedata.eu/Confidentiality/OPDEConfidential"
+                },
+                {
+                    "@id": "https://energy.referencedata.eu/Confidentiality/InternalOpen"
+                },
+                {
+                    "@id": "https://energy.referencedata.eu/Confidentiality/Sensitive"
+                },
+                {
+                    "@id": "https://energy.referencedata.eu/Confidentiality/SensitiveInfrastructure"
+                },
+                {
+                    "@id": "https://energy.referencedata.eu/Confidentiality/OPDESecret"
+                },
+                {
+                    "@id": "https://energy.referencedata.eu/Confidentiality/SensitivePersonal"
+                },
+                {
+                    "@id": "https://energy.referencedata.eu/Confidentiality/UnknownExternalClassification"
+                }
+            ],
+            "http://purl.org/dc/terms/identifier": "d0cc62d9-800b-4ba5-b8cb-a95d5c4e0dae",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Collection of confidentiality and access-right statements"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/Confidentiality/SensitivePersonal",
+            "@type": "http://purl.org/dc/terms/RightsStatement",
+            "http://www.w3.org/ns/dcat#applicableLegislation": {
+                "@id": "http://data.europa.eu/eli/reg/2016/679/oj"
+            },
+            "http://www.w3.org/2004/02/skos/core#broadMatch": {
+                "@id": "http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC"
+            },
+            "http://www.w3.org/2004/02/skos/core#definition": {
+                "@language": "en",
+                "@value": "Dataset contains personal data, including special categories of personal data, and shall be processed in accordance with Regulation (EU) 2016/679 (GDPR), including strict controls on access, processing, disclosure, and retention."
+            },
+            "http://purl.org/dc/terms/identifier": "ec8c443e-edab-4256-80b2-4a7824f754ab",
+            "http://purl.org/dc/terms/isPartOf": {
+                "@id": "https://energy.referencedata.eu/Confidentiality/Sensitive"
+            },
+            "http://www.w3.org/2004/02/skos/core#notation": "SENSITIVE_PERSONAL_DATA",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Sensitive Personal Data"
+            },
+            "http://www.w3.org/2004/02/skos/core#scopeNote": {
+                "@language": "en",
+                "@value": "Includes special categories of personal data as defined in Article 9 of Regulation (EU) 2016/679 (GDPR)."
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/Confidentiality/Sensitive",
+            "@type": "http://purl.org/dc/terms/RightsStatement",
+            "http://www.w3.org/2004/02/skos/core#definition": {
+                "@language": "en",
+                "@value": "Dataset contains sensitive information and shall be protected against unauthorised access, disclosure, or redistribution."
+            },
+            "http://www.w3.org/2004/02/skos/core#exactMatch": {
+                "@id": "http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC"
+            },
+            "http://purl.org/dc/terms/identifier": "c28079e4-02ba-4a08-9093-8247ebe57f21",
+            "http://www.w3.org/2004/02/skos/core#notation": "SENSITIVE",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Sensitive"
+            },
+            "http://www.w3.org/2002/07/owl#sameAs": {
+                "@id": "http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/Confidentiality/InternalOpen",
+            "@type": "http://purl.org/dc/terms/RightsStatement",
+            "http://www.w3.org/2004/02/skos/core#definition": {
+                "@language": "en",
+                "@value": "Dataset is open for use within the organisation that has published it. It may be shared and reused internally without confidentiality restriction inside that organisation, but it is not public and shall not be disclosed externally unless explicitly permitted."
+            },
+            "http://www.w3.org/2004/02/skos/core#exactMatch": {
+                "@id": "http://publications.europa.eu/resource/authority/access-right/RESTRICTED"
+            },
+            "http://purl.org/dc/terms/identifier": "0080531c-fa18-4d51-8832-4bcbced77c90",
+            "http://www.w3.org/2004/02/skos/core#notation": "INTERNAL_OPEN",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Internal Open"
+            },
+            "http://www.w3.org/2002/07/owl#sameAs": {
+                "@id": "http://publications.europa.eu/resource/authority/access-right/RESTRICTED"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/Confidentiality/OPDESecret",
+            "@type": "http://purl.org/dc/terms/RightsStatement",
+            "http://www.w3.org/2004/02/skos/core#broadMatch": {
+                "@id": "http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC"
+            },
+            "http://www.w3.org/2004/02/skos/core#broader": {
+                "@id": "https://energy.referencedata.eu/Confidentiality/OPDEConfidential"
+            },
+            "http://www.w3.org/2004/02/skos/core#definition": {
+                "@language": "en",
+                "@value": "Dataset contains sensitive information and shall be protected against unauthorised access, disclosure, or redistribution."
+            },
+            "http://purl.org/dc/terms/identifier": "ec8c443e-edab-4256-80b2-4a7824f754ab",
+            "http://purl.org/dc/terms/isPartOf": {
+                "@id": "https://energy.referencedata.eu/Confidentiality/Sensitive"
+            },
+            "http://www.w3.org/2004/02/skos/core#notation": "OPDE_SECRET",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "OPDE Secret"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/Confidentiality/SensitiveEnergy",
+            "@type": "http://purl.org/dc/terms/RightsStatement",
+            "http://www.w3.org/ns/dcat#applicableLegislation": [
+                {
+                    "@id": "https://lovdata.no/dokument/SF/forskrift/2002-05-07-448"
+                },
+                {
+                    "@id": "http://data.europa.eu/eli/dir/2022/2555/oj"
+                },
+                {
+                    "@id": "https://lovdata.no/dokument/SF/forskrift/2012-12-07-1157"
+                },
+                {
+                    "@id": "https://lovdata.no/dokument/NL/lov/2018-06-01-24"
+                },
+                {
+                    "@id": "https://lovdata.no/dokument/NL/lov/1990-06-29-50"
+                }
+            ],
+            "http://www.w3.org/2004/02/skos/core#broadMatch": {
+                "@id": "http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC"
+            },
+            "http://www.w3.org/2004/02/skos/core#broader": {
+                "@id": "https://energy.referencedata.eu/Confidentiality/SensitiveInfrastructure"
+            },
+            "http://www.w3.org/2004/02/skos/core#definition": {
+                "@language": "en",
+                "@value": "Dataset contains concrete and detailed information about the energy system that can be exploited to damage the power system or weaken the ability to handle extraordinary situations, in accordance with the European or National regulation."
+            },
+            "http://purl.org/dc/terms/identifier": "7be116e1-a70f-40b5-922e-25a53f0449dd",
+            "http://purl.org/dc/terms/isPartOf": {
+                "@id": "https://energy.referencedata.eu/Confidentiality/SensitiveInfrastructure"
+            },
+            "http://www.w3.org/2004/02/skos/core#notation": "SENSITIVE_ENERGY",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Sensitive Energy Infrastructure Data"
+            },
+            "http://www.w3.org/2004/02/skos/core#scopeNote": {
+                "@language": "en",
+                "@value": "Includes operational and planning data whose disclosure could impact power system security, system balance, or security of supply."
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/Confidentiality/Public",
+            "@type": "http://purl.org/dc/terms/RightsStatement",
+            "http://www.w3.org/2004/02/skos/core#definition": {
+                "@language": "en",
+                "@value": "Dataset is publicly accessible and may be made available without confidentiality restriction, subject to the applicable license and any other legal obligations."
+            },
+            "http://www.w3.org/2004/02/skos/core#exactMatch": {
+                "@id": "http://publications.europa.eu/resource/authority/access-right/PUBLIC"
+            },
+            "http://purl.org/dc/terms/identifier": "91797843-ebb8-4f55-9b76-243e53f49092",
+            "http://www.w3.org/2004/02/skos/core#notation": "PUBLIC",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Public"
+            },
+            "http://www.w3.org/2002/07/owl#sameAs": {
+                "@id": "http://publications.europa.eu/resource/authority/access-right/PUBLIC"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/Confidentiality/Unclassified",
+            "@type": "http://purl.org/dc/terms/RightsStatement",
+            "http://www.w3.org/2004/02/skos/core#definition": {
+                "@language": "en",
+                "@value": "No confidentiality classification has been assigned to the dataset."
+            },
+            "http://purl.org/dc/terms/identifier": "ef58471e-08a0-4c8b-b488-3e5ef4a21422",
+            "http://www.w3.org/2004/02/skos/core#notation": "UNCLASSIFIED",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Unclassified"
+            },
+            "http://www.w3.org/2004/02/skos/core#scopeNote": {
+                "@language": "en",
+                "@value": "This value records that classification has not been performed. It does not by itself imply public, restricted, or non-public access."
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/Confidentiality/MarketSensitive",
+            "@type": "http://purl.org/dc/terms/RightsStatement",
+            "http://www.w3.org/ns/dcat#applicableLegislation": [
+                {
+                    "@id": "http://data.europa.eu/eli/reg/2013/543/oj"
+                },
+                {
+                    "@id": "http://data.europa.eu/eli/reg/2011/1227/oj"
+                }
+            ],
+            "http://www.w3.org/2004/02/skos/core#broadMatch": {
+                "@id": "http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC"
+            },
+            "http://www.w3.org/2004/02/skos/core#definition": {
+                "@language": "en",
+                "@value": "Dataset contains commercially or regulatorily sensitive market information, including information that may influence competition, market behaviour, trading positions, prices, or transparency obligations if disclosed inappropriately."
+            },
+            "http://purl.org/dc/terms/identifier": "4cd9b326-1275-4da7-9724-28c5e1deeb87",
+            "http://purl.org/dc/terms/isPartOf": {
+                "@id": "https://energy.referencedata.eu/Confidentiality/Sensitive"
+            },
+            "http://www.w3.org/2004/02/skos/core#notation": "MARKET_SENSITIVE",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Market Sensitive Data"
+            },
+            "http://www.w3.org/2004/02/skos/core#scopeNote": {
+                "@language": "en",
+                "@value": "Includes inside information as defined in REMIT. Some data may be confidential prior to publication but become mandatory public under transparency obligations."
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/Confidentiality/UnknownExternalClassification",
+            "@type": "http://purl.org/dc/terms/RightsStatement",
+            "http://www.w3.org/2004/02/skos/core#definition": {
+                "@language": "en",
+                "@value": "The dataset is owned or originated by another organisation, and no confidentiality classification is available to the publishing or cataloguing party. The applicable access rights are therefore not known."
+            },
+            "http://purl.org/dc/terms/identifier": "51378918-8ef6-4cce-9711-4af4539f1ef5",
+            "http://www.w3.org/2004/02/skos/core#notation": "UNKNOWN_EXTERNAL_CLASSIFICATION",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Unknown External Classification"
+            },
+            "http://www.w3.org/2004/02/skos/core#scopeNote": {
+                "@language": "en",
+                "@value": "This value records lack of known classification because responsibility lies with another organisation. It should not be interpreted as permission to disclose the dataset."
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/Confidentiality/SensitiveInfrastructure",
+            "@type": "http://purl.org/dc/terms/RightsStatement",
+            "http://www.w3.org/ns/dcat#applicableLegislation": [
+                {
+                    "@id": "http://data.europa.eu/eli/dir/2022/2557/oj"
+                },
+                {
+                    "@id": "http://data.europa.eu/eli/dir/2022/2555/oj"
+                },
+                {
+                    "@id": "https://lovdata.no/dokument/NL/lov/2018-06-01-24"
+                }
+            ],
+            "http://www.w3.org/2004/02/skos/core#broadMatch": {
+                "@id": "http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC"
+            },
+            "http://www.w3.org/2004/02/skos/core#broader": {
+                "@id": "https://energy.referencedata.eu/Confidentiality/Sensitive"
+            },
+            "http://www.w3.org/2004/02/skos/core#definition": {
+                "@language": "en",
+                "@value": "Dataset contains information about critical or sensitive infrastructure and shall be protected against unauthorised access, disclosure, or redistribution."
+            },
+            "http://purl.org/dc/terms/identifier": "251e7f88-dbd3-48e0-aea6-669f8cd67e8c",
+            "http://purl.org/dc/terms/isPartOf": {
+                "@id": "https://energy.referencedata.eu/Confidentiality/Sensitive"
+            },
+            "http://www.w3.org/2004/02/skos/core#notation": "SENSITIVE_INFRASTRUCTURE",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Sensitive Infrastructure Data"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/ConfidentialityScheme/NCP/1.0",
+            "@type": [
+                "http://www.w3.org/2004/02/skos/core#ConceptScheme",
+                "http://www.w3.org/ns/dcat#Dataset"
+            ],
+            "http://purl.org/dc/terms/accessRights": {
+                "@id": "https://energy.referencedata.eu/Confidentiality/Public"
+            },
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Reference dataset containing confidentiality and access-right statements for energy and power system datasets. The dataset is intended for use with dcterms:accessRights and aligns where possible with the Publications Office of the European Union access-right authority table."
+            },
+            "http://www.w3.org/ns/prov#generatedAtTime": {
+                "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "@value": "2026-03-22T00:00:00+00:00"
+            },
+            "http://purl.org/dc/terms/hasPart": {
+                "@id": "https://energy.referencedata.eu/Confidentiality/NCP/1.0#collection_confidentiality"
+            },
+            "http://purl.org/dc/terms/identifier": "b2348853-06c1-401e-b845-193ffa948919",
+            "http://www.w3.org/ns/dcat#isVersionOf": {
+                "@id": "https://energy.referencedata.eu/Confidentiality/"
+            },
+            "http://purl.org/dc/terms/issued": {
+                "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "@value": "2026-03-22T00:00:00+00:00"
+            },
+            "http://purl.org/dc/terms/license": {
+                "@id": "https://creativecommons.org/licenses/by/4.0/"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Energy Reference Data Confidentiality Scheme"
+            },
+            "http://purl.org/dc/terms/publisher": {
+                "@id": "https://www.entsoe.eu/"
+            },
+            "http://purl.org/dc/terms/rights": "Copyright",
+            "http://purl.org/dc/terms/rightsHolder": "ENTSO-E",
+            "http://purl.org/dc/terms/title": "ConfidentialityScheme_NCP_v1.0",
+            "http://www.w3.org/ns/dcat#version": "1.0.0",
+            "http://www.w3.org/ns/adms#versionNotes": {
+                "@language": "en",
+                "@value": "Initial consolidated version of the confidentiality reference dataset, preserving the existing confidentiality instance URIs and aligning them where possible to the EU access-right authority table."
+            }
+        }
+    ],
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@owl": "http://www.w3.org/2002/07/owl#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

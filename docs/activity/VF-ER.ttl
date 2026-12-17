@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/VF-ER> a provcim:Assessment ;
+    dcterms:description "Verification results for Equipment Reliability (ER)."@en ;
+    dcterms:identifier "f9be9ef7-a8e0-4d87-9239-831d564bc941" ;
+    skos:notation "VF-ER" ;
+    skos:prefLabel "Verification - Equipment Reliability"@en .
+

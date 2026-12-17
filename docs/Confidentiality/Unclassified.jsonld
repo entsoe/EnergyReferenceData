@@ -1,0 +1,27 @@
+{
+    "@id": "https://energy.referencedata.eu/Confidentiality/Unclassified",
+    "@type": "http://purl.org/dc/terms/RightsStatement",
+    "http://www.w3.org/2004/02/skos/core#definition": {
+        "@language": "en",
+        "@value": "No confidentiality classification has been assigned to the dataset."
+    },
+    "http://purl.org/dc/terms/identifier": "ef58471e-08a0-4c8b-b488-3e5ef4a21422",
+    "http://www.w3.org/2004/02/skos/core#notation": "UNCLASSIFIED",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Unclassified"
+    },
+    "http://www.w3.org/2004/02/skos/core#scopeNote": {
+        "@language": "en",
+        "@value": "This value records that classification has not been performed. It does not by itself imply public, restricted, or non-public access."
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@owl": "http://www.w3.org/2002/07/owl#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/Belgovia_VF-SIS> a provcim:Model ;
+    dcterms:description "TSO-Belgovia Verification results for State Instruction Schedule (SIS) for the Frame Belgovia-Transmission."@en ;
+    dcterms:identifier "d70f17f9-4249-4aed-b2e5-e1f45c8f2bd4" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/Belgovia-Transmission> ;
+    skos:prefLabel "Belgovia_Verification-StateInstructionSchedule."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/TSO-Belgovia> .
+

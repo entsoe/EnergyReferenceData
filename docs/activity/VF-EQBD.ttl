@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/VF-EQBD> a provcim:Assessment ;
+    dcterms:description "Verification results for Equipment Boundary (EQBD)."@en ;
+    dcterms:identifier "3a7cebbf-0a0e-4f39-a7ff-827e5be5d7c7" ;
+    skos:notation "VF-EQBD" ;
+    skos:prefLabel "Verification - Equipment Boundary"@en .
+

@@ -1,0 +1,10 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <dcterms:RightsStatement rdf:about="https://energy.referencedata.eu/Confidentiality/InternalOpen">
+    <skos:definition xml:lang="en">Dataset is open for use within the organisation that has published it. It may be shared and reused internally without confidentiality restriction inside that organisation, but it is not public and shall not be disclosed externally unless explicitly permitted.</skos:definition>
+    <skos:exactMatch rdf:resource="http://publications.europa.eu/resource/authority/access-right/RESTRICTED"/>
+    <dcterms:identifier>0080531c-fa18-4d51-8832-4bcbced77c90</dcterms:identifier>
+    <skos:notation>INTERNAL_OPEN</skos:notation>
+    <skos:prefLabel xml:lang="en">Internal Open</skos:prefLabel>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/authority/access-right/RESTRICTED"/>
+  </dcterms:RightsStatement>
+</rdf:RDF>

@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/Britheim_AC-SV> a provcim:Model ;
+    dcterms:description "TSO-Britheim Analytical results complying to State Variables (SV) for the Frame Britheim-Transmission."@en ;
+    dcterms:identifier "97c49d12-5c62-4471-b893-654a4d7ddd6e" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/Britheim-Transmission> ;
+    skos:prefLabel "Britheim_AnalyticalComputation-StateVariables."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/TSO-Britheim> .
+

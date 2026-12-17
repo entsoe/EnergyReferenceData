@@ -1,0 +1,12 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/License/OpenCommercial> a dcterms:LicenseDocument ;
+    dcterms:source <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:sameAs <https://creativecommons.org/licenses/by/4.0/> ;
+    skos:definition "Dataset may be published, copied, used, transformed, and incorporated into other datasets, including for commercial purposes."@en ;
+    skos:notation "OPEN-COMMERCIAL" ;
+    skos:prefLabel "Open - Commercial Use Allowed"@en ;
+    skos:scopeNote "This concept is intended for datasets that are openly reusable, including in commercial products and services. Attribution obligations may still apply through the underlying legal license."@en .
+

@@ -1,0 +1,9 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/License/RestrictedDerivationAllowed> a dcterms:LicenseDocument ;
+    skos:definition "Original dataset is not public and may not be published or redistributed. The dataset may be used as input to create derived datasets, and such derived datasets may be published if permitted by the applicable terms."@en ;
+    skos:notation "RESTRICTED-DERIVATION" ;
+    skos:prefLabel "Restricted - Derivation Allowed"@en ;
+    skos:scopeNote "This concept is typically used for confidential or operational datasets where direct redistribution is prohibited, but transformation into a publishable derivative dataset is allowed. This usually requires specific contractual terms rather than a standard public license."@en .
+

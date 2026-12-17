@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/SR-DMC> a provcim:Modeling ;
+    dcterms:description "Structural model data complying to Detailed Model Configuration (DMC) profile."@en ;
+    dcterms:identifier "adc0e7ac-4fc3-432e-bdae-795b2d41b1cf" ;
+    skos:notation "SR-DMC" ;
+    skos:prefLabel "Structural Representation - Detailed Model Configuration"@en .
+

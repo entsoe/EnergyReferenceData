@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/VF-RAS> a provcim:Assessment ;
+    dcterms:description "Verification results for Remedial Action Schedule (RAS)."@en ;
+    dcterms:identifier "acf73b67-2c82-4075-b984-8b4977d70ed5" ;
+    skos:notation "VF-RAS" ;
+    skos:prefLabel "Verification - Remedial Action Schedule"@en .
+

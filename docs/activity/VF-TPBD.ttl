@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/VF-TPBD> a provcim:Assessment ;
+    dcterms:description "Verification results for Topology Boundary (TPBD)."@en ;
+    dcterms:identifier "21f0edf9-7969-4373-8e12-d700384b672d" ;
+    skos:notation "VF-TPBD" ;
+    skos:prefLabel "Verification - Topology Boundary"@en .
+

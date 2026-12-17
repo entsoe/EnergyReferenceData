@@ -1,0 +1,8 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <provcim:Assessment rdf:about="https://energy.referencedata.eu/activity/VF-SC">
+    <dcterms:description xml:lang="en">Verification results for Equipment Short Circuit (SC).</dcterms:description>
+    <dcterms:identifier>4bbefb52-5883-4173-95cb-5ea91530e85c</dcterms:identifier>
+    <skos:notation>VF-SC</skos:notation>
+    <skos:prefLabel xml:lang="en">Verification - Equipment Short Circuit</skos:prefLabel>
+  </provcim:Assessment>
+</rdf:RDF>

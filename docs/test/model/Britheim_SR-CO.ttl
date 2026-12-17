@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/Britheim_SR-CO> a provcim:Model ;
+    dcterms:description "TSO-Britheim Structural model data complying to Contingency (CO) for the Frame Britheim-Transmission."@en ;
+    dcterms:identifier "5eff32ee-fb32-4324-b552-5c750e49053b" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/Britheim-Transmission> ;
+    skos:prefLabel "Britheim_StructuralRepresentation-Contingency."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/TSO-Britheim> .
+

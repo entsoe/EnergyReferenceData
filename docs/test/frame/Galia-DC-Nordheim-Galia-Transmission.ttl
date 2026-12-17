@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/frame/Galia-DC-Nordheim-Galia-Transmission> a provcim:BoundaryFrame ;
+    dcterms:description "Recognized boundary frame as dcterms:spatial between the Galia transmission grid and the DC-Nordheim-Galia HVDC interconnector Frame that a provcim:Model can fit into."@en ;
+    dcterms:identifier "897def11-c4e3-4439-9bcb-960a41af6ac9" ;
+    skos:prefLabel "Galia-DC-Nordheim-Galia-Transmission"@en ;
+    provcim:connectsFrame <https://energy.referencedata.eu/test/frame/DC-Nordheim-Galia-Transmission>,
+        <https://energy.referencedata.eu/test/frame/Galia-Transmission> .
+

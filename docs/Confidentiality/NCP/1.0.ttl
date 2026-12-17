@@ -1,0 +1,19 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/Confidentiality/NCP/1.0#collection_confidentiality> a prov:Collection ;
+    dcterms:identifier "d0cc62d9-800b-4ba5-b8cb-a95d5c4e0dae" ;
+    skos:prefLabel "Collection of confidentiality and access-right statements"@en ;
+    prov:hadMember <https://energy.referencedata.eu/Confidentiality/InternalOpen>,
+        <https://energy.referencedata.eu/Confidentiality/MarketSensitive>,
+        <https://energy.referencedata.eu/Confidentiality/OPDEConfidential>,
+        <https://energy.referencedata.eu/Confidentiality/OPDESecret>,
+        <https://energy.referencedata.eu/Confidentiality/Public>,
+        <https://energy.referencedata.eu/Confidentiality/Sensitive>,
+        <https://energy.referencedata.eu/Confidentiality/SensitiveEnergy>,
+        <https://energy.referencedata.eu/Confidentiality/SensitiveInfrastructure>,
+        <https://energy.referencedata.eu/Confidentiality/SensitivePersonal>,
+        <https://energy.referencedata.eu/Confidentiality/Unclassified>,
+        <https://energy.referencedata.eu/Confidentiality/UnknownExternalClassification> .
+

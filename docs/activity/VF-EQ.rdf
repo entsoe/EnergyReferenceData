@@ -1,0 +1,8 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <provcim:Assessment rdf:about="https://energy.referencedata.eu/activity/VF-EQ">
+    <dcterms:description xml:lang="en">Verification results for Core Equipment (EQ).</dcterms:description>
+    <dcterms:identifier>441835fe-8a39-4d0e-b6c0-935266138da9</dcterms:identifier>
+    <skos:notation>VF-EQ</skos:notation>
+    <skos:prefLabel xml:lang="en">Verification - Core Equipment</skos:prefLabel>
+  </provcim:Assessment>
+</rdf:RDF>

@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/AC-TP> a provcim:Modeling ;
+    dcterms:description "Analytical results complying to Topology (TP) profile."@en ;
+    dcterms:identifier "29a1e009-cc7d-45ce-8d98-6c56f5c79ad3" ;
+    skos:notation "AC-TP" ;
+    skos:prefLabel "Analytical Computation - Topology"@en .
+

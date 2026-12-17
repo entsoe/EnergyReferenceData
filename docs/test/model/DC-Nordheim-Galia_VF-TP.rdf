@@ -1,0 +1,9 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <provcim:Model rdf:about="https://energy.referencedata.eu/test/model/DC-Nordheim-Galia_VF-TP">
+    <dcterms:description xml:lang="en">DC-Nordheim-Galia Verification results for Topology (TP) for the Frame DC-Nordheim-Galia-Transmission.</dcterms:description>
+    <dcterms:identifier>d08915fd-9e0c-4f77-8c60-bba284688cd6</dcterms:identifier>
+    <provcim:modelAuthority rdf:resource="https://energy.referencedata.eu/test/party/DCSO-Nordheim-Galia"/>
+    <skos:prefLabel xml:lang="en">DC-Nordheim-Galia_Verification-Topology.</skos:prefLabel>
+    <dcterms:spatial rdf:resource="https://energy.referencedata.eu/test/frame/DC-Nordheim-Galia-Transmission"/>
+  </provcim:Model>
+</rdf:RDF>

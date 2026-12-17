@@ -1,0 +1,32 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:prof="http://www.w3.org/ns/dx/prof/">
+  <provcim:SupportedProfileCollection rdf:about="https://energy.referencedata.eu/CGMES/3.0#support_CIM17-2_of_CGMES_3_0">
+    <provcim:forVocabulary rdf:resource="https://cim4.eu/ns/cgmes/3.0"/>
+    <prov:hadMember rdf:resource="http://iec.ch/TC57/ns/CIM/Dynamics-EU/1.0"/>
+    <prov:hadMember rdf:resource="http://iec.ch/TC57/ns/CIM/EquipmentBoundary-EU/3.0"/>
+    <prov:hadMember rdf:resource="http://iec.ch/TC57/ns/CIM/ShortCircuit-EU/3.0"/>
+    <prov:hadMember rdf:resource="http://iec.ch/TC57/ns/CIM/DiagramLayout-EU/3.0"/>
+    <prov:hadMember rdf:resource="http://iec.ch/TC57/ns/CIM/StateVariables-EU/3.0"/>
+    <prov:hadMember rdf:resource="http://iec.ch/TC57/ns/CIM/CoreEquipment-EU/3.0"/>
+    <prov:hadMember rdf:resource="http://iec.ch/TC57/ns/CIM/Topology-EU/3.0"/>
+    <prov:hadMember rdf:resource="http://iec.ch/TC57/ns/CIM/GeographicalLocation-EU/3.0"/>
+    <prov:hadMember rdf:resource="http://iec.ch/TC57/ns/CIM/SteadyStateHypothesis-EU/3.0"/>
+    <prov:hadMember rdf:resource="http://iec.ch/TC57/ns/CIM/Operation-EU/3.0"/>
+    <prov:hadMember rdf:resource="http://iec.ch/TC57/61970-552/ModelDescription/1"/>
+    <skos:prefLabel xml:lang="en">Profiles in the CGMES 3.0.0 release that are supported by vocabulary CGMES 3.0</skos:prefLabel>
+  </provcim:SupportedProfileCollection>
+  <prov:Collection rdf:about="https://energy.referencedata.eu/CGMES/3.0#collection_3_0_0_release">
+    <prov:hadMember rdf:resource="http://iec.ch/TC57/ns/CIM/SteadyStateHypothesis-EU/3.0"/>
+    <prov:hadMember rdf:resource="http://iec.ch/TC57/ns/CIM/ShortCircuit-EU/3.0"/>
+    <prov:hadMember rdf:resource="https://cim4.eu/ns/cgmes/3.0"/>
+    <prov:hadMember rdf:resource="http://iec.ch/TC57/61970-552/ModelDescription/1"/>
+    <prov:hadMember rdf:resource="http://iec.ch/TC57/ns/CIM/Dynamics-EU/1.0"/>
+    <prov:hadMember rdf:resource="http://iec.ch/TC57/ns/CIM/Topology-EU/3.0"/>
+    <prov:hadMember rdf:resource="http://iec.ch/TC57/ns/CIM/StateVariables-EU/3.0"/>
+    <prov:hadMember rdf:resource="http://iec.ch/TC57/ns/CIM/DiagramLayout-EU/3.0"/>
+    <prov:hadMember rdf:resource="http://iec.ch/TC57/ns/CIM/Operation-EU/3.0"/>
+    <prov:hadMember rdf:resource="http://iec.ch/TC57/ns/CIM/CoreEquipment-EU/3.0"/>
+    <prov:hadMember rdf:resource="http://iec.ch/TC57/ns/CIM/EquipmentBoundary-EU/3.0"/>
+    <prov:hadMember rdf:resource="http://iec.ch/TC57/ns/CIM/GeographicalLocation-EU/3.0"/>
+    <dcterms:identifier>b6d9eed4-9e01-4bfd-99d7-7109e521c8c4</dcterms:identifier>
+  </prov:Collection>
+</rdf:RDF>

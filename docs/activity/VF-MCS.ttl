@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/VF-MCS> a provcim:Assessment ;
+    dcterms:description "Verification results for Market Congestion Schedule (MCS)."@en ;
+    dcterms:identifier "545d9645-c36f-4522-ad5b-84af164fbd78" ;
+    skos:notation "VF-MCS" ;
+    skos:prefLabel "Verification - Market Congestion Schedule"@en .
+

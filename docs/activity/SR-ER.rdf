@@ -1,0 +1,8 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <provcim:Modeling rdf:about="https://energy.referencedata.eu/activity/SR-ER">
+    <dcterms:description xml:lang="en">Structural model data complying to Equipment Reliability (ER) profile.</dcterms:description>
+    <dcterms:identifier>26d1bdaf-3d81-423e-8f01-90103612b417</dcterms:identifier>
+    <skos:notation>SR-ER</skos:notation>
+    <skos:prefLabel xml:lang="en">Structural Representation - Equipment Reliability</skos:prefLabel>
+  </provcim:Modeling>
+</rdf:RDF>

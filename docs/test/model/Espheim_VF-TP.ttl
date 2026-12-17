@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/Espheim_VF-TP> a provcim:Model ;
+    dcterms:description "TSO-Espheim Verification results for Topology (TP) for the Frame Espheim-Transmission."@en ;
+    dcterms:identifier "f1a7921c-ff76-4a1a-b582-fdb750d7820e" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/Espheim-Transmission> ;
+    skos:prefLabel "Espheim_Verification-Topology."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/TSO-Espheim> .
+

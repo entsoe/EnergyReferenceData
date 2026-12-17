@@ -1,0 +1,33 @@
+{
+    "@id": "https://energy.referencedata.eu/test/frame/Svedala-DC-Espheim-Svedala-Transmission",
+    "@type": "https://cim4.eu/ns/provcim#BoundaryFrame",
+    "https://cim4.eu/ns/provcim#connectsFrame": [
+        {
+            "@id": "https://energy.referencedata.eu/test/frame/Svedala-Transmission"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/frame/DC-Espheim-Svedala-Transmission"
+        }
+    ],
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Recognized boundary frame as dcterms:spatial between the Svedala transmission grid and the DC-Espheim-Svedala HVDC interconnector Frame that a provcim:Model can fit into."
+    },
+    "http://purl.org/dc/terms/identifier": "dd715bb8-66d5-4dae-8f9b-3d4fbf52c1d6",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Svedala-DC-Espheim-Svedala-Transmission"
+    },
+    "@context": {
+        "@qudt": "http://qudt.org/schema/qudt/",
+        "@unit": "http://qudt.org/vocab/unit/",
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@geo": "http://www.opengis.net/ont/geosparql#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

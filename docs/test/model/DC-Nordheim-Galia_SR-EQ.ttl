@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/DC-Nordheim-Galia_SR-EQ> a provcim:Model ;
+    dcterms:description "DC-Nordheim-Galia Structural model data complying to Core Equipment (EQ) for the Frame DC-Nordheim-Galia-Transmission."@en ;
+    dcterms:identifier "8bcb3092-84b1-41b1-b546-b8bb44335401" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/DC-Nordheim-Galia-Transmission> ;
+    skos:prefLabel "DC-Nordheim-Galia_StructuralRepresentation-EquipmentCore."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/DCSO-Nordheim-Galia> .
+

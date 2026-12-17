@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/VF-GPC> a provcim:Assessment ;
+    dcterms:description "Verification results for Grid Power Capacity (GPC)."@en ;
+    dcterms:identifier "6e607b9d-7d6d-4e92-a9aa-8817cc2c5780" ;
+    skos:notation "VF-GPC" ;
+    skos:prefLabel "Verification - Grid Power Capacity"@en .
+

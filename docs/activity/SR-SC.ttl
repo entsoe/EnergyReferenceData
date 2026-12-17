@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/SR-SC> a provcim:Modeling ;
+    dcterms:description "Structural model data complying to Equipment Short Circuit (SC) profile."@en ;
+    dcterms:identifier "36b9f516-a58f-4016-8918-5b6dcaaecc9e" ;
+    skos:notation "SR-SC" ;
+    skos:prefLabel "Structural Representation - Equipment Short Circuit"@en .
+

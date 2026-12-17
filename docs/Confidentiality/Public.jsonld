@@ -1,0 +1,29 @@
+{
+    "@id": "https://energy.referencedata.eu/Confidentiality/Public",
+    "@type": "http://purl.org/dc/terms/RightsStatement",
+    "http://www.w3.org/2004/02/skos/core#definition": {
+        "@language": "en",
+        "@value": "Dataset is publicly accessible and may be made available without confidentiality restriction, subject to the applicable license and any other legal obligations."
+    },
+    "http://www.w3.org/2004/02/skos/core#exactMatch": {
+        "@id": "http://publications.europa.eu/resource/authority/access-right/PUBLIC"
+    },
+    "http://purl.org/dc/terms/identifier": "91797843-ebb8-4f55-9b76-243e53f49092",
+    "http://www.w3.org/2004/02/skos/core#notation": "PUBLIC",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Public"
+    },
+    "http://www.w3.org/2002/07/owl#sameAs": {
+        "@id": "http://publications.europa.eu/resource/authority/access-right/PUBLIC"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@owl": "http://www.w3.org/2002/07/owl#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

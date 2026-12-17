@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/RES-RAS> a provcim:Transaction ;
+    dcterms:description "Formal response complying to Remedial Action Schedule (RAS) profile."@en ;
+    dcterms:identifier "013ddc2f-db58-4c4d-a758-62e578297620" ;
+    skos:notation "RES-RAS" ;
+    skos:prefLabel "Response - Remedial Action Schedule"@en .
+

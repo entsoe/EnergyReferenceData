@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/AC-SR> a provcim:Modeling ;
+    dcterms:description "Analytical results complying to Simulation Results (SR) profile."@en ;
+    dcterms:identifier "153ce424-8294-46c7-bc12-daa36614ff4f" ;
+    skos:notation "AC-SR" ;
+    skos:prefLabel "Analytical Computation - Simulation Results"@en .
+

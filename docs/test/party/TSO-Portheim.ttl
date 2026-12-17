@@ -1,0 +1,15 @@
+@prefix cim: <https://cim.ucaiug.io/ns#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix nc: <https://cim4.eu/ns/nc#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/party/TSO-Portheim> a prov:Agent,
+        nc:TransmissionSystemOperator ;
+    dcterms:description "Recognized party acting as the transmission system operator for Portheim."@en ;
+    dcterms:identifier "476ea5f3-6315-4738-bbbc-c3a652c568d2" ;
+    skos:prefLabel "TSO-Portheim"@en ;
+    cim:IdentifiedObject.description "Transmission System Operator (TSO) post and function performed by Portheim" ;
+    cim:IdentifiedObject.mRID "476ea5f3-6315-4738-bbbc-c3a652c568d2" ;
+    cim:IdentifiedObject.name "TSO-Portheim" .
+

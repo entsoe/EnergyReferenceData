@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/Svedala_VF-ER> a provcim:Model ;
+    dcterms:description "TSO-Svedala Verification results for Equipment Reliability (ER) for the Frame Svedala-Transmission."@en ;
+    dcterms:identifier "5f1ecd14-735a-4186-9dba-ce3d422e6a68" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/Svedala-Transmission> ;
+    skos:prefLabel "Svedala_Verification-EquipmentReliability."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/TSO-Svedala> .
+

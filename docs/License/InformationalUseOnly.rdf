@@ -1,0 +1,8 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <dcterms:LicenseDocument rdf:about="https://energy.referencedata.eu/License/InformationalUseOnly">
+    <skos:definition xml:lang="en">Dataset may only be accessed and used for information, reference, or viewing purposes. Redistribution, modification, extraction into other datasets, and creation of derived datasets are not permitted unless explicitly stated otherwise.</skos:definition>
+    <skos:notation>INFO-ONLY</skos:notation>
+    <skos:prefLabel xml:lang="en">Informational Use Only</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">This concept is intended for cases where data is provided for awareness, consultation, or understanding, but not for reuse or republication.</skos:scopeNote>
+  </dcterms:LicenseDocument>
+</rdf:RDF>

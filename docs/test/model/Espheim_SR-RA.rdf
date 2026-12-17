@@ -1,0 +1,9 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <provcim:Model rdf:about="https://energy.referencedata.eu/test/model/Espheim_SR-RA">
+    <dcterms:description xml:lang="en">TSO-Espheim Structural model data complying to Remedial Action (RA) for the Frame Espheim-Transmission.</dcterms:description>
+    <dcterms:identifier>e0cae1fd-7734-4347-9121-d76ca51b18a5</dcterms:identifier>
+    <provcim:modelAuthority rdf:resource="https://energy.referencedata.eu/test/party/TSO-Espheim"/>
+    <skos:prefLabel xml:lang="en">Espheim_StructuralRepresentation-RemedialAction.</skos:prefLabel>
+    <dcterms:spatial rdf:resource="https://energy.referencedata.eu/test/frame/Espheim-Transmission"/>
+  </provcim:Model>
+</rdf:RDF>

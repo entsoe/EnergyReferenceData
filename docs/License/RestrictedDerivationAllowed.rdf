@@ -1,0 +1,8 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <dcterms:LicenseDocument rdf:about="https://energy.referencedata.eu/License/RestrictedDerivationAllowed">
+    <skos:definition xml:lang="en">Original dataset is not public and may not be published or redistributed. The dataset may be used as input to create derived datasets, and such derived datasets may be published if permitted by the applicable terms.</skos:definition>
+    <skos:notation>RESTRICTED-DERIVATION</skos:notation>
+    <skos:prefLabel xml:lang="en">Restricted - Derivation Allowed</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">This concept is typically used for confidential or operational datasets where direct redistribution is prohibited, but transformation into a publishable derivative dataset is allowed. This usually requires specific contractual terms rather than a standard public license.</skos:scopeNote>
+  </dcterms:LicenseDocument>
+</rdf:RDF>

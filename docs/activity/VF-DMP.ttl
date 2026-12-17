@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/VF-DMP> a provcim:Assessment ;
+    dcterms:description "Verification results for Detailed Model Parameterisation (DMP)."@en ;
+    dcterms:identifier "6f2e4dac-08e5-4b7f-955b-c3e9a2f80da1" ;
+    skos:notation "VF-DMP" ;
+    skos:prefLabel "Verification - Detailed Model Parameterisation"@en .
+

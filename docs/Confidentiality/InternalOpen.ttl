@@ -1,0 +1,12 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/Confidentiality/InternalOpen> a dcterms:RightsStatement ;
+    dcterms:identifier "0080531c-fa18-4d51-8832-4bcbced77c90" ;
+    owl:sameAs <http://publications.europa.eu/resource/authority/access-right/RESTRICTED> ;
+    skos:definition "Dataset is open for use within the organisation that has published it. It may be shared and reused internally without confidentiality restriction inside that organisation, but it is not public and shall not be disclosed externally unless explicitly permitted."@en ;
+    skos:exactMatch <http://publications.europa.eu/resource/authority/access-right/RESTRICTED> ;
+    skos:notation "INTERNAL_OPEN" ;
+    skos:prefLabel "Internal Open"@en .
+

@@ -1,0 +1,15 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/Confidentiality/MarketSensitive> a dcterms:RightsStatement ;
+    dcterms:identifier "4cd9b326-1275-4da7-9724-28c5e1deeb87" ;
+    dcterms:isPartOf <https://energy.referencedata.eu/Confidentiality/Sensitive> ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC> ;
+    skos:definition "Dataset contains commercially or regulatorily sensitive market information, including information that may influence competition, market behaviour, trading positions, prices, or transparency obligations if disclosed inappropriately."@en ;
+    skos:notation "MARKET_SENSITIVE" ;
+    skos:prefLabel "Market Sensitive Data"@en ;
+    skos:scopeNote "Includes inside information as defined in REMIT. Some data may be confidential prior to publication but become mandatory public under transparency obligations."@en ;
+    dcat:applicableLegislation <http://data.europa.eu/eli/reg/2011/1227/oj>,
+        <http://data.europa.eu/eli/reg/2013/543/oj> .
+

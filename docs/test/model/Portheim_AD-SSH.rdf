@@ -1,0 +1,9 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <provcim:Model rdf:about="https://energy.referencedata.eu/test/model/Portheim_AD-SSH">
+    <dcterms:description xml:lang="en">TSO-Portheim Assumed operating conditions complying to Steady-State Hypothesis (SSH) for the Frame Portheim-Transmission.</dcterms:description>
+    <dcterms:identifier>c5baec64-cd96-43c7-9f3f-d15c97deaeaf</dcterms:identifier>
+    <provcim:modelAuthority rdf:resource="https://energy.referencedata.eu/test/party/TSO-Portheim"/>
+    <skos:prefLabel xml:lang="en">Portheim_AssumptionDefinition-SteadyStateHypothesis.</skos:prefLabel>
+    <dcterms:spatial rdf:resource="https://energy.referencedata.eu/test/frame/Portheim-Transmission"/>
+  </provcim:Model>
+</rdf:RDF>

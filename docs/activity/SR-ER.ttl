@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/SR-ER> a provcim:Modeling ;
+    dcterms:description "Structural model data complying to Equipment Reliability (ER) profile."@en ;
+    dcterms:identifier "26d1bdaf-3d81-423e-8f01-90103612b417" ;
+    skos:notation "SR-ER" ;
+    skos:prefLabel "Structural Representation - Equipment Reliability"@en .
+

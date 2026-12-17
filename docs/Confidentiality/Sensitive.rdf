@@ -1,0 +1,10 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <dcterms:RightsStatement rdf:about="https://energy.referencedata.eu/Confidentiality/Sensitive">
+    <skos:definition xml:lang="en">Dataset contains sensitive information and shall be protected against unauthorised access, disclosure, or redistribution.</skos:definition>
+    <skos:exactMatch rdf:resource="http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC"/>
+    <dcterms:identifier>c28079e4-02ba-4a08-9093-8247ebe57f21</dcterms:identifier>
+    <skos:notation>SENSITIVE</skos:notation>
+    <skos:prefLabel xml:lang="en">Sensitive</skos:prefLabel>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC"/>
+  </dcterms:RightsStatement>
+</rdf:RDF>

@@ -1,0 +1,53 @@
+{
+    "@id": "https://energy.referencedata.eu/Confidentiality/NCP/1.0#collection_confidentiality",
+    "@type": "http://www.w3.org/ns/prov#Collection",
+    "http://www.w3.org/ns/prov#hadMember": [
+        {
+            "@id": "https://energy.referencedata.eu/Confidentiality/Public"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/Confidentiality/SensitiveEnergy"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/Confidentiality/Unclassified"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/Confidentiality/MarketSensitive"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/Confidentiality/OPDEConfidential"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/Confidentiality/InternalOpen"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/Confidentiality/Sensitive"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/Confidentiality/SensitiveInfrastructure"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/Confidentiality/OPDESecret"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/Confidentiality/SensitivePersonal"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/Confidentiality/UnknownExternalClassification"
+        }
+    ],
+    "http://purl.org/dc/terms/identifier": "d0cc62d9-800b-4ba5-b8cb-a95d5c4e0dae",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Collection of confidentiality and access-right statements"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@owl": "http://www.w3.org/2002/07/owl#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

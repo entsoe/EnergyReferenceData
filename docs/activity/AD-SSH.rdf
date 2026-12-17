@@ -1,0 +1,8 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <provcim:Modeling rdf:about="https://energy.referencedata.eu/activity/AD-SSH">
+    <dcterms:description xml:lang="en">Assumed operating conditions complying to Steady State Hypothesis (SSH) profile.</dcterms:description>
+    <dcterms:identifier>edcd982f-495c-46b8-9b08-8155ffbc9a74</dcterms:identifier>
+    <skos:notation>AD-SSH</skos:notation>
+    <skos:prefLabel xml:lang="en">Assumption Definition - Steady State Hypothesis</skos:prefLabel>
+  </provcim:Modeling>
+</rdf:RDF>

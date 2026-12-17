@@ -1,0 +1,23 @@
+{
+    "@id": "https://energy.referencedata.eu/activity/SR-TPBD",
+    "@type": "https://cim4.eu/ns/provcim#Modeling",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Structural model data complying to Topology Boundary (TPBD) profile."
+    },
+    "http://purl.org/dc/terms/identifier": "aa585ff7-fc14-4a43-8f7d-a0dcc26f2867",
+    "http://www.w3.org/2004/02/skos/core#notation": "SR-TPBD",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Structural Representation - Topology Boundary"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@dcat": "http://www.w3.org/ns/dcat#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    }
+}

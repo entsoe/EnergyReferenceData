@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/Belgovia_AC-TP> a provcim:Model ;
+    dcterms:description "TSO-Belgovia Analytical results complying to Topology (TP) for the Frame Belgovia-Transmission."@en ;
+    dcterms:identifier "f40f7849-59c6-41fb-9c3d-4591042706b5" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/Belgovia-Transmission> ;
+    skos:prefLabel "Belgovia_AnalyticalComputation-Topology."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/TSO-Belgovia> .
+

@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/RES-AS> a provcim:Transaction ;
+    dcterms:description "Formal response complying to Availability Schedule (AS) profile."@en ;
+    dcterms:identifier "6c1cc461-9420-4d36-9ee3-36a40ccfdedf" ;
+    skos:notation "RES-AS" ;
+    skos:prefLabel "Response - Availability Schedule"@en .
+

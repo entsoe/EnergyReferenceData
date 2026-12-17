@@ -4,8 +4,10 @@ from rdflib import Graph
 from os import path
 from datetime import datetime
 from html import escape
+import re
 import sys
 
+from publish_resources import publish_resource_dataset
 from site_templates import (
     redirect_html_template,
     table_row_html_template,
@@ -128,6 +130,11 @@ def namespace_of(url):
     return base.split("/")[-1] or base
 
 
+def version_key(version):
+    """'5.10.0' > '5.9.1': compare version numbers part by part."""
+    return tuple(int(p) if p.isdigit() else 0 for p in re.split(r"[.\-_]", version or "0"))
+
+
 def escaped(metadata):
     return {key: escape(value) if isinstance(value, str) else value for key, value in metadata.items()}
 
@@ -191,6 +198,7 @@ def main(html_only=False):
   # Generate new content
   frontpage_rows = ""
   total_concepts = 0
+  main_identifiers = set()
 
   for item in data_to_publish:
     # Parse XML and find relevant elements
@@ -230,6 +238,7 @@ def main(html_only=False):
     )
 
     frontpage_rows += table_row_html_template.format(**page_metadata)
+    main_identifiers.add(concept_scheme_metadata["identifier"])
 
     # Publish ConceptScheme
     if not html_only:
@@ -314,11 +323,42 @@ def main(html_only=False):
           encoding="utf-8"
       )
 
+  # General reference datasets (activities, licenses, profiles, test data, ...),
+  # moved here from ReliCapGrid so that ERD is their master.
+  resource_files = sorted(Path("../ReferenceData").glob("*/*.xml"))
+  resource_cards = []
+  for source in resource_files:
+    # Always published in full: these datasets are small, so --html-only
+    # still produces their per-resource files.
+    resource_cards.append(publish_resource_dataset(
+        source, publish_item, publication_base_path, format_date, html_only=False
+    ))
+
+  # Several versions of one dataset (same dcat:isVersionOf): only the newest
+  # is current, the others are labelled as archived versions.
+  newest = {}
+  for meta, _ in resource_cards:
+    if meta["is_version_of"]:
+      key = meta["is_version_of"]
+      if key not in newest or version_key(meta["raw_version"]) > version_key(newest[key]):
+        newest[key] = meta["raw_version"]
+
+  shown_resource_cards = 0
+  for meta, count in resource_cards:
+    # Already on the front page as a main scheme (e.g. the current PropertyReference).
+    if meta["raw_identifier"] and meta["raw_identifier"] in main_identifiers:
+      continue
+    if meta["is_version_of"] and meta["raw_version"] != newest[meta["is_version_of"]]:
+      meta["kind_label"] = "Archived version"
+    total_concepts += count
+    shown_resource_cards += 1
+    frontpage_rows += table_row_html_template.format(**meta)
+
   print(f"Generating frontpage to {publication_base_path}")
   Path(publication_base_path).joinpath(
       "index.html"
   ).write_text(
-      frontpage(frontpage_rows, len(data_to_publish), f"{total_concepts:,}"),
+      frontpage(frontpage_rows, len(data_to_publish) + shown_resource_cards, f"{total_concepts:,}"),
       encoding="utf-8"
   )
   print("Done")

@@ -1,0 +1,137 @@
+{
+    "@graph": [
+        {
+            "@id": "https://energy.referencedata.eu/NCP/2.4#collection_ncp_2_4_release",
+            "@type": "http://www.w3.org/ns/prov#Collection",
+            "http://www.w3.org/ns/prov#hadMember": [
+                {
+                    "@id": "https://ap.cim4.eu/ObjectRegistry/2.2"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/MonitoringArea/2.3"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc/2.4"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/SteadyStateInstruction/2.4"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/Contingency/2.3"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/StateInstructionSchedule/2.4"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/AssessedElement/2.4"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/PowerSystemProject/2.3"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/ImpactAssessmentMatrix/2.4"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/SteadyStateHypothesisSchedule/1.1"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/AvailabilitySchedule/2.3"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/PowerSchedule/2.4"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/EquipmentReliability/2.4"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/RemedialAction/2.4"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/SecurityAnalysisResult/2.5"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/SensitivityMatrix/2.3"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/RemedialActionSchedule/2.4"
+                }
+            ],
+            "http://purl.org/dc/terms/identifier": "77802eb8-a069-490e-98be-54032ca9cc8e",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Namespace and profile supported by NCP 2.4.1"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/NCP/2.4#support_NC_2_4_of_NCP_2_4_1",
+            "@type": "https://cim4.eu/ns/provcim#SupportedProfileCollection",
+            "https://cim4.eu/ns/provcim#forVocabulary": {
+                "@id": "https://cim4.eu/ns/nc/2.4"
+            },
+            "http://www.w3.org/ns/prov#hadMember": [
+                {
+                    "@id": "https://ap.cim4.eu/EquipmentReliability/2.4"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/SensitivityMatrix/2.3"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/RemedialActionSchedule/2.4"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/PowerSystemProject/2.3"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/AssessedElement/2.4"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/SteadyStateInstruction/2.4"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/PowerSchedule/2.4"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/Contingency/2.3"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/StateInstructionSchedule/2.4"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/MonitoringArea/2.3"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/ImpactAssessmentMatrix/2.4"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/SteadyStateHypothesisSchedule/1.1"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/RemedialAction/2.4"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/SecurityAnalysisResult/2.5"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/AvailabilitySchedule/2.3"
+                },
+                {
+                    "@id": "https://ap.cim4.eu/ObjectRegistry/2.2"
+                }
+            ],
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Profiles in the NCP 2.4.1 release that are supported by vocabulary nc 2.4"
+            }
+        }
+    ],
+    "@context": {
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@dcat": "http://www.w3.org/ns/dcat#",
+        "@prof": "http://www.w3.org/ns/dx/prof/"
+    }
+}

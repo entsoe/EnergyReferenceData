@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/AD-MCI> a provcim:Modeling ;
+    dcterms:description "Assumed operating conditions complying to Market Congestion Instruction (MCI) profile."@en ;
+    dcterms:identifier "e2f18b95-ff0b-4683-825e-b316cb5c6b5f" ;
+    skos:notation "AD-MCI" ;
+    skos:prefLabel "Assumption Definition - Market Congestion Instruction"@en .
+

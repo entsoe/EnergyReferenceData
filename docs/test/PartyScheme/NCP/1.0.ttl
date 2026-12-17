@@ -1,0 +1,17 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/PartyScheme/NCP/1.0#collection_ncp_party> a prov:Collection ;
+    dcterms:identifier "a4dbeec3-f598-4a47-a3e1-df76eb1bfbb9" ;
+    skos:prefLabel "Collection of recognized parties for NCP and ReliCapGrid."@en ;
+    prov:hadMember <https://energy.referencedata.eu/test/party/DCSO-Espheim-Svedala>,
+        <https://energy.referencedata.eu/test/party/DCSO-Nordheim-Galia>,
+        <https://energy.referencedata.eu/test/party/TSO-Belgovia>,
+        <https://energy.referencedata.eu/test/party/TSO-Britheim>,
+        <https://energy.referencedata.eu/test/party/TSO-Espheim>,
+        <https://energy.referencedata.eu/test/party/TSO-Galia>,
+        <https://energy.referencedata.eu/test/party/TSO-Nordheim>,
+        <https://energy.referencedata.eu/test/party/TSO-Portheim>,
+        <https://energy.referencedata.eu/test/party/TSO-Svedala> .
+

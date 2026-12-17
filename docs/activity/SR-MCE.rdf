@@ -1,0 +1,8 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <provcim:Modeling rdf:about="https://energy.referencedata.eu/activity/SR-MCE">
+    <dcterms:description xml:lang="en">Structural model data complying to Market Congestion Entities (MCE) profile.</dcterms:description>
+    <dcterms:identifier>808f0950-d690-401e-bad4-c9e75fc09dd9</dcterms:identifier>
+    <skos:notation>SR-MCE</skos:notation>
+    <skos:prefLabel xml:lang="en">Structural Representation - Market Congestion Entities</skos:prefLabel>
+  </provcim:Modeling>
+</rdf:RDF>

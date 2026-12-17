@@ -1,0 +1,9 @@
+<rdf:RDF xmlns:qudt="http://qudt.org/schema/qudt/" xmlns:unit="http://qudt.org/vocab/unit/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:geo="http://www.opengis.net/ont/geosparql#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <provcim:BoundaryFrame rdf:about="https://energy.referencedata.eu/test/frame/Espheim-Portheim-Transmission">
+    <provcim:connectsFrame rdf:resource="https://energy.referencedata.eu/test/frame/Espheim-Transmission"/>
+    <provcim:connectsFrame rdf:resource="https://energy.referencedata.eu/test/frame/Portheim-Transmission"/>
+    <dcterms:description xml:lang="en">Recognized boundary frame as dcterms:spatial between Espeheim and Portheim Transmission grid that a provcim:Model can fit into.</dcterms:description>
+    <dcterms:identifier>d1fdeb95-df48-47d9-ae1b-1a733b6d44b1</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">Espheim-Portheim-Transmission</skos:prefLabel>
+  </provcim:BoundaryFrame>
+</rdf:RDF>

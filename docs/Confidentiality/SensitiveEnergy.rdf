@@ -1,0 +1,17 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <dcterms:RightsStatement rdf:about="https://energy.referencedata.eu/Confidentiality/SensitiveEnergy">
+    <dcat:applicableLegislation rdf:resource="https://lovdata.no/dokument/SF/forskrift/2002-05-07-448"/>
+    <dcat:applicableLegislation rdf:resource="http://data.europa.eu/eli/dir/2022/2555/oj"/>
+    <dcat:applicableLegislation rdf:resource="https://lovdata.no/dokument/SF/forskrift/2012-12-07-1157"/>
+    <dcat:applicableLegislation rdf:resource="https://lovdata.no/dokument/NL/lov/2018-06-01-24"/>
+    <dcat:applicableLegislation rdf:resource="https://lovdata.no/dokument/NL/lov/1990-06-29-50"/>
+    <skos:broadMatch rdf:resource="http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC"/>
+    <skos:broader rdf:resource="https://energy.referencedata.eu/Confidentiality/SensitiveInfrastructure"/>
+    <skos:definition xml:lang="en">Dataset contains concrete and detailed information about the energy system that can be exploited to damage the power system or weaken the ability to handle extraordinary situations, in accordance with the European or National regulation.</skos:definition>
+    <dcterms:identifier>7be116e1-a70f-40b5-922e-25a53f0449dd</dcterms:identifier>
+    <dcterms:isPartOf rdf:resource="https://energy.referencedata.eu/Confidentiality/SensitiveInfrastructure"/>
+    <skos:notation>SENSITIVE_ENERGY</skos:notation>
+    <skos:prefLabel xml:lang="en">Sensitive Energy Infrastructure Data</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Includes operational and planning data whose disclosure could impact power system security, system balance, or security of supply.</skos:scopeNote>
+  </dcterms:RightsStatement>
+</rdf:RDF>

@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/SR-TPBD> a provcim:Modeling ;
+    dcterms:description "Structural model data complying to Topology Boundary (TPBD) profile."@en ;
+    dcterms:identifier "aa585ff7-fc14-4a43-8f7d-a0dcc26f2867" ;
+    skos:notation "SR-TPBD" ;
+    skos:prefLabel "Structural Representation - Topology Boundary"@en .
+

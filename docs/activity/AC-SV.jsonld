@@ -1,0 +1,23 @@
+{
+    "@id": "https://energy.referencedata.eu/activity/AC-SV",
+    "@type": "https://cim4.eu/ns/provcim#Modeling",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Analytical results complying to State Variables (SV) profile."
+    },
+    "http://purl.org/dc/terms/identifier": "9794fd8b-d574-4303-8123-4e1834392c2d",
+    "http://www.w3.org/2004/02/skos/core#notation": "AC-SV",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Analytical Computation - State Variables"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@dcat": "http://www.w3.org/ns/dcat#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    }
+}

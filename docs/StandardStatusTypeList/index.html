@@ -25,7 +25,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@700;900&family=Open+Sans:wght@300;400;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <title>StandardStatusTypeList &middot; SKOS Concept Scheme &middot; Energy Reference Data</title>
+    <title>StandardStatusTypeList &middot; Energy Reference Data</title>
     <style>
 :root {
   /* ENTSO-E palette: docs.entsoe.eu/ee-base/brand */
@@ -47,6 +47,7 @@
   --sans: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
 }
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { scroll-behavior: smooth; }
 body {
   margin: 0; font-family: var(--sans); color: var(--text);
@@ -168,6 +169,7 @@ a { color: inherit; }
   color: var(--muted);
 }
 .kind.codelist { color: var(--cool); }
+.kind.test { color: #8a5a00; }
 .version {
   font-family: var(--mono); font-size: 12px; font-weight: 500;
   padding: 3px 8px; border-radius: 6px; background: var(--paper); border: 1px solid var(--line);
@@ -281,7 +283,7 @@ footer a:hover { color: var(--cool); }
     <nav class="topbar">
       <div class="wrap">
         <a class="brand" href="../"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="#1c3968"><path d="M13.5 2 4 14h6.5L9 22l11-13h-6.8z"/></svg></span>Energy Reference Data</a>
-        <a class="gh" href="https://github.com/Haigutus/Energy-Reference-Data" target="_blank" rel="noopener">
+        <a class="gh" href="https://github.com/entsoe/EnergyReferenceData" target="_blank" rel="noopener">
           <img src="../github-mark-white.svg" alt="">GitHub
         </a>
       </div>
@@ -404,7 +406,7 @@ In this case the resources are no longer available to all Acquiring System Opera
     <footer>
       <div class="wrap">
         <span>Open reference data for energy business processes &middot; SKOS &middot; DCAT &middot; CIM</span>
-        <span><a href="https://github.com/Haigutus/Energy-Reference-Data" target="_blank" rel="noopener">Source &amp; issues on GitHub &rarr;</a></span>
+        <span><a href="https://github.com/entsoe/EnergyReferenceData" target="_blank" rel="noopener">Source &amp; issues on GitHub &rarr;</a></span>
       </div>
     </footer>
     <div class="toast" role="status" aria-live="polite"></div>

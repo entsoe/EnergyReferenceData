@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/PUB-OR> a provcim:Transaction ;
+    dcterms:description "Published authoritative data complying to Object Registry (OR) profile."@en ;
+    dcterms:identifier "52a0dd3d-021c-4a6e-bfc0-af44458e4208" ;
+    skos:notation "PUB-OR" ;
+    skos:prefLabel "Publication - Object Registry"@en .
+

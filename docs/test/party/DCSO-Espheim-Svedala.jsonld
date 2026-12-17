@@ -1,0 +1,29 @@
+{
+    "@id": "https://energy.referencedata.eu/test/party/DCSO-Espheim-Svedala",
+    "@type": [
+        "http://www.w3.org/ns/prov#Agent",
+        "https://cim4.eu/ns/nc#DirectCurrentSystemOperator"
+    ],
+    "https://cim.ucaiug.io/ns#IdentifiedObject.description": "Joint operating entity post and function performed for the DC-Espheim-Svedala HVDC interconnector between Espheim and Svedala",
+    "https://cim.ucaiug.io/ns#IdentifiedObject.mRID": "73ed2666-3e8d-48bf-8d90-bbaf1110e705",
+    "https://cim.ucaiug.io/ns#IdentifiedObject.name": "DCSO-Espheim-Svedala",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Recognized party representing the post of operating the joint entity for the DC-Espheim-Svedala HVDC interconnector,"
+    },
+    "http://purl.org/dc/terms/identifier": "73ed2666-3e8d-48bf-8d90-bbaf1110e705",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "DCSO-Espheim-Svedala"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@nc": "https://cim4.eu/ns/nc#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@cim": "https://cim.ucaiug.io/ns#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}
