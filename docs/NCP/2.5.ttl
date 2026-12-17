@@ -4,7 +4,7 @@
 
 <https://energy.referencedata.eu/NCP/2.5#collection_ncp_2_5_release> a prov:Collection ;
     dcterms:identifier "087af3e6-f30e-45bc-ad4a-5c53d321716a" ;
-    skos:prefLabel "\"Namespace and profile supported by NCP 2.5\"@en" ;
+    skos:prefLabel "Namespace and profile supported by NCP 2.5"@en ;
     prov:hadMember <https://ap.cim4.eu/AssessedElement/2.4>,
         <https://ap.cim4.eu/AvailabilitySchedule/2.4>,
         <https://ap.cim4.eu/Contingency/2.3>,

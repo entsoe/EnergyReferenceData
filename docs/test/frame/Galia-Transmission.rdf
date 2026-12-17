@@ -7,8 +7,8 @@
     <dcterms:identifier>188b7f96-efeb-4033-bdfc-e5f1e915cef1</dcterms:identifier>
     <skos:prefLabel xml:lang="en">Galia-Transmission</skos:prefLabel>
   </provcim:Frame>
-  <qudt:QuantityValue rdf:nodeID="A2">
-    <qudt:numericValue>420</qudt:numericValue>
+  <qudt:QuantityValue rdf:nodeID="A0">
+    <qudt:numericValue>130</qudt:numericValue>
     <qudt:unit rdf:resource="http://qudt.org/vocab/unit/KiloV"/>
   </qudt:QuantityValue>
   <geo:Geometry rdf:nodeID="A1">
@@ -36,8 +36,8 @@
 		  ]]&#13;
 		}</geo:asGeoJSON>
   </geo:Geometry>
-  <qudt:QuantityValue rdf:nodeID="A0">
-    <qudt:numericValue>130</qudt:numericValue>
+  <qudt:QuantityValue rdf:nodeID="A2">
+    <qudt:numericValue>420</qudt:numericValue>
     <qudt:unit rdf:resource="http://qudt.org/vocab/unit/KiloV"/>
   </qudt:QuantityValue>
 </rdf:RDF>

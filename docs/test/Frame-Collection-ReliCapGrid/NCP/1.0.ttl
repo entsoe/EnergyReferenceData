@@ -9,7 +9,7 @@
 @prefix unit: <http://qudt.org/vocab/unit/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://energy.referencedata.eu/Frame-Collection-ReliCapGrid/NCP/1.0> a dcat:Dataset ;
+<https://energy.referencedata.eu/test/Frame-Collection-ReliCapGrid/NCP/1.0> a dcat:Dataset ;
     dcterms:accessRights <https://energy.referencedata.eu/Confidentiality/Public> ;
     dcterms:description "Reference dataset containing recognized frame identities for use area of responsebility."@en ;
     dcterms:hasPart <https://energy.referencedata.eu/test/FrameScheme/NCP/1.0#collection_ncp_frame> ;
@@ -23,7 +23,7 @@
     skos:definition "Reference dataset listing recognized frame that should be use in dcterms:spatial."@en ;
     skos:prefLabel "Energy Reference Data Frame Collection for ReliCapGrid"@en ;
     adms:versionNotes "Initial version of the Energy Reference Data Frame Collection that is part of the ReliCapGrid ENTSO-E test model."@en ;
-    dcat:isVersionOf <https://energy.referencedata.eu/Frame-Collection-ReliCapGrid> ;
+    dcat:isVersionOf <https://energy.referencedata.eu/test/Frame-Collection-ReliCapGrid> ;
     dcat:version "1.0.0" ;
     prov:generatedAtTime "2026-08-08T00:00:00+00:00"^^xsd:dateTime .
 

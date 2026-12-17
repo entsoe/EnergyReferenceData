@@ -61,7 +61,10 @@
         }
     ],
     "http://purl.org/dc/terms/identifier": "087af3e6-f30e-45bc-ad4a-5c53d321716a",
-    "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Namespace and profile supported by NCP 2.5\"@en",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Namespace and profile supported by NCP 2.5"
+    },
     "@context": {
         "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
         "@dcterms": "http://purl.org/dc/terms/",

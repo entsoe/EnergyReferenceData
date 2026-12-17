@@ -191,6 +191,10 @@ def publish_resource_dataset(source, publish_item, publication_base_path,
         "concept_unit": "resource" if count == 1 else "resources",
         "copy_icon": COPY_ICON,
         "source": Path(source).name,
+        # Used by publish.py to spot older versions and duplicates of main schemes.
+        "is_version_of": _resource_of(header, "isVersionOf"),
+        "raw_identifier": _first_text(header, ("identifier",)),
+        "raw_version": _first_text(header, ("version", "versionInfo")),
     }
 
     # Human-readable listing page at the dataset's address. Written after
@@ -208,6 +212,13 @@ def external_row(uri, label, kind, description):
     return resource_table_row_external_html_template.format(
         url=escape(uri), prefLabel=escape(label), type=escape(kind),
         definition=escape(description), identifier=escape(uri))
+
+
+def _resource_of(node, key):
+    for child in node:
+        if _local(child.tag) == key:
+            return child.get(f"{RDF}resource", "")
+    return ""
 
 
 def _copy(node):

@@ -57,7 +57,10 @@
                 }
             ],
             "http://purl.org/dc/terms/identifier": "77802eb8-a069-490e-98be-54032ca9cc8e",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Namespace and profile supported by NCP 2.4.1\"@en"
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Namespace and profile supported by NCP 2.4.1"
+            }
         },
         {
             "@id": "https://energy.referencedata.eu/NCP/2.4#support_NC_2_4_of_NCP_2_4_1",
@@ -115,7 +118,10 @@
                     "@id": "https://ap.cim4.eu/ObjectRegistry/2.2"
                 }
             ],
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Profiles in the NCP 2.4.1 release that are supported by vocabulary nc 2.4\"@en"
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Profiles in the NCP 2.4.1 release that are supported by vocabulary nc 2.4"
+            }
         }
     ],
     "@context": {

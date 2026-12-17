@@ -1,34 +1,202 @@
 {
     "@graph": [
         {
-            "@id": "https://ap.cim4.eu/MonitoringArea/2.3",
+            "@id": "https://ap.cim4.eu/AvailabilitySchedule/2.3",
             "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Monitoring Area (MA) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation.\"@en",
-            "http://purl.org/dc/terms/identifier": "c4ed1859-ebeb-4a37-a67a-b5f761f428b8",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Availability Schedule (AS) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation."
+            },
+            "http://purl.org/dc/terms/identifier": "a4807e38-8e80-4681-b57c-8f861918ea9a",
             "http://www.w3.org/ns/dx/prof/isProfileOf": {
                 "@id": "https://cim4.eu/ns/nc/2.4"
             },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Monitoring Area (MA) Application Profile 2.3\"@en"
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Availability Schedule (AS) Application Profile 2.3"
+            }
         },
         {
-            "@id": "https://ap.cim4.eu/EquipmentReliability/2.5",
+            "@id": "https://ap.cim4.eu/Contingency/2.3",
             "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Equipment Reliability (ER) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation.\"@en",
-            "http://purl.org/dc/terms/identifier": "86464d4b-f90d-4dc4-bfcf-9425a199f505",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Contingency (CO) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation."
+            },
+            "http://purl.org/dc/terms/identifier": "51c5cdce-912c-41be-9aa9-578a152ddc89",
+            "http://www.w3.org/ns/dx/prof/isProfileOf": {
+                "@id": "https://cim4.eu/ns/nc/2.4"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Contingency (CO) Application Profile 2.3"
+            }
+        },
+        {
+            "@id": "https://ap.cim4.eu/RemedialAction/2.5",
+            "@type": "http://www.w3.org/ns/dx/prof/Profile",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Remedial Action (RA) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation."
+            },
+            "http://purl.org/dc/terms/identifier": "82218a22-952c-4dbb-8fc0-7ceb7a986744",
             "http://www.w3.org/ns/dx/prof/isProfileOf": {
                 "@id": "https://cim4.eu/ns/nc/2.5"
             },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Equipment Reliability (ER) Application Profile 2.5\"@en"
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Remedial Action (RA) Application Profile 2.5"
+            }
         },
         {
-            "@id": "https://ap.cim4.eu/RemedialAction/2.4",
+            "@id": "https://energy.referencedata.eu/ConformTo-Collection/NCP/2.5",
+            "@type": "http://www.w3.org/ns/dcat#Dataset",
+            "http://purl.org/dc/terms/accessRights": {
+                "@id": "https://energy.referencedata.eu/Confidentiality/Public"
+            },
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "ConformTo Collection that identifies the vocabulary version and profiles that are part of the release, in addition to identifying profile conformance to a previous vocabulary version."
+            },
+            "http://www.w3.org/ns/prov#generatedAtTime": "2026-08-12T10:00:00Z",
+            "http://purl.org/dc/terms/hasPart": {
+                "@id": "https://energy.referencedata.eu/NCP/2.5#collection_ncp_2_5_release"
+            },
+            "http://purl.org/dc/terms/identifier": "5e1aee78-7829-4252-a58e-3c095a330261",
+            "http://www.w3.org/ns/dcat#isVersionOf": {
+                "@id": "https://energy.referencedata.eu/ConformTo-Collection/NCP"
+            },
+            "http://purl.org/dc/terms/issued": "2026-08-12T10:00:00Z",
+            "http://purl.org/dc/terms/license": {
+                "@id": "https://creativecommons.org/licenses/by/4.0/"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Network Code Profile 2.5 ConformTo Collection"
+            },
+            "http://purl.org/dc/terms/publisher": {
+                "@id": "https://www.entsoe.eu/"
+            },
+            "http://purl.org/dc/terms/rights": "Copyright",
+            "http://purl.org/dc/terms/rightsHolder": "ENTSO-E",
+            "http://purl.org/dc/terms/title": "ConformTo-Collection-NCP-2-5_RD",
+            "http://www.w3.org/ns/dcat#version": "1.0.0",
+            "http://www.w3.org/ns/adms#versionNotes": {
+                "@language": "en",
+                "@value": "Inital version of this reference data"
+            }
+        },
+        {
+            "@id": "https://ap.cim4.eu/StateInstructionSchedule/2.5",
             "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Remedial Action (RA) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation.\"@en",
-            "http://purl.org/dc/terms/identifier": "dea53891-6fc6-4abb-bf98-fc927a859a26",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "State Instruction Schedule (SIS) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation."
+            },
+            "http://purl.org/dc/terms/identifier": "631c47da-6dfd-498a-9068-4ab6c981a5b4",
+            "http://www.w3.org/ns/dx/prof/isProfileOf": {
+                "@id": "https://cim4.eu/ns/nc/2.5"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "State Instruction Schedule (SIS) Application Profile 2.5"
+            }
+        },
+        {
+            "@id": "https://ap.cim4.eu/SteadyStateHypothesisSchedule/1.1",
+            "@type": "http://www.w3.org/ns/dx/prof/Profile",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Steady State Hypothesis Schedule (SHS) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation."
+            },
+            "http://purl.org/dc/terms/identifier": "7b7c3d46-881e-4239-9332-e11501d54aac",
             "http://www.w3.org/ns/dx/prof/isProfileOf": {
                 "@id": "https://cim4.eu/ns/nc/2.4"
             },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Remedial Action (RA) Application Profile 2.4\"@en"
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Steady State Hypothesis Schedule (SHS) Application Profile 1.1"
+            }
+        },
+        {
+            "@id": "https://ap.cim4.eu/GridDisturbance/1.1",
+            "@type": "http://www.w3.org/ns/dx/prof/Profile",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Grid Disturbance (GD) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation."
+            },
+            "http://purl.org/dc/terms/identifier": "e5c004b7-3cd5-424b-8793-a0658d3d62fc",
+            "http://www.w3.org/ns/dx/prof/isProfileOf": {
+                "@id": "https://cim4.eu/ns/nc/2.4"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Grid Disturbance (GD) Application Profile 1.1"
+            }
+        },
+        {
+            "@id": "https://ap.cim4.eu/SensitivityMatrix/2.3",
+            "@type": "http://www.w3.org/ns/dx/prof/Profile",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Sensitivity Matrix (SM) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation."
+            },
+            "http://purl.org/dc/terms/identifier": "8d67e498-9a42-453e-bbb1-dccd8554eabb",
+            "http://www.w3.org/ns/dx/prof/isProfileOf": {
+                "@id": "https://cim4.eu/ns/nc/2.4"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Sensitivity Matrix (SM) Application Profile 2.3"
+            }
+        },
+        {
+            "@id": "http://iec.ch/TC57/61970-552/ModelDescription/1",
+            "@type": "http://www.w3.org/ns/dx/prof/Profile",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "File Header (FH) application profile that is part of the CGMES profile set."
+            },
+            "http://purl.org/dc/terms/identifier": "34e165a5-ff1c-4bb8-9607-813a22077fc1",
+            "http://www.w3.org/ns/dx/prof/isProfileOf": {
+                "@id": "https://cim4.eu/ns/cgmes/3.0"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "File Header (FH) Application Profile 3.0"
+            }
+        },
+        {
+            "@id": "https://ap.cim4.eu/SecurityAnalysisResult/2.5",
+            "@type": "http://www.w3.org/ns/dx/prof/Profile",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Security Analysis Result (SAR) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation."
+            },
+            "http://purl.org/dc/terms/identifier": "71c7ee56-c315-47ec-8557-6af0649b3068",
+            "http://www.w3.org/ns/dx/prof/isProfileOf": {
+                "@id": "https://cim4.eu/ns/nc/2.4"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Security Analysis Result (SAR) Application Profile 2.5"
+            }
+        },
+        {
+            "@id": "http://iec.ch/TC57/ns/CIM/Dynamics-EU/1.0",
+            "@type": "http://www.w3.org/ns/dx/prof/Profile",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Dynamics (DY) application profile that is part of the CGMES profile set."
+            },
+            "http://purl.org/dc/terms/identifier": "f16c8167-ad8a-4886-9a86-76d89fcbdb64",
+            "http://www.w3.org/ns/dx/prof/isProfileOf": {
+                "@id": "https://cim4.eu/ns/cgmes/3.0"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Dynamics (DY) Application Profile 3.0"
+            }
         },
         {
             "@id": "https://energy.referencedata.eu/NCP/2.4#support_NC_2_4_of_NCP_2_4_1",
@@ -86,17 +254,256 @@
                     "@id": "https://ap.cim4.eu/ObjectRegistry/2.2"
                 }
             ],
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Profiles in the NCP 2.4.1 release that are supported by vocabulary nc 2.4\"@en"
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Profiles in the NCP 2.4.1 release that are supported by vocabulary nc 2.4"
+            }
+        },
+        {
+            "@id": "https://ap.cim4.eu/PowerSchedule/2.5",
+            "@type": "http://www.w3.org/ns/dx/prof/Profile",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Power Schedule (PS) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation."
+            },
+            "http://purl.org/dc/terms/identifier": "65654a2b-6b21-4b00-b299-2393630ff293",
+            "http://www.w3.org/ns/dx/prof/isProfileOf": {
+                "@id": "https://cim4.eu/ns/nc/2.5"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Power Schedule (PS) Application Profile 2.5"
+            }
+        },
+        {
+            "@id": "https://cim4.eu/ns/cgmes/3.0",
+            "@type": [
+                "http://purl.org/dc/terms/Standard",
+                "http://www.w3.org/ns/adms#SemanticAsset"
+            ],
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Common Grid Model Exchange Standard vocabulary based on the IEC Common Information Model (CIM)."
+            },
+            "http://purl.org/dc/terms/identifier": "3988d718-fa27-4834-9644-bd9e5c01069d",
+            "http://www.w3.org/ns/dcat#isVersionOf": {
+                "@id": "http://iec.ch/TC57/CIM100"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "CIM4EU CGMES vocabulary 3.0.0"
+            },
+            "http://www.w3.org/ns/dcat#version": "3.0.0"
+        },
+        {
+            "@id": "https://ap.cim4.eu/StateInstructionSchedule/2.4",
+            "@type": "http://www.w3.org/ns/dx/prof/Profile",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "State Instruction Schedule (SIS) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation."
+            },
+            "http://purl.org/dc/terms/identifier": "11a0cfd3-6b2c-4566-8557-a11ee6412a68",
+            "http://www.w3.org/ns/dx/prof/isProfileOf": {
+                "@id": "https://cim4.eu/ns/nc/2.4"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "State Instruction Schedule (SIS) Application Profile 2.4"
+            }
+        },
+        {
+            "@id": "https://ap.cim4.eu/EquipmentReliability/2.5",
+            "@type": "http://www.w3.org/ns/dx/prof/Profile",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Equipment Reliability (ER) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation."
+            },
+            "http://purl.org/dc/terms/identifier": "86464d4b-f90d-4dc4-bfcf-9425a199f505",
+            "http://www.w3.org/ns/dx/prof/isProfileOf": {
+                "@id": "https://cim4.eu/ns/nc/2.5"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Equipment Reliability (ER) Application Profile 2.5"
+            }
+        },
+        {
+            "@id": "http://iec.ch/TC57/ns/CIM/CoreEquipment-EU/3.0",
+            "@type": "http://www.w3.org/ns/dx/prof/Profile",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Core Equipment (EQ) application profile that is part of the CGMES profile set."
+            },
+            "http://purl.org/dc/terms/identifier": "b30f9e9a-7305-454b-a509-d28e5651d662",
+            "http://www.w3.org/ns/dx/prof/isProfileOf": {
+                "@id": "https://cim4.eu/ns/cgmes/3.0"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Core Equipment (EQ) Application Profile 3.0"
+            }
         },
         {
             "@id": "https://ap.cim4.eu/PowerSchedule/2.4",
             "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Power Schedule (PS) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation.\"@en",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Power Schedule (PS) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation."
+            },
             "http://purl.org/dc/terms/identifier": "df458386-c7a4-4225-9b4e-25fde7617b87",
             "http://www.w3.org/ns/dx/prof/isProfileOf": {
                 "@id": "https://cim4.eu/ns/nc/2.4"
             },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Power Schedule (PS) Application Profile 2.4\"@en"
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Power Schedule (PS) Application Profile 2.4"
+            }
+        },
+        {
+            "@id": "https://ap.cim4.eu/SteadyStateInstruction/2.5",
+            "@type": "http://www.w3.org/ns/dx/prof/Profile",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Steady State Instruction (SSI) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation."
+            },
+            "http://purl.org/dc/terms/identifier": "45c085b8-5b83-43b6-9ad8-85d9caba8bb4",
+            "http://www.w3.org/ns/dx/prof/isProfileOf": {
+                "@id": "https://cim4.eu/ns/nc/2.5"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Steady State Instruction (SSI) Application Profile 2.5"
+            }
+        },
+        {
+            "@id": "https://ap.cim4.eu/ImpactAssessmentMatrix/2.4",
+            "@type": "http://www.w3.org/ns/dx/prof/Profile",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Impact Assessment matrix (IAM) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation."
+            },
+            "http://purl.org/dc/terms/identifier": "ed3fe9f6-1e1a-402a-a51d-5ede6a4f42c5",
+            "http://www.w3.org/ns/dx/prof/isProfileOf": {
+                "@id": "https://cim4.eu/ns/nc/2.4"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Impact Assessment matrix (IAM) Application Profile 2.4"
+            }
+        },
+        {
+            "@id": "https://ap.cim4.eu/AssessedElement/2.4",
+            "@type": "http://www.w3.org/ns/dx/prof/Profile",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Assessed Element (AE) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation."
+            },
+            "http://purl.org/dc/terms/identifier": "abda8121-7278-473a-bd5c-14f5849ef25d",
+            "http://www.w3.org/ns/dx/prof/isProfileOf": {
+                "@id": "https://cim4.eu/ns/nc/2.4"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Assessed Element (AE) Application Profile 2.4"
+            }
+        },
+        {
+            "@id": "http://iec.ch/TC57/ns/CIM/GeographicalLocation-EU/3.0",
+            "@type": "http://www.w3.org/ns/dx/prof/Profile",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Geographical Location (GL) application profile that is part of the CGMES profile set."
+            },
+            "http://purl.org/dc/terms/identifier": "9c39d5ca-111c-4fdf-811d-77a07e3b8fce",
+            "http://www.w3.org/ns/dx/prof/isProfileOf": {
+                "@id": "https://cim4.eu/ns/cgmes/3.0"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Geographical Location (GL) Application Profile 3.0"
+            }
+        },
+        {
+            "@id": "https://cim4.eu/ns/nc/2.5",
+            "@type": [
+                "http://purl.org/dc/terms/Standard",
+                "http://www.w3.org/ns/adms#SemanticAsset"
+            ],
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Network Code vocabulary developed by ENTSO-E to extend the IEC Common Information Model (CIM) and Common Grid Model Exchange Standard (CGMES) to address EU Network Code regulation."
+            },
+            "http://purl.org/dc/terms/identifier": "3a3b2848-572b-45e3-b567-b4aef7c89da4",
+            "http://www.w3.org/ns/dcat#isVersionOf": {
+                "@id": "https://cim4.eu/ns/nc"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "CIM4EU Network Code vocabulary 2.5.0"
+            },
+            "http://www.w3.org/ns/dcat#version": "2.5.0"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/CGMES/3.0#support_CIM17-2_of_CGMES_3_0",
+            "@type": "https://cim4.eu/ns/provcim#SupportedProfileCollection",
+            "https://cim4.eu/ns/provcim#forVocabulary": {
+                "@id": "https://cim4.eu/ns/cgmes/3.0"
+            },
+            "http://www.w3.org/ns/prov#hadMember": [
+                {
+                    "@id": "http://iec.ch/TC57/ns/CIM/Dynamics-EU/1.0"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/ns/CIM/EquipmentBoundary-EU/3.0"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/ns/CIM/ShortCircuit-EU/3.0"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/ns/CIM/DiagramLayout-EU/3.0"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/ns/CIM/StateVariables-EU/3.0"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/ns/CIM/CoreEquipment-EU/3.0"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/ns/CIM/Topology-EU/3.0"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/ns/CIM/GeographicalLocation-EU/3.0"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/ns/CIM/SteadyStateHypothesis-EU/3.0"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/ns/CIM/Operation-EU/3.0"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/61970-552/ModelDescription/1"
+                }
+            ],
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Profiles in the CGMES 3.0.0 release that are supported by vocabulary CGMES 3.0"
+            }
+        },
+        {
+            "@id": "https://ap.cim4.eu/RemedialAction/2.4",
+            "@type": "http://www.w3.org/ns/dx/prof/Profile",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Remedial Action (RA) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation."
+            },
+            "http://purl.org/dc/terms/identifier": "dea53891-6fc6-4abb-bf98-fc927a859a26",
+            "http://www.w3.org/ns/dx/prof/isProfileOf": {
+                "@id": "https://cim4.eu/ns/nc/2.4"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Remedial Action (RA) Application Profile 2.4"
+            }
         },
         {
             "@id": "https://energy.referencedata.eu/NCP/2.5#collection_ncp_2_5_release",
@@ -161,189 +568,213 @@
                 }
             ],
             "http://purl.org/dc/terms/identifier": "087af3e6-f30e-45bc-ad4a-5c53d321716a",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Namespace and profile supported by NCP 2.5\"@en"
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Namespace and profile supported by NCP 2.5"
+            }
         },
         {
             "@id": "https://ap.cim4.eu/AvailabilitySchedule/2.4",
             "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Availability Schedule (AS) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation.\"@en",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Availability Schedule (AS) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation."
+            },
             "http://purl.org/dc/terms/identifier": "222209f0-78d1-44f3-bbba-8f616346bf26",
             "http://www.w3.org/ns/dx/prof/isProfileOf": {
                 "@id": "https://cim4.eu/ns/nc/2.5"
             },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Availability Schedule (AS) Application Profile 2.4\"@en"
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Availability Schedule (AS) Application Profile 2.4"
+            }
         },
         {
-            "@id": "http://iec.ch/TC57/61970-552/ModelDescription/1",
+            "@id": "http://iec.ch/TC57/ns/CIM/StateVariables-EU/3.0",
             "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"File Header (FH) application profile that is part of the CGMES profile set.\"@en",
-            "http://purl.org/dc/terms/identifier": "34e165a5-ff1c-4bb8-9607-813a22077fc1",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "State Variables (SV) application profile that is part of the CGMES profile set."
+            },
+            "http://purl.org/dc/terms/identifier": "1aab9552-4f50-4fce-997d-cc7505206761",
             "http://www.w3.org/ns/dx/prof/isProfileOf": {
                 "@id": "https://cim4.eu/ns/cgmes/3.0"
             },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"File Header (FH) Application Profile 3.0\"@en"
-        },
-        {
-            "@id": "https://ap.cim4.eu/Contingency/2.3",
-            "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Contingency (CO) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation.\"@en",
-            "http://purl.org/dc/terms/identifier": "51c5cdce-912c-41be-9aa9-578a152ddc89",
-            "http://www.w3.org/ns/dx/prof/isProfileOf": {
-                "@id": "https://cim4.eu/ns/nc/2.4"
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Contingency (CO) Application Profile 2.3\"@en"
-        },
-        {
-            "@id": "http://iec.ch/TC57/ns/CIM/GeographicalLocation-EU/3.0",
-            "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Geographical Location (GL) application profile that is part of the CGMES profile set.\"@en",
-            "http://purl.org/dc/terms/identifier": "9c39d5ca-111c-4fdf-811d-77a07e3b8fce",
-            "http://www.w3.org/ns/dx/prof/isProfileOf": {
-                "@id": "https://cim4.eu/ns/cgmes/3.0"
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Geographical Location (GL) Application Profile 3.0\"@en"
-        },
-        {
-            "@id": "http://iec.ch/TC57/ns/CIM/Dynamics-EU/1.0",
-            "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Dynamics (DY) application profile that is part of the CGMES profile set.\"@en",
-            "http://purl.org/dc/terms/identifier": "f16c8167-ad8a-4886-9a86-76d89fcbdb64",
-            "http://www.w3.org/ns/dx/prof/isProfileOf": {
-                "@id": "https://cim4.eu/ns/cgmes/3.0"
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Dynamics (DY) Application Profile 3.0\"@en"
-        },
-        {
-            "@id": "http://iec.ch/TC57/ns/CIM/CoreEquipment-EU/3.0",
-            "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Core Equipment (EQ) application profile that is part of the CGMES profile set.\"@en",
-            "http://purl.org/dc/terms/identifier": "b30f9e9a-7305-454b-a509-d28e5651d662",
-            "http://www.w3.org/ns/dx/prof/isProfileOf": {
-                "@id": "https://cim4.eu/ns/cgmes/3.0"
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Core Equipment (EQ) Application Profile 3.0\"@en"
-        },
-        {
-            "@id": "https://ap.cim4.eu/PowerSystemProject/2.3",
-            "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Power Syatem Project (PSP) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation.\"@en",
-            "http://purl.org/dc/terms/identifier": "92ab9b4c-927a-4049-bcdb-8185e8efba12",
-            "http://www.w3.org/ns/dx/prof/isProfileOf": {
-                "@id": "https://cim4.eu/ns/nc/2.4"
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Power Syatem Project (PSP) Application Profile 2.3\"@en"
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "State Variables (SV) Application Profile 3.0"
+            }
         },
         {
             "@id": "http://iec.ch/TC57/ns/CIM/Topology-EU/3.0",
             "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Topology (TP) application profile that is part of the CGMES profile set.\"@en",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Topology (TP) application profile that is part of the CGMES profile set."
+            },
             "http://purl.org/dc/terms/identifier": "ed27df78-26d3-460c-a5e8-3a1bc432bc8c",
             "http://www.w3.org/ns/dx/prof/isProfileOf": {
                 "@id": "https://cim4.eu/ns/cgmes/3.0"
             },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Topology (TP) Application Profile 3.0\"@en"
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Topology (TP) Application Profile 3.0"
+            }
         },
         {
-            "@id": "https://energy.referencedata.eu/ConformTo-Collection/NCP/2.5",
-            "@type": "http://www.w3.org/ns/dcat#Dataset",
-            "http://purl.org/dc/terms/accessRights": {
-                "@id": "https://energy.referencedata.eu/Confidentiality/Public"
-            },
-            "http://purl.org/dc/terms/description": "\"ConformTo Collection that identifies the vocabulary version and profiles that are part of the release, in addition to identifying profile conformance to a previous vocabulary version.\"@en",
-            "http://www.w3.org/ns/prov#generatedAtTime": "2026-08-12T10:00:00Z",
-            "http://purl.org/dc/terms/hasPart": {
-                "@id": "https://energy.referencedata.eu/NCP/2.5#collection_ncp_2_5_release"
-            },
-            "http://purl.org/dc/terms/identifier": "5e1aee78-7829-4252-a58e-3c095a330261",
-            "http://www.w3.org/ns/dcat#isVersionOf": {
-                "@id": "https://energy.referencedata.eu/ConformTo-Collection/NCP"
-            },
-            "http://purl.org/dc/terms/issued": "2026-08-12T10:00:00Z",
-            "http://purl.org/dc/terms/license": {
-                "@id": "https://creativecommons.org/licenses/by/4.0/"
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Network Code Profile 2.5 ConformTo Collection\"@en",
-            "http://purl.org/dc/terms/publisher": {
-                "@id": "https://www.entsoe.eu/"
-            },
-            "http://purl.org/dc/terms/rights": "Copyright",
-            "http://purl.org/dc/terms/rightsHolder": "ENTSO-E",
-            "http://purl.org/dc/terms/title": "ConformTo-Collection-NCP-2-5_RD",
-            "http://www.w3.org/ns/dcat#version": "1.0.0",
-            "http://www.w3.org/ns/adms#versionNotes": "\"Inital version of this reference data\"@en"
-        },
-        {
-            "@id": "https://ap.cim4.eu/AssessedElement/2.4",
+            "@id": "https://ap.cim4.eu/DatasetMetadata/3.0",
             "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Assessed Element (AE) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation.\"@en",
-            "http://purl.org/dc/terms/identifier": "abda8121-7278-473a-bd5c-14f5849ef25d",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Dataset Metadata (DM) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation."
+            },
+            "http://purl.org/dc/terms/identifier": "84aed8b3-54f1-4fdf-9577-097f04e620ef",
+            "http://www.w3.org/ns/dx/prof/isProfileOf": {
+                "@id": "https://cim4.eu/ns/nc/2.5"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Dataset Metadata (DM) Application Profile 3.0"
+            }
+        },
+        {
+            "@id": "https://ap.cim4.eu/PowerSystemProject/2.3",
+            "@type": "http://www.w3.org/ns/dx/prof/Profile",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Power Syatem Project (PSP) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation."
+            },
+            "http://purl.org/dc/terms/identifier": "92ab9b4c-927a-4049-bcdb-8185e8efba12",
             "http://www.w3.org/ns/dx/prof/isProfileOf": {
                 "@id": "https://cim4.eu/ns/nc/2.4"
             },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Assessed Element (AE) Application Profile 2.4\"@en"
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Power Syatem Project (PSP) Application Profile 2.3"
+            }
         },
         {
             "@id": "http://iec.ch/TC57/ns/CIM/Operation-EU/3.0",
             "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Operation (OP) application profile that is part of the CGMES profile set.\"@en",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Operation (OP) application profile that is part of the CGMES profile set."
+            },
             "http://purl.org/dc/terms/identifier": "59b998f8-de06-4b51-bba5-663e7ea5e6a6",
             "http://www.w3.org/ns/dx/prof/isProfileOf": {
                 "@id": "https://cim4.eu/ns/cgmes/3.0"
             },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Operation (OP) Application Profile 3.0\"@en"
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Operation (OP) Application Profile 3.0"
+            }
         },
         {
-            "@id": "https://energy.referencedata.eu/CGMES/3.0#support_CIM17-2_of_CGMES_3_0",
-            "@type": "https://cim4.eu/ns/provcim#SupportedProfileCollection",
-            "https://cim4.eu/ns/provcim#forVocabulary": {
+            "@id": "https://ap.cim4.eu/ObjectRegistry/3.0",
+            "@type": "http://www.w3.org/ns/dx/prof/Profile",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Object Registry (OR) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation."
+            },
+            "http://purl.org/dc/terms/identifier": "d0e8d9a9-9b6e-418d-896d-f647a7301d56",
+            "http://www.w3.org/ns/dx/prof/isProfileOf": {
+                "@id": "https://cim4.eu/ns/nc/2.5"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Object Registry (OR) Application Profile 3.0"
+            }
+        },
+        {
+            "@id": "http://iec.ch/TC57/ns/CIM/SteadyStateHypothesis-EU/3.0",
+            "@type": "http://www.w3.org/ns/dx/prof/Profile",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Steady State Hypothesis (SSH) application profile that is part of the CGMES profile set."
+            },
+            "http://purl.org/dc/terms/identifier": "8faa57aa-fc7b-4970-8ab0-ec77ecbb3430",
+            "http://www.w3.org/ns/dx/prof/isProfileOf": {
                 "@id": "https://cim4.eu/ns/cgmes/3.0"
             },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Steady State Hypothesis (SSH) Application Profile 3.0"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/CGMES/3.0#collection_3_0_0_release",
+            "@type": "http://www.w3.org/ns/prov#Collection",
             "http://www.w3.org/ns/prov#hadMember": [
                 {
-                    "@id": "http://iec.ch/TC57/ns/CIM/Dynamics-EU/1.0"
-                },
-                {
-                    "@id": "http://iec.ch/TC57/ns/CIM/EquipmentBoundary-EU/3.0"
+                    "@id": "http://iec.ch/TC57/ns/CIM/SteadyStateHypothesis-EU/3.0"
                 },
                 {
                     "@id": "http://iec.ch/TC57/ns/CIM/ShortCircuit-EU/3.0"
                 },
                 {
-                    "@id": "http://iec.ch/TC57/ns/CIM/DiagramLayout-EU/3.0"
+                    "@id": "https://cim4.eu/ns/cgmes/3.0"
                 },
                 {
-                    "@id": "http://iec.ch/TC57/ns/CIM/StateVariables-EU/3.0"
+                    "@id": "http://iec.ch/TC57/61970-552/ModelDescription/1"
                 },
                 {
-                    "@id": "http://iec.ch/TC57/ns/CIM/CoreEquipment-EU/3.0"
+                    "@id": "http://iec.ch/TC57/ns/CIM/Dynamics-EU/1.0"
                 },
                 {
                     "@id": "http://iec.ch/TC57/ns/CIM/Topology-EU/3.0"
                 },
                 {
-                    "@id": "http://iec.ch/TC57/ns/CIM/GeographicalLocation-EU/3.0"
+                    "@id": "http://iec.ch/TC57/ns/CIM/StateVariables-EU/3.0"
                 },
                 {
-                    "@id": "http://iec.ch/TC57/ns/CIM/SteadyStateHypothesis-EU/3.0"
+                    "@id": "http://iec.ch/TC57/ns/CIM/DiagramLayout-EU/3.0"
                 },
                 {
                     "@id": "http://iec.ch/TC57/ns/CIM/Operation-EU/3.0"
                 },
                 {
-                    "@id": "http://iec.ch/TC57/61970-552/ModelDescription/1"
+                    "@id": "http://iec.ch/TC57/ns/CIM/CoreEquipment-EU/3.0"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/ns/CIM/EquipmentBoundary-EU/3.0"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/ns/CIM/GeographicalLocation-EU/3.0"
                 }
             ],
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Profiles in the CGMES 3.0.0 release that are supported by vocabulary CGMES 3.0\"@en"
+            "http://purl.org/dc/terms/identifier": "b6d9eed4-9e01-4bfd-99d7-7109e521c8c4"
         },
         {
-            "@id": "https://ap.cim4.eu/StateInstructionSchedule/2.4",
+            "@id": "https://ap.cim4.eu/ObjectRegistry/2.2",
             "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"State Instruction Schedule (SIS) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation.\"@en",
-            "http://purl.org/dc/terms/identifier": "11a0cfd3-6b2c-4566-8557-a11ee6412a68",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Object Registry (OR) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation."
+            },
+            "http://purl.org/dc/terms/identifier": "442bd59a-ff8c-46df-b1fe-b65e4c2ce435",
             "http://www.w3.org/ns/dx/prof/isProfileOf": {
                 "@id": "https://cim4.eu/ns/nc/2.4"
             },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"State Instruction Schedule (SIS) Application Profile 2.4\"@en"
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Object Registry (OR) Application Profile 2.2"
+            }
+        },
+        {
+            "@id": "http://iec.ch/TC57/ns/CIM/DiagramLayout-EU/3.0",
+            "@type": "http://www.w3.org/ns/dx/prof/Profile",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Diagram Layout (DL) application profile that is part of the CGMES profile set."
+            },
+            "http://purl.org/dc/terms/identifier": "5c35281c-faaa-4b32-b513-bda9e5b393a4",
+            "http://www.w3.org/ns/dx/prof/isProfileOf": {
+                "@id": "https://cim4.eu/ns/cgmes/3.0"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Diagram Layout (DL) Application Profile 3.0"
+            }
         },
         {
             "@id": "https://energy.referencedata.eu/NCP/2.4#collection_ncp_2_4_release",
@@ -402,97 +833,90 @@
                 }
             ],
             "http://purl.org/dc/terms/identifier": "77802eb8-a069-490e-98be-54032ca9cc8e",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Namespace and profile supported by NCP 2.4.1\"@en"
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Namespace and profile supported by NCP 2.4.1"
+            }
         },
         {
-            "@id": "https://ap.cim4.eu/ObjectRegistry/3.0",
+            "@id": "http://iec.ch/TC57/ns/CIM/EquipmentBoundary-EU/3.0",
             "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Object Registry (OR) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation.\"@en",
-            "http://purl.org/dc/terms/identifier": "d0e8d9a9-9b6e-418d-896d-f647a7301d56",
-            "http://www.w3.org/ns/dx/prof/isProfileOf": {
-                "@id": "https://cim4.eu/ns/nc/2.5"
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Equipment Boundary (EQBD) application profile that is part of the CGMES profile set."
             },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Object Registry (OR) Application Profile 3.0\"@en"
+            "http://purl.org/dc/terms/identifier": "c651d71d-6d11-4ac3-87d4-bc4489118f5c",
+            "http://www.w3.org/ns/dx/prof/isProfileOf": {
+                "@id": "https://cim4.eu/ns/cgmes/3.0"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Equipment Boundary (EQBD) Application Profile 3.0"
+            }
         },
         {
-            "@id": "https://ap.cim4.eu/ObjectRegistry/2.2",
+            "@id": "https://ap.cim4.eu/MonitoringArea/2.3",
             "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Object Registry (OR) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation.\"@en",
-            "http://purl.org/dc/terms/identifier": "442bd59a-ff8c-46df-b1fe-b65e4c2ce435",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Monitoring Area (MA) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation."
+            },
+            "http://purl.org/dc/terms/identifier": "c4ed1859-ebeb-4a37-a67a-b5f761f428b8",
             "http://www.w3.org/ns/dx/prof/isProfileOf": {
                 "@id": "https://cim4.eu/ns/nc/2.4"
             },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Object Registry (OR) Application Profile 2.2\"@en"
-        },
-        {
-            "@id": "https://ap.cim4.eu/SecurityAnalysisResult/2.5",
-            "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Security Analysis Result (SAR) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation.\"@en",
-            "http://purl.org/dc/terms/identifier": "71c7ee56-c315-47ec-8557-6af0649b3068",
-            "http://www.w3.org/ns/dx/prof/isProfileOf": {
-                "@id": "https://cim4.eu/ns/nc/2.4"
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Security Analysis Result (SAR) Application Profile 2.5\"@en"
-        },
-        {
-            "@id": "https://ap.cim4.eu/DatasetMetadata/3.0",
-            "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Dataset Metadata (DM) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation.\"@en",
-            "http://purl.org/dc/terms/identifier": "84aed8b3-54f1-4fdf-9577-097f04e620ef",
-            "http://www.w3.org/ns/dx/prof/isProfileOf": {
-                "@id": "https://cim4.eu/ns/nc/2.5"
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Dataset Metadata (DM) Application Profile 3.0\"@en"
-        },
-        {
-            "@id": "https://ap.cim4.eu/RemedialAction/2.5",
-            "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Remedial Action (RA) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation.\"@en",
-            "http://purl.org/dc/terms/identifier": "82218a22-952c-4dbb-8fc0-7ceb7a986744",
-            "http://www.w3.org/ns/dx/prof/isProfileOf": {
-                "@id": "https://cim4.eu/ns/nc/2.5"
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Remedial Action (RA) Application Profile 2.5\"@en"
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Monitoring Area (MA) Application Profile 2.3"
+            }
         },
         {
             "@id": "https://ap.cim4.eu/SteadyStateInstruction/2.4",
             "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Steady State instruction (SSI) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation.\"@en",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Steady State instruction (SSI) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation."
+            },
             "http://purl.org/dc/terms/identifier": "77ea4261-d765-4d52-92e4-af6724786d2b",
             "http://www.w3.org/ns/dx/prof/isProfileOf": {
                 "@id": "https://cim4.eu/ns/nc/2.4"
             },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Steady State instruction (SSI) Application Profile 2.4\"@en"
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Steady State instruction (SSI) Application Profile 2.4"
+            }
         },
         {
-            "@id": "https://ap.cim4.eu/AvailabilitySchedule/2.3",
+            "@id": "https://ap.cim4.eu/RemedialActionSchedule/2.4",
             "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Availability Schedule (AS) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation.\"@en",
-            "http://purl.org/dc/terms/identifier": "a4807e38-8e80-4681-b57c-8f861918ea9a",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Remedial Action Schedule (RAS) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation."
+            },
+            "http://purl.org/dc/terms/identifier": "582ef478-a25f-4e90-9ab4-8db1d13fc509",
             "http://www.w3.org/ns/dx/prof/isProfileOf": {
                 "@id": "https://cim4.eu/ns/nc/2.4"
             },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Availability Schedule (AS) Application Profile 2.3\"@en"
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Remedial Action Schedule (RAS) Application Profile 2.4"
+            }
         },
         {
-            "@id": "https://ap.cim4.eu/GridDisturbance/1.1",
+            "@id": "https://ap.cim4.eu/EquipmentReliability/2.4",
             "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Grid Disturbance (GD) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation.\"@en",
-            "http://purl.org/dc/terms/identifier": "e5c004b7-3cd5-424b-8793-a0658d3d62fc",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Equipment Reliability (ER) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation."
+            },
+            "http://purl.org/dc/terms/identifier": "aa05839c-f3a5-49ce-a7c6-4273d57b81d1",
             "http://www.w3.org/ns/dx/prof/isProfileOf": {
                 "@id": "https://cim4.eu/ns/nc/2.4"
             },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Grid Disturbance (GD) Application Profile 1.1\"@en"
-        },
-        {
-            "@id": "https://ap.cim4.eu/SteadyStateHypothesisSchedule/1.1",
-            "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Steady State Hypothesis Schedule (SHS) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation.\"@en",
-            "http://purl.org/dc/terms/identifier": "7b7c3d46-881e-4239-9332-e11501d54aac",
-            "http://www.w3.org/ns/dx/prof/isProfileOf": {
-                "@id": "https://cim4.eu/ns/nc/2.4"
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Steady State Hypothesis Schedule (SHS) Application Profile 1.1\"@en"
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Equipment Reliability (ER) Application Profile 2.4"
+            }
         },
         {
             "@id": "https://cim4.eu/ns/nc/2.4",
@@ -500,204 +924,35 @@
                 "http://purl.org/dc/terms/Standard",
                 "http://www.w3.org/ns/adms#SemanticAsset"
             ],
-            "http://purl.org/dc/terms/description": "\"Network Code vocabulary developed by ENTSO-E to extend the IEC Common Information Model (CIM) and Common Grid Model Exchange Standard (CGMES) to address EU Network Code regulation.\"@en",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Network Code vocabulary developed by ENTSO-E to extend the IEC Common Information Model (CIM) and Common Grid Model Exchange Standard (CGMES) to address EU Network Code regulation."
+            },
             "http://purl.org/dc/terms/identifier": "a5a86407-14ff-462c-a98a-f0f0d4b9eaa9",
             "http://www.w3.org/ns/dcat#isVersionOf": {
                 "@id": "https://cim4.eu/ns/nc"
             },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"CIM4EU Network Code vocabulary 2.4.1\"@en",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "CIM4EU Network Code vocabulary 2.4.1"
+            },
             "http://www.w3.org/ns/dcat#version": "2.4.1"
-        },
-        {
-            "@id": "http://iec.ch/TC57/ns/CIM/SteadyStateHypothesis-EU/3.0",
-            "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Steady State Hypothesis (SSH) application profile that is part of the CGMES profile set.\"@en",
-            "http://purl.org/dc/terms/identifier": "8faa57aa-fc7b-4970-8ab0-ec77ecbb3430",
-            "http://www.w3.org/ns/dx/prof/isProfileOf": {
-                "@id": "https://cim4.eu/ns/cgmes/3.0"
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Steady State Hypothesis (SSH) Application Profile 3.0\"@en"
-        },
-        {
-            "@id": "https://ap.cim4.eu/SteadyStateInstruction/2.5",
-            "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Steady State Instruction (SSI) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation.\"@en",
-            "http://purl.org/dc/terms/identifier": "45c085b8-5b83-43b6-9ad8-85d9caba8bb4",
-            "http://www.w3.org/ns/dx/prof/isProfileOf": {
-                "@id": "https://cim4.eu/ns/nc/2.5"
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Steady State Instruction (SSI) Application Profile 2.5\"@en"
-        },
-        {
-            "@id": "https://cim4.eu/ns/nc/2.5",
-            "@type": [
-                "http://purl.org/dc/terms/Standard",
-                "http://www.w3.org/ns/adms#SemanticAsset"
-            ],
-            "http://purl.org/dc/terms/description": "\"Network Code vocabulary developed by ENTSO-E to extend the IEC Common Information Model (CIM) and Common Grid Model Exchange Standard (CGMES) to address EU Network Code regulation.\"@en",
-            "http://purl.org/dc/terms/identifier": "3a3b2848-572b-45e3-b567-b4aef7c89da4",
-            "http://www.w3.org/ns/dcat#isVersionOf": {
-                "@id": "https://cim4.eu/ns/nc"
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"CIM4EU Network Code vocabulary 2.5.0\"@en",
-            "http://www.w3.org/ns/dcat#version": "2.5.0"
-        },
-        {
-            "@id": "https://cim4.eu/ns/cgmes/3.0",
-            "@type": [
-                "http://purl.org/dc/terms/Standard",
-                "http://www.w3.org/ns/adms#SemanticAsset"
-            ],
-            "http://purl.org/dc/terms/description": "\"Common Grid Model Exchange Standard vocabulary based on the IEC Common Information Model (CIM).\"@en",
-            "http://purl.org/dc/terms/identifier": "3988d718-fa27-4834-9644-bd9e5c01069d",
-            "http://www.w3.org/ns/dcat#isVersionOf": {
-                "@id": "http://iec.ch/TC57/CIM100"
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"CIM4EU CGMES vocabulary 3.0.0\"@en",
-            "http://www.w3.org/ns/dcat#version": "3.0.0"
-        },
-        {
-            "@id": "https://energy.referencedata.eu/CGMES/3.0#collection_3_0_0_release",
-            "@type": "http://www.w3.org/ns/prov#Collection",
-            "http://www.w3.org/ns/prov#hadMember": [
-                {
-                    "@id": "http://iec.ch/TC57/ns/CIM/SteadyStateHypothesis-EU/3.0"
-                },
-                {
-                    "@id": "http://iec.ch/TC57/ns/CIM/ShortCircuit-EU/3.0"
-                },
-                {
-                    "@id": "https://cim4.eu/ns/cgmes/3.0"
-                },
-                {
-                    "@id": "http://iec.ch/TC57/61970-552/ModelDescription/1"
-                },
-                {
-                    "@id": "http://iec.ch/TC57/ns/CIM/Dynamics-EU/1.0"
-                },
-                {
-                    "@id": "http://iec.ch/TC57/ns/CIM/Topology-EU/3.0"
-                },
-                {
-                    "@id": "http://iec.ch/TC57/ns/CIM/StateVariables-EU/3.0"
-                },
-                {
-                    "@id": "http://iec.ch/TC57/ns/CIM/DiagramLayout-EU/3.0"
-                },
-                {
-                    "@id": "http://iec.ch/TC57/ns/CIM/Operation-EU/3.0"
-                },
-                {
-                    "@id": "http://iec.ch/TC57/ns/CIM/CoreEquipment-EU/3.0"
-                },
-                {
-                    "@id": "http://iec.ch/TC57/ns/CIM/EquipmentBoundary-EU/3.0"
-                },
-                {
-                    "@id": "http://iec.ch/TC57/ns/CIM/GeographicalLocation-EU/3.0"
-                }
-            ],
-            "http://purl.org/dc/terms/identifier": "b6d9eed4-9e01-4bfd-99d7-7109e521c8c4"
-        },
-        {
-            "@id": "https://ap.cim4.eu/EquipmentReliability/2.4",
-            "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Equipment Reliability (ER) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation.\"@en",
-            "http://purl.org/dc/terms/identifier": "aa05839c-f3a5-49ce-a7c6-4273d57b81d1",
-            "http://www.w3.org/ns/dx/prof/isProfileOf": {
-                "@id": "https://cim4.eu/ns/nc/2.4"
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Equipment Reliability (ER) Application Profile 2.4\"@en"
-        },
-        {
-            "@id": "http://iec.ch/TC57/ns/CIM/StateVariables-EU/3.0",
-            "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"State Variables (SV) application profile that is part of the CGMES profile set.\"@en",
-            "http://purl.org/dc/terms/identifier": "1aab9552-4f50-4fce-997d-cc7505206761",
-            "http://www.w3.org/ns/dx/prof/isProfileOf": {
-                "@id": "https://cim4.eu/ns/cgmes/3.0"
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"State Variables (SV) Application Profile 3.0\"@en"
-        },
-        {
-            "@id": "https://ap.cim4.eu/RemedialActionSchedule/2.4",
-            "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Remedial Action Schedule (RAS) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation.\"@en",
-            "http://purl.org/dc/terms/identifier": "582ef478-a25f-4e90-9ab4-8db1d13fc509",
-            "http://www.w3.org/ns/dx/prof/isProfileOf": {
-                "@id": "https://cim4.eu/ns/nc/2.4"
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Remedial Action Schedule (RAS) Application Profile 2.4\"@en"
-        },
-        {
-            "@id": "http://iec.ch/TC57/ns/CIM/EquipmentBoundary-EU/3.0",
-            "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Equipment Boundary (EQBD) application profile that is part of the CGMES profile set.\"@en",
-            "http://purl.org/dc/terms/identifier": "c651d71d-6d11-4ac3-87d4-bc4489118f5c",
-            "http://www.w3.org/ns/dx/prof/isProfileOf": {
-                "@id": "https://cim4.eu/ns/cgmes/3.0"
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Equipment Boundary (EQBD) Application Profile 3.0\"@en"
         },
         {
             "@id": "http://iec.ch/TC57/ns/CIM/ShortCircuit-EU/3.0",
             "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Short Circuit (SC) application profile that is part of the CGMES profile set.\"@en",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Short Circuit (SC) application profile that is part of the CGMES profile set."
+            },
             "http://purl.org/dc/terms/identifier": "99a006a8-065c-403a-a5e8-478518882507",
             "http://www.w3.org/ns/dx/prof/isProfileOf": {
                 "@id": "https://cim4.eu/ns/cgmes/3.0"
             },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Short Circuit (SC) Application Profile 3.0\"@en"
-        },
-        {
-            "@id": "https://ap.cim4.eu/StateInstructionSchedule/2.5",
-            "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"State Instruction Schedule (SIS) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation.\"@en",
-            "http://purl.org/dc/terms/identifier": "631c47da-6dfd-498a-9068-4ab6c981a5b4",
-            "http://www.w3.org/ns/dx/prof/isProfileOf": {
-                "@id": "https://cim4.eu/ns/nc/2.5"
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"State Instruction Schedule (SIS) Application Profile 2.5\"@en"
-        },
-        {
-            "@id": "https://ap.cim4.eu/PowerSchedule/2.5",
-            "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Power Schedule (PS) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation.\"@en",
-            "http://purl.org/dc/terms/identifier": "65654a2b-6b21-4b00-b299-2393630ff293",
-            "http://www.w3.org/ns/dx/prof/isProfileOf": {
-                "@id": "https://cim4.eu/ns/nc/2.5"
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Power Schedule (PS) Application Profile 2.5\"@en"
-        },
-        {
-            "@id": "https://ap.cim4.eu/ImpactAssessmentMatrix/2.4",
-            "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Impact Assessment matrix (IAM) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation.\"@en",
-            "http://purl.org/dc/terms/identifier": "ed3fe9f6-1e1a-402a-a51d-5ede6a4f42c5",
-            "http://www.w3.org/ns/dx/prof/isProfileOf": {
-                "@id": "https://cim4.eu/ns/nc/2.4"
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Impact Assessment matrix (IAM) Application Profile 2.4\"@en"
-        },
-        {
-            "@id": "https://ap.cim4.eu/SensitivityMatrix/2.3",
-            "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Sensitivity Matrix (SM) application profile that is part of the Network Code Profile (NCP) to address EU Network Code regulation.\"@en",
-            "http://purl.org/dc/terms/identifier": "8d67e498-9a42-453e-bbb1-dccd8554eabb",
-            "http://www.w3.org/ns/dx/prof/isProfileOf": {
-                "@id": "https://cim4.eu/ns/nc/2.4"
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Sensitivity Matrix (SM) Application Profile 2.3\"@en"
-        },
-        {
-            "@id": "http://iec.ch/TC57/ns/CIM/DiagramLayout-EU/3.0",
-            "@type": "http://www.w3.org/ns/dx/prof/Profile",
-            "http://purl.org/dc/terms/description": "\"Diagram Layout (DL) application profile that is part of the CGMES profile set.\"@en",
-            "http://purl.org/dc/terms/identifier": "5c35281c-faaa-4b32-b513-bda9e5b393a4",
-            "http://www.w3.org/ns/dx/prof/isProfileOf": {
-                "@id": "https://cim4.eu/ns/cgmes/3.0"
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": "\"Diagram Layout (DL) Application Profile 3.0\"@en"
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Short Circuit (SC) Application Profile 3.0"
+            }
         }
     ],
     "@context": {

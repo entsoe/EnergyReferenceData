@@ -17,7 +17,7 @@
     <prov:hadMember rdf:resource="https://ap.cim4.eu/SecurityAnalysisResult/2.5"/>
     <prov:hadMember rdf:resource="https://ap.cim4.eu/AvailabilitySchedule/2.3"/>
     <prov:hadMember rdf:resource="https://ap.cim4.eu/ObjectRegistry/2.2"/>
-    <skos:prefLabel>"Profiles in the NCP 2.4.1 release that are supported by vocabulary nc 2.4"@en</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Profiles in the NCP 2.4.1 release that are supported by vocabulary nc 2.4</skos:prefLabel>
   </provcim:SupportedProfileCollection>
   <prov:Collection rdf:about="https://energy.referencedata.eu/NCP/2.4#collection_ncp_2_4_release">
     <prov:hadMember rdf:resource="https://ap.cim4.eu/ObjectRegistry/2.2"/>
@@ -38,6 +38,6 @@
     <prov:hadMember rdf:resource="https://ap.cim4.eu/SensitivityMatrix/2.3"/>
     <prov:hadMember rdf:resource="https://ap.cim4.eu/RemedialActionSchedule/2.4"/>
     <dcterms:identifier>77802eb8-a069-490e-98be-54032ca9cc8e</dcterms:identifier>
-    <skos:prefLabel>"Namespace and profile supported by NCP 2.4.1"@en</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Namespace and profile supported by NCP 2.4.1</skos:prefLabel>
   </prov:Collection>
 </rdf:RDF>

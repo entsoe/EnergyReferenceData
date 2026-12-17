@@ -1,146 +1,6 @@
 {
     "@graph": [
         {
-            "@id": "https://energy.referencedata.eu/Activity-Collection/1.0",
-            "@type": "http://www.w3.org/ns/dcat#Dataset",
-            "http://purl.org/dc/terms/accessRights": {
-                "@id": "https://energy.referencedata.eu/Confidentiality/Public"
-            },
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Reference dataset containing recognized activity identities used to describe how network models and related data are generated, assessed, or exchanged."
-            },
-            "http://purl.org/dc/terms/hasPart": {
-                "@id": "https://energy.referencedata.eu/Activity-Collection/1.0#Activity_collection"
-            },
-            "http://purl.org/dc/terms/identifier": "afab3d78-d706-466e-931a-db0bf847b904",
-            "http://purl.org/dc/terms/issued": "2026-08-12T00:00:00Z",
-            "http://purl.org/dc/terms/license": {
-                "@id": "https://creativecommons.org/licenses/by/4.0/"
-            },
-            "http://purl.org/dc/terms/publisher": {
-                "@id": "https://www.entsoe.eu/"
-            },
-            "http://purl.org/dc/terms/rights": "Copyright",
-            "http://purl.org/dc/terms/rightsHolder": "ENTSO-E",
-            "http://purl.org/dc/terms/title": "Activity-Collection_RD",
-            "http://www.w3.org/2004/02/skos/core#definition": {
-                "@language": "en",
-                "@value": "Reference dataset listing recognized activity identities for use in provenance relationships, including prov:wasGeneratedBy."
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Energy Reference Data Activity Collection"
-            },
-            "http://www.w3.org/ns/adms#versionNotes": {
-                "@language": "en",
-                "@value": "Initial version of the Energy Reference Data Activity Collection generated as part of ReliCapGrid test dataset."
-            },
-            "http://www.w3.org/ns/dcat#isVersionOf": {
-                "@id": "https://energy.referencedata.eu/Activity-Collection"
-            },
-            "http://www.w3.org/ns/dcat#version": "1.0.0",
-            "http://www.w3.org/ns/prov#generatedAtTime": "2026-08-12T00:00:00Z"
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/PUB-GD",
-            "@type": "https://cim4.eu/ns/provcim#Transaction",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Published authoritative data complying to Grid Disturbance (GD) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "4210e39e-25b0-425a-99d3-26914417cb05",
-            "http://www.w3.org/2004/02/skos/core#notation": "PUB-GD",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Publication - Grid Disturbance"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-EQ",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Core Equipment (EQ)."
-            },
-            "http://purl.org/dc/terms/identifier": "441835fe-8a39-4d0e-b6c0-935266138da9",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-EQ",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Core Equipment"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/PUB-OR",
-            "@type": "https://cim4.eu/ns/provcim#Transaction",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Published authoritative data complying to Object Registry (OR) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "52a0dd3d-021c-4a6e-bfc0-af44458e4208",
-            "http://www.w3.org/2004/02/skos/core#notation": "PUB-OR",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Publication - Object Registry"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/SR-TPBD",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Structural model data complying to Topology Boundary (TPBD) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "aa585ff7-fc14-4a43-8f7d-a0dcc26f2867",
-            "http://www.w3.org/2004/02/skos/core#notation": "SR-TPBD",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Structural Representation - Topology Boundary"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-ER",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Equipment Reliability (ER)."
-            },
-            "http://purl.org/dc/terms/identifier": "f9be9ef7-a8e0-4d87-9239-831d564bc941",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-ER",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Equipment Reliability"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/AC-SSH",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Analytical results complying to Steady State Hypothesis (SSH) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "e89cd874-c9b8-48f5-906c-4329c907b34a",
-            "http://www.w3.org/2004/02/skos/core#notation": "AC-SSH",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Analytical Computation - Steady State Hypothesis"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-MF",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Manifest (MF)."
-            },
-            "http://purl.org/dc/terms/identifier": "95c6e31a-c627-4768-832e-8a73dab21773",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-MF",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Manifest"
-            }
-        },
-        {
             "@id": "https://energy.referencedata.eu/activity/VF-OP",
             "@type": "https://cim4.eu/ns/provcim#Assessment",
             "http://purl.org/dc/terms/description": {
@@ -152,286 +12,6 @@
             "http://www.w3.org/2004/02/skos/core#prefLabel": {
                 "@language": "en",
                 "@value": "Verification - Equipment Operation"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/SD-SIS",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Planned schedule data complying to State Instruction Schedule (SIS) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "b9c031f5-2ca0-4886-9872-e3d2efca2d36",
-            "http://www.w3.org/2004/02/skos/core#notation": "SD-SIS",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Schedule Definition - State Instruction Schedule"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/SR-AE",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Structural model data complying to Assessed Element (AE) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "a5fa7e0f-1a84-4693-8f5c-2e57e30d7e44",
-            "http://www.w3.org/2004/02/skos/core#notation": "SR-AE",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Structural Representation - Assessed Element"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/AC-IAM",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Analytical results complying to Impact Assessment Matrix (IAM) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "7320c336-ef3b-407a-ac9b-6e5a1a64cc32",
-            "http://www.w3.org/2004/02/skos/core#notation": "AC-IAM",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Analytical Computation - Impact Assessment Matrix"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/AS-RAS",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Assessment results complying to Remedial Action Schedule (RAS) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "cd6012ae-9ca8-41e0-8d07-1cda33326871",
-            "http://www.w3.org/2004/02/skos/core#notation": "AS-RAS",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Assessment - Remedial Action Schedule"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/PUB-SR",
-            "@type": "https://cim4.eu/ns/provcim#Transaction",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Published authoritative data complying to Simulation Results (SR) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "3622202d-83fa-46f4-a39d-2fc264f50a27",
-            "http://www.w3.org/2004/02/skos/core#notation": "PUB-SR",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Publication - Simulation Results"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/PUB-MA",
-            "@type": "https://cim4.eu/ns/provcim#Transaction",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Published authoritative data complying to Monitoring Area (MA) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "bffc3eb1-8631-498c-9487-5dcdbf57c98b",
-            "http://www.w3.org/2004/02/skos/core#notation": "PUB-MA",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Publication - Monitoring Area"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/SR-OR",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Structural model data complying to Object Registry (OR) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "59864569-ba96-4f31-b222-a33ac297bc70",
-            "http://www.w3.org/2004/02/skos/core#notation": "SR-OR",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Structural Representation - Object Registry"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-TPBD",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Topology Boundary (TPBD)."
-            },
-            "http://purl.org/dc/terms/identifier": "21f0edf9-7969-4373-8e12-d700384b672d",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-TPBD",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Topology Boundary"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/SD-AS",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Planned schedule data complying to Availability Schedule (AS) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "d9613484-bb96-40b3-8477-c3822f91843e",
-            "http://www.w3.org/2004/02/skos/core#notation": "SD-AS",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Schedule Definition - Availability Schedule"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/RES-RAS",
-            "@type": "https://cim4.eu/ns/provcim#Transaction",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Formal response complying to Remedial Action Schedule (RAS) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "013ddc2f-db58-4c4d-a758-62e578297620",
-            "http://www.w3.org/2004/02/skos/core#notation": "RES-RAS",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Response - Remedial Action Schedule"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/SR-MCE",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Structural model data complying to Market Congestion Entities (MCE) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "808f0950-d690-401e-bad4-c9e75fc09dd9",
-            "http://www.w3.org/2004/02/skos/core#notation": "SR-MCE",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Structural Representation - Market Congestion Entities"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-SSH",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Steady State Hypothesis (SSH)."
-            },
-            "http://purl.org/dc/terms/identifier": "415e58b7-5010-4224-bda9-706413ff64ce",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-SSH",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Steady State Hypothesis"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/REQ-RAS",
-            "@type": "https://cim4.eu/ns/provcim#Transaction",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Formal request complying to Remedial Action Schedule (RAS) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "cd6012ae-9ca8-41e0-8d07-1cda33326871",
-            "http://www.w3.org/2004/02/skos/core#notation": "REQ-RAS",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Request - Remedial Action Schedule"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/AC-SAR",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Analytical results complying to Security Analysis Results (SAR) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "6446a768-ed79-4966-bbbc-38a9802e2a10",
-            "http://www.w3.org/2004/02/skos/core#notation": "AC-SAR",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Analytical Computation - Security Analysis Results"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/SR-MA",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Structural model data complying to Monitoring Area (MA) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "cbb86dd6-fa20-49bb-aacd-eea2fb4d65e3",
-            "http://www.w3.org/2004/02/skos/core#notation": "SR-MA",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Structural Representation - Monitoring Area"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-RAS",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Remedial Action Schedule (RAS)."
-            },
-            "http://purl.org/dc/terms/identifier": "acf73b67-2c82-4075-b984-8b4977d70ed5",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-RAS",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Remedial Action Schedule"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/SR-GL",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Structural model data complying to Geographical Location (GL) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "5dc4f41f-cc51-431f-8abd-0c282b556fc2",
-            "http://www.w3.org/2004/02/skos/core#notation": "SR-GL",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Structural Representation - Geographical Location"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-PR",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Provenance (PR)."
-            },
-            "http://purl.org/dc/terms/identifier": "da1fdf48-ea37-424f-b8f5-bd5c92e790f3",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-PR",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Provenance"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/PUB-SM",
-            "@type": "https://cim4.eu/ns/provcim#Transaction",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Published authoritative data complying to Sensitivity Matrix (SM) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "51f06006-8b2d-4d7d-a8ff-d38bbdb2d372",
-            "http://www.w3.org/2004/02/skos/core#notation": "PUB-SM",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Publication - Sensitivity Matrix"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-MA",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Monitoring Area (MA)."
-            },
-            "http://purl.org/dc/terms/identifier": "d7f5faf4-e885-4244-8e90-a4b7a1554432",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-MA",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Monitoring Area"
             }
         },
         {
@@ -449,745 +29,17 @@
             }
         },
         {
-            "@id": "https://energy.referencedata.eu/activity/SD-RAS",
+            "@id": "https://energy.referencedata.eu/activity/SR-GL",
             "@type": "https://cim4.eu/ns/provcim#Modeling",
             "http://purl.org/dc/terms/description": {
                 "@language": "en",
-                "@value": "Planned schedule data complying to Remedial Action Schedule (RAS) profile."
+                "@value": "Structural model data complying to Geographical Location (GL) profile."
             },
-            "http://purl.org/dc/terms/identifier": "59664c83-f813-4df8-88c7-9724c171949e",
-            "http://www.w3.org/2004/02/skos/core#notation": "SD-RAS",
+            "http://purl.org/dc/terms/identifier": "5dc4f41f-cc51-431f-8abd-0c282b556fc2",
+            "http://www.w3.org/2004/02/skos/core#notation": "SR-GL",
             "http://www.w3.org/2004/02/skos/core#prefLabel": {
                 "@language": "en",
-                "@value": "Schedule Definition - Remedial Action Schedule"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/AS-SAR",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Assessment results complying to Security Analysis Results (SAR) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "c8891baa-f684-4979-b8cb-63caad80a009",
-            "http://www.w3.org/2004/02/skos/core#notation": "AS-SAR",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Assessment - Security Analysis Results"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/PUB-RAS",
-            "@type": "https://cim4.eu/ns/provcim#Transaction",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Published authoritative data complying to Remedial Action Schedule (RAS) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "fdbe781a-7831-478a-a4e4-b5df9c564738",
-            "http://www.w3.org/2004/02/skos/core#notation": "PUB-RAS",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Publication - Remedial Action Schedule"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/SD-MCS",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Planned schedule data complying to Market Congestion Schedule (MCS) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "21879b7a-80b7-4ef1-9ca1-bfdf90ca4825",
-            "http://www.w3.org/2004/02/skos/core#notation": "SD-MCS",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Schedule Definition - Market Congestion Schedule"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/AD-SSI",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Assumed operating conditions complying to Steady State Instruction (SSI) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "399b624e-20f3-496d-97c9-3f29d542cf8a",
-            "http://www.w3.org/2004/02/skos/core#notation": "AD-SSI",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Assumption Definition - Steady State Instruction"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/PUB-AS",
-            "@type": "https://cim4.eu/ns/provcim#Transaction",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Published authoritative data complying to Availability Schedule (AS) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "cac3405a-ce19-43cc-a755-3339048b52ab",
-            "http://www.w3.org/2004/02/skos/core#notation": "PUB-AS",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Publication - Availability Schedule"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-SAR",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Security Analysis Results (SAR)."
-            },
-            "http://purl.org/dc/terms/identifier": "3b167649-ab7f-41a7-8e47-8e4c0a3f1196",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-SAR",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Security Analysis Results"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/AD-SET",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Assumed operating conditions complying to Simulation Settings (SET) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "f9f738b8-77f8-4320-97a1-58c7ff52ef1e",
-            "http://www.w3.org/2004/02/skos/core#notation": "AD-SET",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Assumption Definition - Simulation Settings"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/AD-SSH",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Assumed operating conditions complying to Steady State Hypothesis (SSH) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "edcd982f-495c-46b8-9b08-8155ffbc9a74",
-            "http://www.w3.org/2004/02/skos/core#notation": "AD-SSH",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Assumption Definition - Steady State Hypothesis"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/SR-DL",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Structural model data complying to Diagram Layout (DL) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "c3864f6d-030e-4252-a778-86a99520af7f",
-            "http://www.w3.org/2004/02/skos/core#notation": "SR-DL",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Structural Representation - Diagram Layout"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/SD-PS",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Planned schedule data complying to Power Schedule (PS) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "5310570f-9e1e-4808-9e1e-7072b7368f93",
-            "http://www.w3.org/2004/02/skos/core#notation": "SD-PS",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Schedule Definition - Power Schedule"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-MCS",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Market Congestion Schedule (MCS)."
-            },
-            "http://purl.org/dc/terms/identifier": "545d9645-c36f-4522-ad5b-84af164fbd78",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-MCS",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Market Congestion Schedule"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/AD-DMP",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Assumed operating conditions complying to Detailed Model Parameterisation (DMP) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "a9d0ce04-2479-4081-94b0-bc288601048e",
-            "http://www.w3.org/2004/02/skos/core#notation": "AD-DMP",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Assumption Definition - Detailed Model Parameterisation"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-SR",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Simulation Results (SR)."
-            },
-            "http://purl.org/dc/terms/identifier": "f520b72e-4634-49ea-be0a-f5941bf3dae5",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-SR",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Simulation Results"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-GL",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Geographical Location (GL)."
-            },
-            "http://purl.org/dc/terms/identifier": "2aaff4d4-219d-4050-a071-8c5ad8d11fa8",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-GL",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Geographical Location"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/SD-SHS",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Planned schedule data complying to Steady State Hypothesis Schedule (SHS) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "62b9f879-0c5f-49b9-b5b7-d94202b3506d",
-            "http://www.w3.org/2004/02/skos/core#notation": "SD-SHS",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Schedule Definition - Steady State Hypothesis Schedule"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-SV",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for State Variables (SV)."
-            },
-            "http://purl.org/dc/terms/identifier": "4cfa4af9-4d16-43c8-ad0b-dfb79a3265ca",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-SV",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - State Variables"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-DY",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Dynamics (DY)."
-            },
-            "http://purl.org/dc/terms/identifier": "662bae0d-c528-4b82-9925-cbf4ec2bf6e9",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-DY",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Dynamics"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-SHS",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Steady State Hypothesis Schedule (SHS)."
-            },
-            "http://purl.org/dc/terms/identifier": "d8a40446-ba35-4b15-9886-4a14fe934a13",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-SHS",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Steady State Hypothesis Schedule"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-DL",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Diagram Layout (DL)."
-            },
-            "http://purl.org/dc/terms/identifier": "0292eada-2133-4afc-93c8-3ebf8f7b35f4",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-DL",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Diagram Layout"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-AS",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Availability Schedule (AS)."
-            },
-            "http://purl.org/dc/terms/identifier": "40df8eb6-ab53-4d0b-81a2-d0aa9d9a02c3",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-AS",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Availability Schedule"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-AE",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Assessed Element (AE)."
-            },
-            "http://purl.org/dc/terms/identifier": "e69e3af0-1a7a-4dc1-a7e6-c2ab52a5858e",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-AE",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Assessed Element"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-TP",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Topology (TP)."
-            },
-            "http://purl.org/dc/terms/identifier": "a2d056f1-3a49-4cf0-ac45-4c7810c3c6c2",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-TP",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Topology"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/AS-SR",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Assessment results complying to Simulation Results (SR) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "c641056f-691e-4abf-a6d5-749b2234bb43",
-            "http://www.w3.org/2004/02/skos/core#notation": "AS-SR",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Assessment - Simulation Results"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/AC-MA",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Analytical results complying to Monitoring Area (MA) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "89891fc4-1a25-480f-a4e8-971957ec707f",
-            "http://www.w3.org/2004/02/skos/core#notation": "AC-MA",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Analytical Computation - Monitoring Area"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-VR",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Verification Report (VR)."
-            },
-            "http://purl.org/dc/terms/identifier": "02c9b6a0-a6ae-4540-b75a-64bf5f4015a4",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-VR",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Verification Report"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/SR-EQ",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Structural model data complying to Core Equipment (EQ) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "fc47623a-ddc3-4dec-80cc-bef95f5044a4",
-            "http://www.w3.org/2004/02/skos/core#notation": "SR-EQ",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Structural Representation - Core Equipment"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/AC-SR",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Analytical results complying to Simulation Results (SR) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "153ce424-8294-46c7-bc12-daa36614ff4f",
-            "http://www.w3.org/2004/02/skos/core#notation": "AC-SR",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Analytical Computation - Simulation Results"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-PS",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Power Schedule (PS)."
-            },
-            "http://purl.org/dc/terms/identifier": "1cc3dcc9-cfce-4cac-b38c-2e423fb94140",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-PS",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Power Schedule"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-DMC",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Detailed Model Configuration (DMC)."
-            },
-            "http://purl.org/dc/terms/identifier": "bdeebda1-87b9-4d8a-a703-77084ab68b19",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-DMC",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Detailed Model Configuration"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-SET",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Simulation Settings (SET)."
-            },
-            "http://purl.org/dc/terms/identifier": "96dab0ee-6a6f-4d6f-81f3-7527cbedfbaa",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-SET",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Simulation Settings"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/AD-MCI",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Assumed operating conditions complying to Market Congestion Instruction (MCI) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "e2f18b95-ff0b-4683-825e-b316cb5c6b5f",
-            "http://www.w3.org/2004/02/skos/core#notation": "AD-MCI",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Assumption Definition - Market Congestion Instruction"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-SIS",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for State Instruction Schedule (SIS)."
-            },
-            "http://purl.org/dc/terms/identifier": "60bf6f74-80e5-423a-809a-a21f81a77a5e",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-SIS",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - State Instruction Schedule"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/AC-SSI",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Analytical results complying to Steady State Instruction (SSI) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "77410d62-124d-4f1c-88e2-b3b36213ed6c",
-            "http://www.w3.org/2004/02/skos/core#notation": "AC-SSI",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Analytical Computation - Steady State Instruction"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-PSP",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Power System Project (PSP)."
-            },
-            "http://purl.org/dc/terms/identifier": "47fa8c6f-8819-489b-8b8e-10696503ea98",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-PSP",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Power System Project"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-IAM",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Impact Assessment Matrix (IAM)."
-            },
-            "http://purl.org/dc/terms/identifier": "ba45a7c2-49fb-4fc7-a861-510a704feb0f",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-IAM",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Impact Assessment Matrix"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/SR-CO",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Structural model data complying to Contingency (CO) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "a3d03b9d-9ec3-479d-8760-cdaaffe8194a",
-            "http://www.w3.org/2004/02/skos/core#notation": "SR-CO",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Structural Representation - Contingency"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/SR-SC",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Structural model data complying to Equipment Short Circuit (SC) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "36b9f516-a58f-4016-8918-5b6dcaaecc9e",
-            "http://www.w3.org/2004/02/skos/core#notation": "SR-SC",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Structural Representation - Equipment Short Circuit"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/RES-AS",
-            "@type": "https://cim4.eu/ns/provcim#Transaction",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Formal response complying to Availability Schedule (AS) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "6c1cc461-9420-4d36-9ee3-36a40ccfdedf",
-            "http://www.w3.org/2004/02/skos/core#notation": "RES-AS",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Response - Availability Schedule"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/SR-EQBD",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Structural model data complying to Equipment Boundary (EQBD) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "e0a04325-63b8-4fff-8ba9-cbc69562550e",
-            "http://www.w3.org/2004/02/skos/core#notation": "SR-EQBD",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Structural Representation - Equipment Boundary"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/AC-TP",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Analytical results complying to Topology (TP) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "29a1e009-cc7d-45ce-8d98-6c56f5c79ad3",
-            "http://www.w3.org/2004/02/skos/core#notation": "AC-TP",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Analytical Computation - Topology"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-ACK",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Acknowledgement (ACK)."
-            },
-            "http://purl.org/dc/terms/identifier": "2557eb91-c16c-4e7a-b44b-ee26b6dc0708",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-ACK",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Acknowledgement"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/SR-DMC",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Structural model data complying to Detailed Model Configuration (DMC) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "adc0e7ac-4fc3-432e-bdae-795b2d41b1cf",
-            "http://www.w3.org/2004/02/skos/core#notation": "SR-DMC",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Structural Representation - Detailed Model Configuration"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-EQBD",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Equipment Boundary (EQBD)."
-            },
-            "http://purl.org/dc/terms/identifier": "3a7cebbf-0a0e-4f39-a7ff-827e5be5d7c7",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-EQBD",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Equipment Boundary"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-RA",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Remedial Action (RA)."
-            },
-            "http://purl.org/dc/terms/identifier": "d664540d-c75a-40df-9bb3-2c7a8cc773d5",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-RA",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Remedial Action"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/AC-SV",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Analytical results complying to State Variables (SV) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "9794fd8b-d574-4303-8123-4e1834392c2d",
-            "http://www.w3.org/2004/02/skos/core#notation": "AC-SV",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Analytical Computation - State Variables"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/REQ-AS",
-            "@type": "https://cim4.eu/ns/provcim#Transaction",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Formal request complying to Availability Schedule (AS) profile."
-            },
-            "http://purl.org/dc/terms/identifier": "b5f9ac8f-8081-4b27-8c0a-5656c03d075b",
-            "http://www.w3.org/2004/02/skos/core#notation": "REQ-AS",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Request - Availability Schedule"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-DMP",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Detailed Model Parameterisation (DMP)."
-            },
-            "http://purl.org/dc/terms/identifier": "6f2e4dac-08e5-4b7f-955b-c3e9a2f80da1",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-DMP",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Detailed Model Parameterisation"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-CO",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Contingency (CO)."
-            },
-            "http://purl.org/dc/terms/identifier": "327f9998-24ad-4ebd-a52f-4998204601fc",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-CO",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Contingency"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-CP",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Change Project (CP)."
-            },
-            "http://purl.org/dc/terms/identifier": "7f30f37c-0845-44fb-b71a-79041fb1c487",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-CP",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Change Project"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-MCI",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Market Congestion Instruction (MCI)."
-            },
-            "http://purl.org/dc/terms/identifier": "51b4e6d1-c7b6-4e22-bd86-b3f63268c763",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-MCI",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Market Congestion Instruction"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-GD",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Grid Disturbance (GD)."
-            },
-            "http://purl.org/dc/terms/identifier": "9c626aba-2f45-4524-bf29-27c917c5099f",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-GD",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Grid Disturbance"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/VF-MCE",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Market Congestion Entities (MCE)."
-            },
-            "http://purl.org/dc/terms/identifier": "de05a6e1-5fcf-4c72-92e6-475b82783c71",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-MCE",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Market Congestion Entities"
+                "@value": "Structural Representation - Geographical Location"
             }
         },
         {
@@ -1497,87 +349,157 @@
             ]
         },
         {
-            "@id": "https://energy.referencedata.eu/activity/SR-ER",
+            "@id": "https://energy.referencedata.eu/activity/AD-SSH",
             "@type": "https://cim4.eu/ns/provcim#Modeling",
             "http://purl.org/dc/terms/description": {
                 "@language": "en",
-                "@value": "Structural model data complying to Equipment Reliability (ER) profile."
+                "@value": "Assumed operating conditions complying to Steady State Hypothesis (SSH) profile."
             },
-            "http://purl.org/dc/terms/identifier": "26d1bdaf-3d81-423e-8f01-90103612b417",
-            "http://www.w3.org/2004/02/skos/core#notation": "SR-ER",
+            "http://purl.org/dc/terms/identifier": "edcd982f-495c-46b8-9b08-8155ffbc9a74",
+            "http://www.w3.org/2004/02/skos/core#notation": "AD-SSH",
             "http://www.w3.org/2004/02/skos/core#prefLabel": {
                 "@language": "en",
-                "@value": "Structural Representation - Equipment Reliability"
+                "@value": "Assumption Definition - Steady State Hypothesis"
             }
         },
         {
-            "@id": "https://energy.referencedata.eu/activity/VF-SP",
-            "@type": "https://cim4.eu/ns/provcim#Assessment",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Verification results for Spatial (SP)."
-            },
-            "http://purl.org/dc/terms/identifier": "e5cc0856-0800-465b-b83f-1f1bfe4268e3",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-SP",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Verification - Spatial"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/activity/AC-SM",
+            "@id": "https://energy.referencedata.eu/activity/AC-SAR",
             "@type": "https://cim4.eu/ns/provcim#Modeling",
             "http://purl.org/dc/terms/description": {
                 "@language": "en",
-                "@value": "Analytical results complying to Sensitivity Matrix (SM) profile."
+                "@value": "Analytical results complying to Security Analysis Results (SAR) profile."
             },
-            "http://purl.org/dc/terms/identifier": "3a2f5ec8-2959-400c-8148-da11accb208a",
-            "http://www.w3.org/2004/02/skos/core#notation": "AC-SM",
+            "http://purl.org/dc/terms/identifier": "6446a768-ed79-4966-bbbc-38a9802e2a10",
+            "http://www.w3.org/2004/02/skos/core#notation": "AC-SAR",
             "http://www.w3.org/2004/02/skos/core#prefLabel": {
                 "@language": "en",
-                "@value": "Analytical Computation - Sensitivity Matrix"
+                "@value": "Analytical Computation - Security Analysis Results"
             }
         },
         {
-            "@id": "https://energy.referencedata.eu/activity/VF-SM",
+            "@id": "https://energy.referencedata.eu/activity/VF-SET",
             "@type": "https://cim4.eu/ns/provcim#Assessment",
             "http://purl.org/dc/terms/description": {
                 "@language": "en",
-                "@value": "Verification results for Sensitivity Matrix (SM)."
+                "@value": "Verification results for Simulation Settings (SET)."
             },
-            "http://purl.org/dc/terms/identifier": "808564d1-8f55-46cf-947b-cf10b3fd7bc2",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-SM",
+            "http://purl.org/dc/terms/identifier": "96dab0ee-6a6f-4d6f-81f3-7527cbedfbaa",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-SET",
             "http://www.w3.org/2004/02/skos/core#prefLabel": {
                 "@language": "en",
-                "@value": "Verification - Sensitivity Matrix"
+                "@value": "Verification - Simulation Settings"
             }
         },
         {
-            "@id": "https://energy.referencedata.eu/activity/SR-OP",
+            "@id": "https://energy.referencedata.eu/activity/AC-SSH",
             "@type": "https://cim4.eu/ns/provcim#Modeling",
             "http://purl.org/dc/terms/description": {
                 "@language": "en",
-                "@value": "Structural model data complying to Equipment Operation (OP) profile."
+                "@value": "Analytical results complying to Steady State Hypothesis (SSH) profile."
             },
-            "http://purl.org/dc/terms/identifier": "35b1d328-b0cb-4579-a63e-7b44aed0a90c",
-            "http://www.w3.org/2004/02/skos/core#notation": "SR-OP",
+            "http://purl.org/dc/terms/identifier": "e89cd874-c9b8-48f5-906c-4329c907b34a",
+            "http://www.w3.org/2004/02/skos/core#notation": "AC-SSH",
             "http://www.w3.org/2004/02/skos/core#prefLabel": {
                 "@language": "en",
-                "@value": "Structural Representation - Equipment Operation"
+                "@value": "Analytical Computation - Steady State Hypothesis"
             }
         },
         {
-            "@id": "https://energy.referencedata.eu/activity/VF-PE",
+            "@id": "https://energy.referencedata.eu/activity/SR-SC",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Structural model data complying to Equipment Short Circuit (SC) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "36b9f516-a58f-4016-8918-5b6dcaaecc9e",
+            "http://www.w3.org/2004/02/skos/core#notation": "SR-SC",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Structural Representation - Equipment Short Circuit"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-AE",
             "@type": "https://cim4.eu/ns/provcim#Assessment",
             "http://purl.org/dc/terms/description": {
                 "@language": "en",
-                "@value": "Verification results for Protection Equipment (PE)."
+                "@value": "Verification results for Assessed Element (AE)."
             },
-            "http://purl.org/dc/terms/identifier": "164995b1-5a54-4336-8222-f811016db7a4",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-PE",
+            "http://purl.org/dc/terms/identifier": "e69e3af0-1a7a-4dc1-a7e6-c2ab52a5858e",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-AE",
             "http://www.w3.org/2004/02/skos/core#prefLabel": {
                 "@language": "en",
-                "@value": "Verification - Protection Equipment"
+                "@value": "Verification - Assessed Element"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/SR-EQBD",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Structural model data complying to Equipment Boundary (EQBD) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "e0a04325-63b8-4fff-8ba9-cbc69562550e",
+            "http://www.w3.org/2004/02/skos/core#notation": "SR-EQBD",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Structural Representation - Equipment Boundary"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-EQ",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Core Equipment (EQ)."
+            },
+            "http://purl.org/dc/terms/identifier": "441835fe-8a39-4d0e-b6c0-935266138da9",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-EQ",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Core Equipment"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-VR",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Verification Report (VR)."
+            },
+            "http://purl.org/dc/terms/identifier": "02c9b6a0-a6ae-4540-b75a-64bf5f4015a4",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-VR",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Verification Report"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/SR-DL",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Structural model data complying to Diagram Layout (DL) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "c3864f6d-030e-4252-a778-86a99520af7f",
+            "http://www.w3.org/2004/02/skos/core#notation": "SR-DL",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Structural Representation - Diagram Layout"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/AS-RAS",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Assessment results complying to Remedial Action Schedule (RAS) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "cd6012ae-9ca8-41e0-8d07-1cda33326871",
+            "http://www.w3.org/2004/02/skos/core#notation": "AS-RAS",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Assessment - Remedial Action Schedule"
             }
         },
         {
@@ -1595,31 +517,31 @@
             }
         },
         {
-            "@id": "https://energy.referencedata.eu/activity/SR-RA",
-            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "@id": "https://energy.referencedata.eu/activity/PUB-GD",
+            "@type": "https://cim4.eu/ns/provcim#Transaction",
             "http://purl.org/dc/terms/description": {
                 "@language": "en",
-                "@value": "Structural model data complying to Remedial Action (RA) profile."
+                "@value": "Published authoritative data complying to Grid Disturbance (GD) profile."
             },
-            "http://purl.org/dc/terms/identifier": "da563a46-8f5d-4ca3-a9ed-6b6eda93968d",
-            "http://www.w3.org/2004/02/skos/core#notation": "SR-RA",
+            "http://purl.org/dc/terms/identifier": "4210e39e-25b0-425a-99d3-26914417cb05",
+            "http://www.w3.org/2004/02/skos/core#notation": "PUB-GD",
             "http://www.w3.org/2004/02/skos/core#prefLabel": {
                 "@language": "en",
-                "@value": "Structural Representation - Remedial Action"
+                "@value": "Publication - Grid Disturbance"
             }
         },
         {
-            "@id": "https://energy.referencedata.eu/activity/VF-GCS",
+            "@id": "https://energy.referencedata.eu/activity/VF-SV",
             "@type": "https://cim4.eu/ns/provcim#Assessment",
             "http://purl.org/dc/terms/description": {
                 "@language": "en",
-                "@value": "Verification results for Grid Power Capacity Schedule (GCS)."
+                "@value": "Verification results for State Variables (SV)."
             },
-            "http://purl.org/dc/terms/identifier": "de00bb05-fd25-431c-b9c3-723e73812e01",
-            "http://www.w3.org/2004/02/skos/core#notation": "VF-GCS",
+            "http://purl.org/dc/terms/identifier": "4cfa4af9-4d16-43c8-ad0b-dfb79a3265ca",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-SV",
             "http://www.w3.org/2004/02/skos/core#prefLabel": {
                 "@language": "en",
-                "@value": "Verification - Grid Power Capacity Schedule"
+                "@value": "Verification - State Variables"
             }
         },
         {
@@ -1637,17 +559,437 @@
             }
         },
         {
-            "@id": "https://energy.referencedata.eu/activity/SR-PSP",
+            "@id": "https://energy.referencedata.eu/activity/VF-PSP",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Power System Project (PSP)."
+            },
+            "http://purl.org/dc/terms/identifier": "47fa8c6f-8819-489b-8b8e-10696503ea98",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-PSP",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Power System Project"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/AC-SSI",
             "@type": "https://cim4.eu/ns/provcim#Modeling",
             "http://purl.org/dc/terms/description": {
                 "@language": "en",
-                "@value": "Structural model data complying to Power System Project (PSP) profile."
+                "@value": "Analytical results complying to Steady State Instruction (SSI) profile."
             },
-            "http://purl.org/dc/terms/identifier": "b9aa50bd-5d6e-4e50-86e7-8b025b2af8f4",
-            "http://www.w3.org/2004/02/skos/core#notation": "SR-PSP",
+            "http://purl.org/dc/terms/identifier": "77410d62-124d-4f1c-88e2-b3b36213ed6c",
+            "http://www.w3.org/2004/02/skos/core#notation": "AC-SSI",
             "http://www.w3.org/2004/02/skos/core#prefLabel": {
                 "@language": "en",
-                "@value": "Structural Representation - Power System Project"
+                "@value": "Analytical Computation - Steady State Instruction"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-MCE",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Market Congestion Entities (MCE)."
+            },
+            "http://purl.org/dc/terms/identifier": "de05a6e1-5fcf-4c72-92e6-475b82783c71",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-MCE",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Market Congestion Entities"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/REQ-RAS",
+            "@type": "https://cim4.eu/ns/provcim#Transaction",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Formal request complying to Remedial Action Schedule (RAS) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "cd6012ae-9ca8-41e0-8d07-1cda33326871",
+            "http://www.w3.org/2004/02/skos/core#notation": "REQ-RAS",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Request - Remedial Action Schedule"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-SSH",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Steady State Hypothesis (SSH)."
+            },
+            "http://purl.org/dc/terms/identifier": "415e58b7-5010-4224-bda9-706413ff64ce",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-SSH",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Steady State Hypothesis"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/RES-RAS",
+            "@type": "https://cim4.eu/ns/provcim#Transaction",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Formal response complying to Remedial Action Schedule (RAS) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "013ddc2f-db58-4c4d-a758-62e578297620",
+            "http://www.w3.org/2004/02/skos/core#notation": "RES-RAS",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Response - Remedial Action Schedule"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-RAS",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Remedial Action Schedule (RAS)."
+            },
+            "http://purl.org/dc/terms/identifier": "acf73b67-2c82-4075-b984-8b4977d70ed5",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-RAS",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Remedial Action Schedule"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/PUB-OR",
+            "@type": "https://cim4.eu/ns/provcim#Transaction",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Published authoritative data complying to Object Registry (OR) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "52a0dd3d-021c-4a6e-bfc0-af44458e4208",
+            "http://www.w3.org/2004/02/skos/core#notation": "PUB-OR",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Publication - Object Registry"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-MCS",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Market Congestion Schedule (MCS)."
+            },
+            "http://purl.org/dc/terms/identifier": "545d9645-c36f-4522-ad5b-84af164fbd78",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-MCS",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Market Congestion Schedule"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-DY",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Dynamics (DY)."
+            },
+            "http://purl.org/dc/terms/identifier": "662bae0d-c528-4b82-9925-cbf4ec2bf6e9",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-DY",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Dynamics"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/PUB-SAR",
+            "@type": "https://cim4.eu/ns/provcim#Transaction",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Published authoritative data complying to Security Analysis Results (SAR) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "8b4c38ea-0a99-4dca-b4af-7f79f235bfd1",
+            "http://www.w3.org/2004/02/skos/core#notation": "PUB-SAR",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Publication - Security Analysis Results"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/SR-RA",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Structural model data complying to Remedial Action (RA) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "da563a46-8f5d-4ca3-a9ed-6b6eda93968d",
+            "http://www.w3.org/2004/02/skos/core#notation": "SR-RA",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Structural Representation - Remedial Action"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/PUB-MA",
+            "@type": "https://cim4.eu/ns/provcim#Transaction",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Published authoritative data complying to Monitoring Area (MA) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "bffc3eb1-8631-498c-9487-5dcdbf57c98b",
+            "http://www.w3.org/2004/02/skos/core#notation": "PUB-MA",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Publication - Monitoring Area"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/AD-MCI",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Assumed operating conditions complying to Market Congestion Instruction (MCI) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "e2f18b95-ff0b-4683-825e-b316cb5c6b5f",
+            "http://www.w3.org/2004/02/skos/core#notation": "AD-MCI",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Assumption Definition - Market Congestion Instruction"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/SR-OP",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Structural model data complying to Equipment Operation (OP) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "35b1d328-b0cb-4579-a63e-7b44aed0a90c",
+            "http://www.w3.org/2004/02/skos/core#notation": "SR-OP",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Structural Representation - Equipment Operation"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-AS",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Availability Schedule (AS)."
+            },
+            "http://purl.org/dc/terms/identifier": "40df8eb6-ab53-4d0b-81a2-d0aa9d9a02c3",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-AS",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Availability Schedule"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/Activity-Collection/1.0",
+            "@type": "http://www.w3.org/ns/dcat#Dataset",
+            "http://purl.org/dc/terms/accessRights": {
+                "@id": "https://energy.referencedata.eu/Confidentiality/Public"
+            },
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Reference dataset containing recognized activity identities used to describe how network models and related data are generated, assessed, or exchanged."
+            },
+            "http://purl.org/dc/terms/hasPart": {
+                "@id": "https://energy.referencedata.eu/Activity-Collection/1.0#Activity_collection"
+            },
+            "http://purl.org/dc/terms/identifier": "afab3d78-d706-466e-931a-db0bf847b904",
+            "http://purl.org/dc/terms/issued": "2026-08-12T00:00:00Z",
+            "http://purl.org/dc/terms/license": {
+                "@id": "https://creativecommons.org/licenses/by/4.0/"
+            },
+            "http://purl.org/dc/terms/publisher": {
+                "@id": "https://www.entsoe.eu/"
+            },
+            "http://purl.org/dc/terms/rights": "Copyright",
+            "http://purl.org/dc/terms/rightsHolder": "ENTSO-E",
+            "http://purl.org/dc/terms/title": "Activity-Collection_RD",
+            "http://www.w3.org/2004/02/skos/core#definition": {
+                "@language": "en",
+                "@value": "Reference dataset listing recognized activity identities for use in provenance relationships, including prov:wasGeneratedBy."
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Energy Reference Data Activity Collection"
+            },
+            "http://www.w3.org/ns/adms#versionNotes": {
+                "@language": "en",
+                "@value": "Initial version of the Energy Reference Data Activity Collection generated as part of ReliCapGrid test dataset."
+            },
+            "http://www.w3.org/ns/dcat#isVersionOf": {
+                "@id": "https://energy.referencedata.eu/Activity-Collection"
+            },
+            "http://www.w3.org/ns/dcat#version": "1.0.0",
+            "http://www.w3.org/ns/prov#generatedAtTime": "2026-08-12T00:00:00Z"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/PUB-SM",
+            "@type": "https://cim4.eu/ns/provcim#Transaction",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Published authoritative data complying to Sensitivity Matrix (SM) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "51f06006-8b2d-4d7d-a8ff-d38bbdb2d372",
+            "http://www.w3.org/2004/02/skos/core#notation": "PUB-SM",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Publication - Sensitivity Matrix"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/AC-SM",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Analytical results complying to Sensitivity Matrix (SM) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "3a2f5ec8-2959-400c-8148-da11accb208a",
+            "http://www.w3.org/2004/02/skos/core#notation": "AC-SM",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Analytical Computation - Sensitivity Matrix"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-IAM",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Impact Assessment Matrix (IAM)."
+            },
+            "http://purl.org/dc/terms/identifier": "ba45a7c2-49fb-4fc7-a861-510a704feb0f",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-IAM",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Impact Assessment Matrix"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/AD-DMP",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Assumed operating conditions complying to Detailed Model Parameterisation (DMP) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "a9d0ce04-2479-4081-94b0-bc288601048e",
+            "http://www.w3.org/2004/02/skos/core#notation": "AD-DMP",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Assumption Definition - Detailed Model Parameterisation"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-CP",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Change Project (CP)."
+            },
+            "http://purl.org/dc/terms/identifier": "7f30f37c-0845-44fb-b71a-79041fb1c487",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-CP",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Change Project"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-CO",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Contingency (CO)."
+            },
+            "http://purl.org/dc/terms/identifier": "327f9998-24ad-4ebd-a52f-4998204601fc",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-CO",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Contingency"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-DMP",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Detailed Model Parameterisation (DMP)."
+            },
+            "http://purl.org/dc/terms/identifier": "6f2e4dac-08e5-4b7f-955b-c3e9a2f80da1",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-DMP",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Detailed Model Parameterisation"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/SR-ER",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Structural model data complying to Equipment Reliability (ER) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "26d1bdaf-3d81-423e-8f01-90103612b417",
+            "http://www.w3.org/2004/02/skos/core#notation": "SR-ER",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Structural Representation - Equipment Reliability"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/SD-RAS",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Planned schedule data complying to Remedial Action Schedule (RAS) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "59664c83-f813-4df8-88c7-9724c171949e",
+            "http://www.w3.org/2004/02/skos/core#notation": "SD-RAS",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Schedule Definition - Remedial Action Schedule"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/SR-OR",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Structural model data complying to Object Registry (OR) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "59864569-ba96-4f31-b222-a33ac297bc70",
+            "http://www.w3.org/2004/02/skos/core#notation": "SR-OR",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Structural Representation - Object Registry"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/AC-MA",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Analytical results complying to Monitoring Area (MA) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "89891fc4-1a25-480f-a4e8-971957ec707f",
+            "http://www.w3.org/2004/02/skos/core#notation": "AC-MA",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Analytical Computation - Monitoring Area"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/AS-SR",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Assessment results complying to Simulation Results (SR) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "c641056f-691e-4abf-a6d5-749b2234bb43",
+            "http://www.w3.org/2004/02/skos/core#notation": "AS-SR",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Assessment - Simulation Results"
             }
         },
         {
@@ -1665,6 +1007,34 @@
             }
         },
         {
+            "@id": "https://energy.referencedata.eu/activity/VF-MA",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Monitoring Area (MA)."
+            },
+            "http://purl.org/dc/terms/identifier": "d7f5faf4-e885-4244-8e90-a4b7a1554432",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-MA",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Monitoring Area"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/RES-AS",
+            "@type": "https://cim4.eu/ns/provcim#Transaction",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Formal response complying to Availability Schedule (AS) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "6c1cc461-9420-4d36-9ee3-36a40ccfdedf",
+            "http://www.w3.org/2004/02/skos/core#notation": "RES-AS",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Response - Availability Schedule"
+            }
+        },
+        {
             "@id": "https://energy.referencedata.eu/activity/VF-SSI",
             "@type": "https://cim4.eu/ns/provcim#Assessment",
             "http://purl.org/dc/terms/description": {
@@ -1676,6 +1046,90 @@
             "http://www.w3.org/2004/02/skos/core#prefLabel": {
                 "@language": "en",
                 "@value": "Verification - Steady State Instruction"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-EQBD",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Equipment Boundary (EQBD)."
+            },
+            "http://purl.org/dc/terms/identifier": "3a7cebbf-0a0e-4f39-a7ff-827e5be5d7c7",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-EQBD",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Equipment Boundary"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/AC-TP",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Analytical results complying to Topology (TP) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "29a1e009-cc7d-45ce-8d98-6c56f5c79ad3",
+            "http://www.w3.org/2004/02/skos/core#notation": "AC-TP",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Analytical Computation - Topology"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/PUB-AS",
+            "@type": "https://cim4.eu/ns/provcim#Transaction",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Published authoritative data complying to Availability Schedule (AS) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "cac3405a-ce19-43cc-a755-3339048b52ab",
+            "http://www.w3.org/2004/02/skos/core#notation": "PUB-AS",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Publication - Availability Schedule"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/SD-AS",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Planned schedule data complying to Availability Schedule (AS) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "d9613484-bb96-40b3-8477-c3822f91843e",
+            "http://www.w3.org/2004/02/skos/core#notation": "SD-AS",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Schedule Definition - Availability Schedule"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/AC-IAM",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Analytical results complying to Impact Assessment Matrix (IAM) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "7320c336-ef3b-407a-ac9b-6e5a1a64cc32",
+            "http://www.w3.org/2004/02/skos/core#notation": "AC-IAM",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Analytical Computation - Impact Assessment Matrix"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/SR-MCE",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Structural model data complying to Market Congestion Entities (MCE) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "808f0950-d690-401e-bad4-c9e75fc09dd9",
+            "http://www.w3.org/2004/02/skos/core#notation": "SR-MCE",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Structural Representation - Market Congestion Entities"
             }
         },
         {
@@ -1693,17 +1147,563 @@
             }
         },
         {
-            "@id": "https://energy.referencedata.eu/activity/PUB-SAR",
+            "@id": "https://energy.referencedata.eu/activity/VF-SIS",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for State Instruction Schedule (SIS)."
+            },
+            "http://purl.org/dc/terms/identifier": "60bf6f74-80e5-423a-809a-a21f81a77a5e",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-SIS",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - State Instruction Schedule"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/AD-SET",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Assumed operating conditions complying to Simulation Settings (SET) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "f9f738b8-77f8-4320-97a1-58c7ff52ef1e",
+            "http://www.w3.org/2004/02/skos/core#notation": "AD-SET",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Assumption Definition - Simulation Settings"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-MF",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Manifest (MF)."
+            },
+            "http://purl.org/dc/terms/identifier": "95c6e31a-c627-4768-832e-8a73dab21773",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-MF",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Manifest"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-ACK",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Acknowledgement (ACK)."
+            },
+            "http://purl.org/dc/terms/identifier": "2557eb91-c16c-4e7a-b44b-ee26b6dc0708",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-ACK",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Acknowledgement"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/SD-MCS",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Planned schedule data complying to Market Congestion Schedule (MCS) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "21879b7a-80b7-4ef1-9ca1-bfdf90ca4825",
+            "http://www.w3.org/2004/02/skos/core#notation": "SD-MCS",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Schedule Definition - Market Congestion Schedule"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/SR-MA",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Structural model data complying to Monitoring Area (MA) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "cbb86dd6-fa20-49bb-aacd-eea2fb4d65e3",
+            "http://www.w3.org/2004/02/skos/core#notation": "SR-MA",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Structural Representation - Monitoring Area"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/SR-PSP",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Structural model data complying to Power System Project (PSP) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "b9aa50bd-5d6e-4e50-86e7-8b025b2af8f4",
+            "http://www.w3.org/2004/02/skos/core#notation": "SR-PSP",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Structural Representation - Power System Project"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/SR-TPBD",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Structural model data complying to Topology Boundary (TPBD) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "aa585ff7-fc14-4a43-8f7d-a0dcc26f2867",
+            "http://www.w3.org/2004/02/skos/core#notation": "SR-TPBD",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Structural Representation - Topology Boundary"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/AD-SSI",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Assumed operating conditions complying to Steady State Instruction (SSI) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "399b624e-20f3-496d-97c9-3f29d542cf8a",
+            "http://www.w3.org/2004/02/skos/core#notation": "AD-SSI",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Assumption Definition - Steady State Instruction"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-GL",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Geographical Location (GL)."
+            },
+            "http://purl.org/dc/terms/identifier": "2aaff4d4-219d-4050-a071-8c5ad8d11fa8",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-GL",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Geographical Location"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-GCS",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Grid Power Capacity Schedule (GCS)."
+            },
+            "http://purl.org/dc/terms/identifier": "de00bb05-fd25-431c-b9c3-723e73812e01",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-GCS",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Grid Power Capacity Schedule"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-TP",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Topology (TP)."
+            },
+            "http://purl.org/dc/terms/identifier": "a2d056f1-3a49-4cf0-ac45-4c7810c3c6c2",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-TP",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Topology"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/SR-CO",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Structural model data complying to Contingency (CO) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "a3d03b9d-9ec3-479d-8760-cdaaffe8194a",
+            "http://www.w3.org/2004/02/skos/core#notation": "SR-CO",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Structural Representation - Contingency"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-SP",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Spatial (SP)."
+            },
+            "http://purl.org/dc/terms/identifier": "e5cc0856-0800-465b-b83f-1f1bfe4268e3",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-SP",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Spatial"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-PR",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Provenance (PR)."
+            },
+            "http://purl.org/dc/terms/identifier": "da1fdf48-ea37-424f-b8f5-bd5c92e790f3",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-PR",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Provenance"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/REQ-AS",
             "@type": "https://cim4.eu/ns/provcim#Transaction",
             "http://purl.org/dc/terms/description": {
                 "@language": "en",
-                "@value": "Published authoritative data complying to Security Analysis Results (SAR) profile."
+                "@value": "Formal request complying to Availability Schedule (AS) profile."
             },
-            "http://purl.org/dc/terms/identifier": "8b4c38ea-0a99-4dca-b4af-7f79f235bfd1",
-            "http://www.w3.org/2004/02/skos/core#notation": "PUB-SAR",
+            "http://purl.org/dc/terms/identifier": "b5f9ac8f-8081-4b27-8c0a-5656c03d075b",
+            "http://www.w3.org/2004/02/skos/core#notation": "REQ-AS",
             "http://www.w3.org/2004/02/skos/core#prefLabel": {
                 "@language": "en",
-                "@value": "Publication - Security Analysis Results"
+                "@value": "Request - Availability Schedule"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-RA",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Remedial Action (RA)."
+            },
+            "http://purl.org/dc/terms/identifier": "d664540d-c75a-40df-9bb3-2c7a8cc773d5",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-RA",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Remedial Action"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/SD-PS",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Planned schedule data complying to Power Schedule (PS) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "5310570f-9e1e-4808-9e1e-7072b7368f93",
+            "http://www.w3.org/2004/02/skos/core#notation": "SD-PS",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Schedule Definition - Power Schedule"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-PE",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Protection Equipment (PE)."
+            },
+            "http://purl.org/dc/terms/identifier": "164995b1-5a54-4336-8222-f811016db7a4",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-PE",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Protection Equipment"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/AC-SR",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Analytical results complying to Simulation Results (SR) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "153ce424-8294-46c7-bc12-daa36614ff4f",
+            "http://www.w3.org/2004/02/skos/core#notation": "AC-SR",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Analytical Computation - Simulation Results"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-DMC",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Detailed Model Configuration (DMC)."
+            },
+            "http://purl.org/dc/terms/identifier": "bdeebda1-87b9-4d8a-a703-77084ab68b19",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-DMC",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Detailed Model Configuration"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-PS",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Power Schedule (PS)."
+            },
+            "http://purl.org/dc/terms/identifier": "1cc3dcc9-cfce-4cac-b38c-2e423fb94140",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-PS",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Power Schedule"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-DL",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Diagram Layout (DL)."
+            },
+            "http://purl.org/dc/terms/identifier": "0292eada-2133-4afc-93c8-3ebf8f7b35f4",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-DL",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Diagram Layout"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/AC-SV",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Analytical results complying to State Variables (SV) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "9794fd8b-d574-4303-8123-4e1834392c2d",
+            "http://www.w3.org/2004/02/skos/core#notation": "AC-SV",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Analytical Computation - State Variables"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/PUB-RAS",
+            "@type": "https://cim4.eu/ns/provcim#Transaction",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Published authoritative data complying to Remedial Action Schedule (RAS) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "fdbe781a-7831-478a-a4e4-b5df9c564738",
+            "http://www.w3.org/2004/02/skos/core#notation": "PUB-RAS",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Publication - Remedial Action Schedule"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/SR-AE",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Structural model data complying to Assessed Element (AE) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "a5fa7e0f-1a84-4693-8f5c-2e57e30d7e44",
+            "http://www.w3.org/2004/02/skos/core#notation": "SR-AE",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Structural Representation - Assessed Element"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-SHS",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Steady State Hypothesis Schedule (SHS)."
+            },
+            "http://purl.org/dc/terms/identifier": "d8a40446-ba35-4b15-9886-4a14fe934a13",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-SHS",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Steady State Hypothesis Schedule"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-ER",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Equipment Reliability (ER)."
+            },
+            "http://purl.org/dc/terms/identifier": "f9be9ef7-a8e0-4d87-9239-831d564bc941",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-ER",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Equipment Reliability"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/SD-SHS",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Planned schedule data complying to Steady State Hypothesis Schedule (SHS) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "62b9f879-0c5f-49b9-b5b7-d94202b3506d",
+            "http://www.w3.org/2004/02/skos/core#notation": "SD-SHS",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Schedule Definition - Steady State Hypothesis Schedule"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/PUB-SR",
+            "@type": "https://cim4.eu/ns/provcim#Transaction",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Published authoritative data complying to Simulation Results (SR) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "3622202d-83fa-46f4-a39d-2fc264f50a27",
+            "http://www.w3.org/2004/02/skos/core#notation": "PUB-SR",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Publication - Simulation Results"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/SR-DMC",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Structural model data complying to Detailed Model Configuration (DMC) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "adc0e7ac-4fc3-432e-bdae-795b2d41b1cf",
+            "http://www.w3.org/2004/02/skos/core#notation": "SR-DMC",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Structural Representation - Detailed Model Configuration"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-TPBD",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Topology Boundary (TPBD)."
+            },
+            "http://purl.org/dc/terms/identifier": "21f0edf9-7969-4373-8e12-d700384b672d",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-TPBD",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Topology Boundary"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/AS-SAR",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Assessment results complying to Security Analysis Results (SAR) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "c8891baa-f684-4979-b8cb-63caad80a009",
+            "http://www.w3.org/2004/02/skos/core#notation": "AS-SAR",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Assessment - Security Analysis Results"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-SM",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Sensitivity Matrix (SM)."
+            },
+            "http://purl.org/dc/terms/identifier": "808564d1-8f55-46cf-947b-cf10b3fd7bc2",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-SM",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Sensitivity Matrix"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-MCI",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Market Congestion Instruction (MCI)."
+            },
+            "http://purl.org/dc/terms/identifier": "51b4e6d1-c7b6-4e22-bd86-b3f63268c763",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-MCI",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Market Congestion Instruction"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-SAR",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Security Analysis Results (SAR)."
+            },
+            "http://purl.org/dc/terms/identifier": "3b167649-ab7f-41a7-8e47-8e4c0a3f1196",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-SAR",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Security Analysis Results"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-SR",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Simulation Results (SR)."
+            },
+            "http://purl.org/dc/terms/identifier": "f520b72e-4634-49ea-be0a-f5941bf3dae5",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-SR",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Simulation Results"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/VF-GD",
+            "@type": "https://cim4.eu/ns/provcim#Assessment",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Verification results for Grid Disturbance (GD)."
+            },
+            "http://purl.org/dc/terms/identifier": "9c626aba-2f45-4524-bf29-27c917c5099f",
+            "http://www.w3.org/2004/02/skos/core#notation": "VF-GD",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Verification - Grid Disturbance"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/SR-EQ",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Structural model data complying to Core Equipment (EQ) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "fc47623a-ddc3-4dec-80cc-bef95f5044a4",
+            "http://www.w3.org/2004/02/skos/core#notation": "SR-EQ",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Structural Representation - Core Equipment"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/activity/SD-SIS",
+            "@type": "https://cim4.eu/ns/provcim#Modeling",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Planned schedule data complying to State Instruction Schedule (SIS) profile."
+            },
+            "http://purl.org/dc/terms/identifier": "b9c031f5-2ca0-4886-9872-e3d2efca2d36",
+            "http://www.w3.org/2004/02/skos/core#notation": "SD-SIS",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Schedule Definition - State Instruction Schedule"
             }
         }
     ],

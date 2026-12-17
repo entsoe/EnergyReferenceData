@@ -19,7 +19,7 @@
         <https://cim4.eu/ns/cgmes/3.0> .
 
 <https://energy.referencedata.eu/CGMES/3.0#support_CIM17-2_of_CGMES_3_0> a provcim:SupportedProfileCollection ;
-    skos:prefLabel "\"Profiles in the CGMES 3.0.0 release that are supported by vocabulary CGMES 3.0\"@en" ;
+    skos:prefLabel "Profiles in the CGMES 3.0.0 release that are supported by vocabulary CGMES 3.0"@en ;
     prov:hadMember <http://iec.ch/TC57/61970-552/ModelDescription/1>,
         <http://iec.ch/TC57/ns/CIM/CoreEquipment-EU/3.0>,
         <http://iec.ch/TC57/ns/CIM/DiagramLayout-EU/3.0>,

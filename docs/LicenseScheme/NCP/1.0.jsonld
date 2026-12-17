@@ -1,62 +1,20 @@
 {
     "@graph": [
         {
-            "@id": "https://energy.referencedata.eu/License/ShareAlikeOpen",
+            "@id": "https://energy.referencedata.eu/License/InformationalUseOnly",
             "@type": "http://purl.org/dc/terms/LicenseDocument",
             "http://www.w3.org/2004/02/skos/core#definition": {
                 "@language": "en",
-                "@value": "Dataset may be used and redistributed, including commercially, but derivative works must be licensed under the same terms."
+                "@value": "Dataset may only be accessed and used for information, reference, or viewing purposes. Redistribution, modification, extraction into other datasets, and creation of derived datasets are not permitted unless explicitly stated otherwise."
             },
-            "http://www.w3.org/2004/02/skos/core#exactMatch": {
-                "@id": "https://creativecommons.org/licenses/by-sa/4.0/"
-            },
+            "http://www.w3.org/2004/02/skos/core#notation": "INFO-ONLY",
             "http://www.w3.org/2004/02/skos/core#prefLabel": {
                 "@language": "en",
-                "@value": "Open - Share Alike"
-            },
-            "http://purl.org/dc/terms/source": {
-                "@id": "https://creativecommons.org/licenses/by-sa/4.0/"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/License/OpenNonCommercial",
-            "@type": "http://purl.org/dc/terms/LicenseDocument",
-            "http://www.w3.org/2004/02/skos/core#definition": {
-                "@language": "en",
-                "@value": "Dataset may be published, copied, used, transformed, and incorporated into other datasets for non-commercial purposes only."
-            },
-            "http://www.w3.org/2004/02/skos/core#notation": "OPEN-NONCOMMERCIAL",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Open - Non-Commercial Use Only"
-            },
-            "http://www.w3.org/2002/07/owl#sameAs": {
-                "@id": "https://creativecommons.org/licenses/by-nc/4.0/"
+                "@value": "Informational Use Only"
             },
             "http://www.w3.org/2004/02/skos/core#scopeNote": {
                 "@language": "en",
-                "@value": "This concept is intended for datasets that are openly reusable except for commercial use. It may be suitable where broad academic, regulatory, or public-interest reuse is allowed, but commercial exploitation is not permitted."
-            },
-            "http://purl.org/dc/terms/source": {
-                "@id": "https://creativecommons.org/licenses/by-nc/4.0/"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/License/PublicDomain",
-            "@type": "http://purl.org/dc/terms/LicenseDocument",
-            "http://www.w3.org/2004/02/skos/core#definition": {
-                "@language": "en",
-                "@value": "Dataset is dedicated to the public domain and may be used without any restrictions, including without attribution."
-            },
-            "http://www.w3.org/2004/02/skos/core#exactMatch": {
-                "@id": "https://opendatacommons.org/licenses/pddl/1-0/"
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Public Domain (No Restrictions)"
-            },
-            "http://purl.org/dc/terms/source": {
-                "@id": "https://opendatacommons.org/licenses/pddl/1-0/"
+                "@value": "This concept is intended for cases where data is provided for awareness, consultation, or understanding, but not for reuse or republication."
             }
         },
         {
@@ -83,6 +41,82 @@
             "http://www.w3.org/2004/02/skos/core#prefLabel": {
                 "@language": "en",
                 "@value": "Collection of License Supported by NCP"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/License/RestrictedDerivationAllowed",
+            "@type": "http://purl.org/dc/terms/LicenseDocument",
+            "http://www.w3.org/2004/02/skos/core#definition": {
+                "@language": "en",
+                "@value": "Original dataset is not public and may not be published or redistributed. The dataset may be used as input to create derived datasets, and such derived datasets may be published if permitted by the applicable terms."
+            },
+            "http://www.w3.org/2004/02/skos/core#notation": "RESTRICTED-DERIVATION",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Restricted - Derivation Allowed"
+            },
+            "http://www.w3.org/2004/02/skos/core#scopeNote": {
+                "@language": "en",
+                "@value": "This concept is typically used for confidential or operational datasets where direct redistribution is prohibited, but transformation into a publishable derivative dataset is allowed. This usually requires specific contractual terms rather than a standard public license."
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/License/ShareAlikeOpen",
+            "@type": "http://purl.org/dc/terms/LicenseDocument",
+            "http://www.w3.org/2004/02/skos/core#definition": {
+                "@language": "en",
+                "@value": "Dataset may be used and redistributed, including commercially, but derivative works must be licensed under the same terms."
+            },
+            "http://www.w3.org/2004/02/skos/core#exactMatch": {
+                "@id": "https://creativecommons.org/licenses/by-sa/4.0/"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Open - Share Alike"
+            },
+            "http://purl.org/dc/terms/source": {
+                "@id": "https://creativecommons.org/licenses/by-sa/4.0/"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/License/PublicDomain",
+            "@type": "http://purl.org/dc/terms/LicenseDocument",
+            "http://www.w3.org/2004/02/skos/core#definition": {
+                "@language": "en",
+                "@value": "Dataset is dedicated to the public domain and may be used without any restrictions, including without attribution."
+            },
+            "http://www.w3.org/2004/02/skos/core#exactMatch": {
+                "@id": "https://opendatacommons.org/licenses/pddl/1-0/"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Public Domain (No Restrictions)"
+            },
+            "http://purl.org/dc/terms/source": {
+                "@id": "https://opendatacommons.org/licenses/pddl/1-0/"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/License/OpenNonCommercial",
+            "@type": "http://purl.org/dc/terms/LicenseDocument",
+            "http://www.w3.org/2004/02/skos/core#definition": {
+                "@language": "en",
+                "@value": "Dataset may be published, copied, used, transformed, and incorporated into other datasets for non-commercial purposes only."
+            },
+            "http://www.w3.org/2004/02/skos/core#notation": "OPEN-NONCOMMERCIAL",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Open - Non-Commercial Use Only"
+            },
+            "http://www.w3.org/2002/07/owl#sameAs": {
+                "@id": "https://creativecommons.org/licenses/by-nc/4.0/"
+            },
+            "http://www.w3.org/2004/02/skos/core#scopeNote": {
+                "@language": "en",
+                "@value": "This concept is intended for datasets that are openly reusable except for commercial use. It may be suitable where broad academic, regulatory, or public-interest reuse is allowed, but commercial exploitation is not permitted."
+            },
+            "http://purl.org/dc/terms/source": {
+                "@id": "https://creativecommons.org/licenses/by-nc/4.0/"
             }
         },
         {
@@ -157,40 +191,6 @@
             "http://www.w3.org/ns/adms#versionNotes": {
                 "@language": "en",
                 "@value": "Initial version of the Energy Reference Data License Scheme. Provides license concepts intended for use with dcterms:license, aligned where possible with Creative Commons and Open Data Commons license resources."
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/License/RestrictedDerivationAllowed",
-            "@type": "http://purl.org/dc/terms/LicenseDocument",
-            "http://www.w3.org/2004/02/skos/core#definition": {
-                "@language": "en",
-                "@value": "Original dataset is not public and may not be published or redistributed. The dataset may be used as input to create derived datasets, and such derived datasets may be published if permitted by the applicable terms."
-            },
-            "http://www.w3.org/2004/02/skos/core#notation": "RESTRICTED-DERIVATION",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Restricted - Derivation Allowed"
-            },
-            "http://www.w3.org/2004/02/skos/core#scopeNote": {
-                "@language": "en",
-                "@value": "This concept is typically used for confidential or operational datasets where direct redistribution is prohibited, but transformation into a publishable derivative dataset is allowed. This usually requires specific contractual terms rather than a standard public license."
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/License/InformationalUseOnly",
-            "@type": "http://purl.org/dc/terms/LicenseDocument",
-            "http://www.w3.org/2004/02/skos/core#definition": {
-                "@language": "en",
-                "@value": "Dataset may only be accessed and used for information, reference, or viewing purposes. Redistribution, modification, extraction into other datasets, and creation of derived datasets are not permitted unless explicitly stated otherwise."
-            },
-            "http://www.w3.org/2004/02/skos/core#notation": "INFO-ONLY",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Informational Use Only"
-            },
-            "http://www.w3.org/2004/02/skos/core#scopeNote": {
-                "@language": "en",
-                "@value": "This concept is intended for cases where data is provided for awareness, consultation, or understanding, but not for reuse or republication."
             }
         },
         {

@@ -12,7 +12,7 @@
     <prov:hadMember rdf:resource="http://iec.ch/TC57/ns/CIM/SteadyStateHypothesis-EU/3.0"/>
     <prov:hadMember rdf:resource="http://iec.ch/TC57/ns/CIM/Operation-EU/3.0"/>
     <prov:hadMember rdf:resource="http://iec.ch/TC57/61970-552/ModelDescription/1"/>
-    <skos:prefLabel>"Profiles in the CGMES 3.0.0 release that are supported by vocabulary CGMES 3.0"@en</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Profiles in the CGMES 3.0.0 release that are supported by vocabulary CGMES 3.0</skos:prefLabel>
   </provcim:SupportedProfileCollection>
   <prov:Collection rdf:about="https://energy.referencedata.eu/CGMES/3.0#collection_3_0_0_release">
     <prov:hadMember rdf:resource="http://iec.ch/TC57/ns/CIM/SteadyStateHypothesis-EU/3.0"/>

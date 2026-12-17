@@ -5,7 +5,7 @@
 
 <https://energy.referencedata.eu/NCP/2.4#collection_ncp_2_4_release> a prov:Collection ;
     dcterms:identifier "77802eb8-a069-490e-98be-54032ca9cc8e" ;
-    skos:prefLabel "\"Namespace and profile supported by NCP 2.4.1\"@en" ;
+    skos:prefLabel "Namespace and profile supported by NCP 2.4.1"@en ;
     prov:hadMember <https://ap.cim4.eu/AssessedElement/2.4>,
         <https://ap.cim4.eu/AvailabilitySchedule/2.3>,
         <https://ap.cim4.eu/Contingency/2.3>,
@@ -25,7 +25,7 @@
         <https://cim4.eu/ns/nc/2.4> .
 
 <https://energy.referencedata.eu/NCP/2.4#support_NC_2_4_of_NCP_2_4_1> a provcim:SupportedProfileCollection ;
-    skos:prefLabel "\"Profiles in the NCP 2.4.1 release that are supported by vocabulary nc 2.4\"@en" ;
+    skos:prefLabel "Profiles in the NCP 2.4.1 release that are supported by vocabulary nc 2.4"@en ;
     prov:hadMember <https://ap.cim4.eu/AssessedElement/2.4>,
         <https://ap.cim4.eu/AvailabilitySchedule/2.3>,
         <https://ap.cim4.eu/Contingency/2.3>,

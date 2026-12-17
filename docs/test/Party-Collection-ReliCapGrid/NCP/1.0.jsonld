@@ -20,92 +20,6 @@
             }
         },
         {
-            "@id": "https://energy.referencedata.eu/test/party/TSO-Britheim",
-            "@type": [
-                "http://www.w3.org/ns/prov#Agent",
-                "https://cim4.eu/ns/nc#TransmissionSystemOperator"
-            ],
-            "https://cim.ucaiug.io/ns#IdentifiedObject.description": "Transmission System Operator (TSO) post and function performed by Britheim",
-            "https://cim.ucaiug.io/ns#IdentifiedObject.mRID": "6ec5a811-870d-4d0c-bc3c-a30bf2e90c36",
-            "https://cim.ucaiug.io/ns#IdentifiedObject.name": "TSO-Britheim",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Recognized party acting as the transmission system operator for Britheim."
-            },
-            "http://purl.org/dc/terms/identifier": "6ec5a811-870d-4d0c-bc3c-a30bf2e90c36",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "TSO-Britheim"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/test/party/TSO-Belgovia",
-            "@type": [
-                "http://www.w3.org/ns/prov#Agent",
-                "https://cim4.eu/ns/nc#TransmissionSystemOperator"
-            ],
-            "https://cim.ucaiug.io/ns#IdentifiedObject.description": "Transmission System Operator (TSO) post and function performed by Belgovia",
-            "https://cim.ucaiug.io/ns#IdentifiedObject.mRID": "361023fe-e4cb-4606-8060-c25344a0b527",
-            "https://cim.ucaiug.io/ns#IdentifiedObject.name": "TSO-Belgovia",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Recognized party acting as the transmission system operator for Belgovia."
-            },
-            "http://purl.org/dc/terms/identifier": "361023fe-e4cb-4606-8060-c25344a0b527",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "TSO-Belgovia"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/test/Party-Collection-ReliCapGrid/NCP/1.0",
-            "@type": "http://www.w3.org/ns/dcat#Dataset",
-            "http://purl.org/dc/terms/accessRights": {
-                "@id": "https://energy.referencedata.eu/Confidentiality/Public"
-            },
-            "http://www.w3.org/2004/02/skos/core#definition": {
-                "@language": "en",
-                "@value": "Reference dataset listing recognized Party identities that shall be used as the object of dcterms:publisher and provcim:modelAuthority."
-            },
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Reference dataset containing recognized party identities for use in publisher, authority, and provenance references."
-            },
-            "http://www.w3.org/ns/prov#generatedAtTime": {
-                "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
-                "@value": "2026-08-08T00:00:00+00:00"
-            },
-            "http://purl.org/dc/terms/hasPart": {
-                "@id": "https://energy.referencedata.eu/test/PartyScheme/NCP/1.0#collection_ncp_party"
-            },
-            "http://purl.org/dc/terms/identifier": "b77fe0ff-9907-4943-90a7-6e35a178a8ab",
-            "http://www.w3.org/ns/dcat#isVersionOf": {
-                "@id": "https://energy.referencedata.eu/test/Party-Collection-ReliCapGrid"
-            },
-            "http://purl.org/dc/terms/issued": {
-                "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
-                "@value": "2026-08-08T00:00:00+00:00"
-            },
-            "http://purl.org/dc/terms/license": {
-                "@id": "https://creativecommons.org/licenses/by/4.0/"
-            },
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "Energy Reference Data Party Collection ReliCapGrid"
-            },
-            "http://purl.org/dc/terms/publisher": {
-                "@id": "https://www.entsoe.eu/"
-            },
-            "http://purl.org/dc/terms/rights": "Copyright",
-            "http://purl.org/dc/terms/rightsHolder": "ENTSO-E",
-            "http://purl.org/dc/terms/title": "Test-Party-Collection-ReliCapGrid_RD",
-            "http://www.w3.org/ns/dcat#version": "1.0.0",
-            "http://www.w3.org/ns/adms#versionNotes": {
-                "@language": "en",
-                "@value": "Initial version of the Energy Reference Data Party Collection for ReliCapGrid."
-            }
-        },
-        {
             "@id": "https://energy.referencedata.eu/test/party/TSO-Espheim",
             "@type": [
                 "http://www.w3.org/ns/prov#Agent",
@@ -122,44 +36,6 @@
             "http://www.w3.org/2004/02/skos/core#prefLabel": {
                 "@language": "en",
                 "@value": "TSO-Espheim"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/test/party/DCSO-Espheim-Svedala",
-            "@type": [
-                "http://www.w3.org/ns/prov#Agent",
-                "https://cim4.eu/ns/nc#DirectCurrentSystemOperator"
-            ],
-            "https://cim.ucaiug.io/ns#IdentifiedObject.description": "Joint operating entity post and function performed for the DC-Espheim-Svedala HVDC interconnector between Espheim and Svedala",
-            "https://cim.ucaiug.io/ns#IdentifiedObject.mRID": "73ed2666-3e8d-48bf-8d90-bbaf1110e705",
-            "https://cim.ucaiug.io/ns#IdentifiedObject.name": "DCSO-Espheim-Svedala",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Recognized party representing the post of operating the joint entity for the DC-Espheim-Svedala HVDC interconnector,"
-            },
-            "http://purl.org/dc/terms/identifier": "73ed2666-3e8d-48bf-8d90-bbaf1110e705",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "DCSO-Espheim-Svedala"
-            }
-        },
-        {
-            "@id": "https://energy.referencedata.eu/test/party/TSO-Galia",
-            "@type": [
-                "http://www.w3.org/ns/prov#Agent",
-                "https://cim4.eu/ns/nc#TransmissionSystemOperator"
-            ],
-            "https://cim.ucaiug.io/ns#IdentifiedObject.description": "Transmission System Operator (TSO) post and function performed by Galia",
-            "https://cim.ucaiug.io/ns#IdentifiedObject.mRID": "2ec42376-eee2-4ab9-b79a-165e1df2a185",
-            "https://cim.ucaiug.io/ns#IdentifiedObject.name": "TSO-Galia",
-            "http://purl.org/dc/terms/description": {
-                "@language": "en",
-                "@value": "Recognized party acting as the transmission system operator for Galia."
-            },
-            "http://purl.org/dc/terms/identifier": "2ec42376-eee2-4ab9-b79a-165e1df2a185",
-            "http://www.w3.org/2004/02/skos/core#prefLabel": {
-                "@language": "en",
-                "@value": "TSO-Galia"
             }
         },
         {
@@ -220,22 +96,41 @@
             }
         },
         {
-            "@id": "https://energy.referencedata.eu/test/party/TSO-Nordheim",
+            "@id": "https://energy.referencedata.eu/test/party/TSO-Belgovia",
             "@type": [
                 "http://www.w3.org/ns/prov#Agent",
                 "https://cim4.eu/ns/nc#TransmissionSystemOperator"
             ],
-            "https://cim.ucaiug.io/ns#IdentifiedObject.description": "Transmission System Operator (TSO) post and function performed by Nordheim",
-            "https://cim.ucaiug.io/ns#IdentifiedObject.mRID": "50f47f00-bb5f-48bb-b73e-3e8ed008c0d6",
-            "https://cim.ucaiug.io/ns#IdentifiedObject.name": "TSO-Nordheim",
+            "https://cim.ucaiug.io/ns#IdentifiedObject.description": "Transmission System Operator (TSO) post and function performed by Belgovia",
+            "https://cim.ucaiug.io/ns#IdentifiedObject.mRID": "361023fe-e4cb-4606-8060-c25344a0b527",
+            "https://cim.ucaiug.io/ns#IdentifiedObject.name": "TSO-Belgovia",
             "http://purl.org/dc/terms/description": {
                 "@language": "en",
-                "@value": "Recognized party acting as the transmission system operator for Nordheim."
+                "@value": "Recognized party acting as the transmission system operator for Belgovia."
             },
-            "http://purl.org/dc/terms/identifier": "50f47f00-bb5f-48bb-b73e-3e8ed008c0d6",
+            "http://purl.org/dc/terms/identifier": "361023fe-e4cb-4606-8060-c25344a0b527",
             "http://www.w3.org/2004/02/skos/core#prefLabel": {
                 "@language": "en",
-                "@value": "TSO-Nordheim"
+                "@value": "TSO-Belgovia"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/party/TSO-Britheim",
+            "@type": [
+                "http://www.w3.org/ns/prov#Agent",
+                "https://cim4.eu/ns/nc#TransmissionSystemOperator"
+            ],
+            "https://cim.ucaiug.io/ns#IdentifiedObject.description": "Transmission System Operator (TSO) post and function performed by Britheim",
+            "https://cim.ucaiug.io/ns#IdentifiedObject.mRID": "6ec5a811-870d-4d0c-bc3c-a30bf2e90c36",
+            "https://cim.ucaiug.io/ns#IdentifiedObject.name": "TSO-Britheim",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Recognized party acting as the transmission system operator for Britheim."
+            },
+            "http://purl.org/dc/terms/identifier": "6ec5a811-870d-4d0c-bc3c-a30bf2e90c36",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "TSO-Britheim"
             }
         },
         {
@@ -255,6 +150,111 @@
             "http://www.w3.org/2004/02/skos/core#prefLabel": {
                 "@language": "en",
                 "@value": "TSO-Portheim"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/party/TSO-Galia",
+            "@type": [
+                "http://www.w3.org/ns/prov#Agent",
+                "https://cim4.eu/ns/nc#TransmissionSystemOperator"
+            ],
+            "https://cim.ucaiug.io/ns#IdentifiedObject.description": "Transmission System Operator (TSO) post and function performed by Galia",
+            "https://cim.ucaiug.io/ns#IdentifiedObject.mRID": "2ec42376-eee2-4ab9-b79a-165e1df2a185",
+            "https://cim.ucaiug.io/ns#IdentifiedObject.name": "TSO-Galia",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Recognized party acting as the transmission system operator for Galia."
+            },
+            "http://purl.org/dc/terms/identifier": "2ec42376-eee2-4ab9-b79a-165e1df2a185",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "TSO-Galia"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/Party-Collection-ReliCapGrid/NCP/1.0",
+            "@type": "http://www.w3.org/ns/dcat#Dataset",
+            "http://purl.org/dc/terms/accessRights": {
+                "@id": "https://energy.referencedata.eu/Confidentiality/Public"
+            },
+            "http://www.w3.org/2004/02/skos/core#definition": {
+                "@language": "en",
+                "@value": "Reference dataset listing recognized Party identities that shall be used as the object of dcterms:publisher and provcim:modelAuthority."
+            },
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Reference dataset containing recognized party identities for use in publisher, authority, and provenance references."
+            },
+            "http://www.w3.org/ns/prov#generatedAtTime": {
+                "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "@value": "2026-08-08T00:00:00+00:00"
+            },
+            "http://purl.org/dc/terms/hasPart": {
+                "@id": "https://energy.referencedata.eu/test/PartyScheme/NCP/1.0#collection_ncp_party"
+            },
+            "http://purl.org/dc/terms/identifier": "b77fe0ff-9907-4943-90a7-6e35a178a8ab",
+            "http://www.w3.org/ns/dcat#isVersionOf": {
+                "@id": "https://energy.referencedata.eu/test/Party-Collection-ReliCapGrid"
+            },
+            "http://purl.org/dc/terms/issued": {
+                "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "@value": "2026-08-08T00:00:00+00:00"
+            },
+            "http://purl.org/dc/terms/license": {
+                "@id": "https://creativecommons.org/licenses/by/4.0/"
+            },
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "Energy Reference Data Party Collection ReliCapGrid"
+            },
+            "http://purl.org/dc/terms/publisher": {
+                "@id": "https://www.entsoe.eu/"
+            },
+            "http://purl.org/dc/terms/rights": "Copyright",
+            "http://purl.org/dc/terms/rightsHolder": "ENTSO-E",
+            "http://purl.org/dc/terms/title": "Test-Party-Collection-ReliCapGrid_RD",
+            "http://www.w3.org/ns/dcat#version": "1.0.0",
+            "http://www.w3.org/ns/adms#versionNotes": {
+                "@language": "en",
+                "@value": "Initial version of the Energy Reference Data Party Collection for ReliCapGrid."
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/party/DCSO-Espheim-Svedala",
+            "@type": [
+                "http://www.w3.org/ns/prov#Agent",
+                "https://cim4.eu/ns/nc#DirectCurrentSystemOperator"
+            ],
+            "https://cim.ucaiug.io/ns#IdentifiedObject.description": "Joint operating entity post and function performed for the DC-Espheim-Svedala HVDC interconnector between Espheim and Svedala",
+            "https://cim.ucaiug.io/ns#IdentifiedObject.mRID": "73ed2666-3e8d-48bf-8d90-bbaf1110e705",
+            "https://cim.ucaiug.io/ns#IdentifiedObject.name": "DCSO-Espheim-Svedala",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Recognized party representing the post of operating the joint entity for the DC-Espheim-Svedala HVDC interconnector,"
+            },
+            "http://purl.org/dc/terms/identifier": "73ed2666-3e8d-48bf-8d90-bbaf1110e705",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "DCSO-Espheim-Svedala"
+            }
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/party/TSO-Nordheim",
+            "@type": [
+                "http://www.w3.org/ns/prov#Agent",
+                "https://cim4.eu/ns/nc#TransmissionSystemOperator"
+            ],
+            "https://cim.ucaiug.io/ns#IdentifiedObject.description": "Transmission System Operator (TSO) post and function performed by Nordheim",
+            "https://cim.ucaiug.io/ns#IdentifiedObject.mRID": "50f47f00-bb5f-48bb-b73e-3e8ed008c0d6",
+            "https://cim.ucaiug.io/ns#IdentifiedObject.name": "TSO-Nordheim",
+            "http://purl.org/dc/terms/description": {
+                "@language": "en",
+                "@value": "Recognized party acting as the transmission system operator for Nordheim."
+            },
+            "http://purl.org/dc/terms/identifier": "50f47f00-bb5f-48bb-b73e-3e8ed008c0d6",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
+                "@language": "en",
+                "@value": "TSO-Nordheim"
             }
         }
     ],

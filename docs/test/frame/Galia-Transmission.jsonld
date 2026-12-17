@@ -8,13 +8,13 @@
                 "@value": "Recognized frame as dcterms:spatial of the Galia Transmission grid that a provcim:Model can fit into."
             },
             "http://www.opengis.net/ont/geosparql#hasGeometry": {
-                "@id": "_:N65756090cd9a4d22937fcaec21678275"
+                "@id": "_:N0ecb9ab8308b4125ae4ac0590dd379a3"
             },
             "https://cim4.eu/ns/provcim#hasMaxVoltage": {
-                "@id": "_:N0930fee922b240e3a75da26eac4c43e0"
+                "@id": "_:Nbda52a1e983c4e3c91a447062b88c857"
             },
             "https://cim4.eu/ns/provcim#hasMinVoltage": {
-                "@id": "_:N80dc3ade3a634597b2cdb7407eb33751"
+                "@id": "_:N43ff53171f3b46bfb34b617026595bc2"
             },
             "http://purl.org/dc/terms/identifier": "188b7f96-efeb-4033-bdfc-e5f1e915cef1",
             "http://www.w3.org/2004/02/skos/core#prefLabel": {
@@ -23,12 +23,12 @@
             }
         },
         {
-            "@id": "_:N65756090cd9a4d22937fcaec21678275",
+            "@id": "_:N0ecb9ab8308b4125ae4ac0590dd379a3",
             "@type": "http://www.opengis.net/ont/geosparql#Geometry",
             "http://www.opengis.net/ont/geosparql#asGeoJSON": "{\r\n\t\t\t\"type\": \"Polygon\",\r\n\t\t\t\"coordinates\": [[\r\n\t\t\t[-5.1, 48.6],\r\n\t\t\t[-4.7, 47.7],\r\n\t\t\t[-2.0, 46.2],\r\n\t\t\t[-1.4, 44.7],\r\n\t\t\t[-1.7, 43.4],\r\n\t\t\t[0.8, 42.7],\r\n\t\t\t[3.2, 42.5],\r\n\t\t\t[5.4, 43.3],\r\n\t\t\t[7.5, 43.7],\r\n\t\t\t[7.4, 44.8],\r\n\t\t\t[6.5, 46.2],\r\n\t\t\t[7.2, 48.6],\r\n\t\t\t[6.0, 49.5],\r\n\t\t\t[2.5, 51.1],\r\n\t\t\t[0.0, 50.9],\r\n\t\t\t[-1.6, 49.9],\r\n\t\t\t[-4.0, 48.8],\r\n\t\t\t[-5.1, 48.6]\r\n\t\t  ]]\r\n\t\t}"
         },
         {
-            "@id": "_:N0930fee922b240e3a75da26eac4c43e0",
+            "@id": "_:Nbda52a1e983c4e3c91a447062b88c857",
             "@type": "http://qudt.org/schema/qudt/QuantityValue",
             "http://qudt.org/schema/qudt/numericValue": "420",
             "http://qudt.org/schema/qudt/unit": {
@@ -36,7 +36,7 @@
             }
         },
         {
-            "@id": "_:N80dc3ade3a634597b2cdb7407eb33751",
+            "@id": "_:N43ff53171f3b46bfb34b617026595bc2",
             "@type": "http://qudt.org/schema/qudt/QuantityValue",
             "http://qudt.org/schema/qudt/numericValue": "130",
             "http://qudt.org/schema/qudt/unit": {

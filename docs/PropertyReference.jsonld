@@ -1,959 +1,1187 @@
 {
     "@graph": [
         {
-            "@id": "https://energy.referencedata.eu/PropertyReference/NCP/5.0.0#Collection_PropertyReference",
-            "@type": "@prov:Collection",
-            "@prov:hadMember": [
+            "@id": "https://energy.referencedata.eu/PropertyReference/NCP/5.1.0#Collection_PropertyReference",
+            "@type": "http://www.w3.org/ns/prov#Collection",
+            "http://www.w3.org/ns/prov#hadMember": [
                 {
-                    "@id": "@nc:PTCActivePowerSupport.value"
+                    "@id": "https://cim4.eu/ns/nc#PowerElectronicsUnit.participationFactor"
                 },
                 {
-                    "@id": "@cim17:VsConverter.droopCompensation"
+                    "@id": "http://iec.ch/TC57/CIM100#VsConverter.droop"
                 },
                 {
-                    "@id": "@nc:RangeConstraint.value"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.snowWater"
                 },
                 {
-                    "@id": "@nc:BiddingZoneBorder.transmissionReliabilityMargin"
+                    "@id": "https://cim.ucaiug.io/ns#SynchronousMachine.referencePriority"
                 },
                 {
-                    "@id": "@nc:GeneratingUnit.shutdownCost"
+                    "@id": "http://iec.ch/TC57/CIM100#EnergySource.activePower"
                 },
                 {
-                    "@id": "@cim:EquivalentInjection.p"
+                    "@id": "https://cim4.eu/ns/nc#EnergyResourceGroupCapacity.participationFactor"
                 },
                 {
-                    "@id": "@cim17:EnergyConsumer.p"
+                    "@id": "https://cim4.eu/ns/nc#ReactivePowerControlFunction.targetValue"
                 },
                 {
-                    "@id": "@cim16:EnergySource.reactivePower"
+                    "@id": "https://cim4.eu/ns/nc#AssessedElementWithRemedialAction.enabled"
                 },
                 {
-                    "@id": "@nc:PowerCapacity.netDCInterchange"
+                    "@id": "https://cim.ucaiug.io/ns#ACDCConverter.p"
                 },
                 {
-                    "@id": "@nc:CurrentDroopControlFunction.targetValueInductive"
+                    "@id": "http://iec.ch/TC57/CIM100#ExternalNetworkInjection.referencePriority"
                 },
                 {
-                    "@id": "@cim:EnergySource.activePower"
+                    "@id": "https://cim4.eu/ns/nc#TCSCController.mode"
                 },
                 {
-                    "@id": "@cim:ShuntCompensator.sections"
+                    "@id": "http://iec.ch/TC57/CIM100#ControlArea.netInterchange"
                 },
                 {
-                    "@id": "@nc:DCTieCorridor.p"
+                    "@id": "http://iec.ch/TC57/CIM100#RegulatingControl.targetDeadband"
                 },
                 {
-                    "@id": "@nc:PowerCapacity.regulatingDownAllocation"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.cloudCover"
                 },
                 {
-                    "@id": "@nc:DCPole.p"
+                    "@id": "https://cim4.eu/ns/nc#DCPole.minEconomicP"
                 },
                 {
-                    "@id": "@cim17:EnergySource.voltageMagnitude"
+                    "@id": "https://cim4.eu/ns/nc#GeneratingUnit.costCurrency"
                 },
                 {
-                    "@id": "@cim17:PowerElectronicsConnection.p"
+                    "@id": "https://cim4.eu/ns/nc#DCPole.participationFactor"
                 },
                 {
-                    "@id": "@cim:ControlArea.netInterchange"
+                    "@id": "https://cim.ucaiug.io/ns#ShuntCompensator.sections"
                 },
                 {
-                    "@id": "@nc:AssessedElementWithContingency.enabled"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#CsConverter.targetAlpha"
                 },
                 {
-                    "@id": "@cim:Equipment.inService"
+                    "@id": "https://cim4.eu/ns/nc#AreaReserveResource.availableP"
                 },
                 {
-                    "@id": "@cim16:RegulatingControl.discrete"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.snowfall"
                 },
                 {
-                    "@id": "@nc:CompensatorController.mode"
+                    "@id": "https://cim.ucaiug.io/ns#CsConverter.targetAlpha"
                 },
                 {
-                    "@id": "@nc:ScheduleResource.p"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.frostDays"
                 },
                 {
-                    "@id": "@nc:AutomationFunction.enabled"
+                    "@id": "https://cim4.eu/ns/nc#AreaReserveResource.enabled"
                 },
                 {
-                    "@id": "@nc:SchedulingArea.participationFactor"
+                    "@id": "https://cim.ucaiug.io/ns#EquivalentInjection.regulationStatus"
                 },
                 {
-                    "@id": "@nc:GeneratingUnit.mustRunQ"
+                    "@id": "https://cim4.eu/ns/nc#AssessedElementWithContingency.enabled"
                 },
                 {
-                    "@id": "@cim17:RegulatingCondEq.controlEnabled"
+                    "@id": "https://cim.ucaiug.io/ns#SynchronousMachine.operatingMode"
                 },
                 {
-                    "@id": "@cim16:VsConverter.targetUpcc"
+                    "@id": "https://cim4.eu/ns/nc#AssessedElement.individualValidationAdjustmentJustification"
                 },
                 {
-                    "@id": "@nc:BiddingZoneBorder.netTransferCapacity"
+                    "@id": "https://cim4.eu/ns/nc#AssessedElement.scannedThresholdMargin"
                 },
                 {
-                    "@id": "@nc:RemedialActionDependency.enabled"
+                    "@id": "https://cim4.eu/ns/nc#LoadFrequencyControlArea.mFRRContracted"
                 },
                 {
-                    "@id": "@cim16:EquivalentInjection.regulationTarget"
+                    "@id": "https://cim4.eu/ns/nc#StageTrigger.armed"
                 },
                 {
-                    "@id": "@nc:CrossBorderRelevance.enabled"
+                    "@id": "https://cim4.eu/ns/nc#BaseCaseCurrentLimit.value"
                 },
                 {
-                    "@id": "@cim:SynchronousMachine.operatingMode"
+                    "@id": "https://cim4.eu/ns/nc#CurrentDroopOverride.enabled"
                 },
                 {
-                    "@id": "@nc:AssessedElement.maxMarginAdjustment"
+                    "@id": "https://cim.ucaiug.io/ns#RotatingMachine.p"
                 },
                 {
-                    "@id": "@cim:CsConverter.targetAlpha"
+                    "@id": "https://cim4.eu/ns/nc#DCActivePowerControlFunction.targetValue"
                 },
                 {
-                    "@id": "@nc:PowerCapacity.netACInterchange"
+                    "@id": "https://cim4.eu/ns/nc#GridPowerCapacity.minInterchange"
                 },
                 {
-                    "@id": "@cim:CsConverter.targetGamma"
+                    "@id": "http://iec.ch/TC57/CIM100#EnergyConsumer.p"
                 },
                 {
-                    "@id": "@cim:VsConverter.targetPWMfactor"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.diffuseSolarIrradiance"
                 },
                 {
-                    "@id": "@cim:RegulatingControl.discrete"
+                    "@id": "http://iec.ch/TC57/CIM100#PowerElectronicsConnection.p"
                 },
                 {
-                    "@id": "@nc:FACTSEquipment.q"
+                    "@id": "https://cim4.eu/ns/nc#LoadFrequencyControlArea.aFRRContracted"
                 },
                 {
-                    "@id": "@cim:CurrentLimit.value"
+                    "@id": "http://iec.ch/TC57/CIM100#Switch.open"
                 },
                 {
-                    "@id": "@cim:VsConverter.droopCompensation"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#RegulatingControl.targetDeadband"
                 },
                 {
-                    "@id": "@nc:ReactivePowerControlFunction.targetValue"
+                    "@id": "http://iec.ch/TC57/CIM100#BatteryUnit.batteryState"
                 },
                 {
-                    "@id": "@cim:VsConverter.pPccControl"
+                    "@id": "https://cim.ucaiug.io/ns#EnergySource.voltageAngle"
                 },
                 {
-                    "@id": "@cim:EquivalentInjection.regulationStatus"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#VsConverter.qShare"
                 },
                 {
-                    "@id": "@nc:RotatingMachineController.mode"
+                    "@id": "https://cim4.eu/ns/nc#CompensatorController.mode"
                 },
                 {
-                    "@id": "@nc:PowerCapacity.regulatingUpAllocation"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#RotatingMachine.p"
                 },
                 {
-                    "@id": "@nc:FrequencyControlFunction.targetValue"
+                    "@id": "https://cim4.eu/ns/nc#GridPowerCapacity.netACInterchangeTolerance"
                 },
                 {
-                    "@id": "@nc:EnergyBlockOrder.sequence"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#ACDCConverter.q"
                 },
                 {
-                    "@id": "@cim:EnergySource.voltageMagnitude"
+                    "@id": "https://cim4.eu/ns/nc#VoltageAngleLimit.value"
                 },
                 {
-                    "@id": "@cim:RegulatingControl.maxAllowedTargetValue"
+                    "@id": "https://cim4.eu/ns/nc#ACEmulationControlFunction.timeConstant"
                 },
                 {
-                    "@id": "@cim17:Contingency.mustStudy"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#RegulatingCondEq.controlEnabled"
                 },
                 {
-                    "@id": "@cim:TapChanger.step"
+                    "@id": "http://iec.ch/TC57/CIM100#RotatingMachine.q"
                 },
                 {
-                    "@id": "@cim17:Equipment.networkAnalysisEnabled"
+                    "@id": "https://cim4.eu/ns/nc#DirectCurrentEquipmentController.mode"
                 },
                 {
-                    "@id": "@cim17:Switch.open"
+                    "@id": "https://cim.ucaiug.io/ns#RegulatingControl.targetDeadband"
                 },
                 {
-                    "@id": "@nc:BiddingZoneBorder.alreadyAllocatedCapacity"
+                    "@id": "https://cim4.eu/ns/nc#CurrentDroopOverride.targetValueInductiveI"
                 },
                 {
-                    "@id": "@nc:BiddingZoneBorder.totalTransferCapacity"
+                    "@id": "https://cim.ucaiug.io/ns#PowerElectronicsConnection.q"
                 },
                 {
-                    "@id": "@nc:AssessedElement.coordinatedValidationAdjustment"
+                    "@id": "http://iec.ch/TC57/CIM100#ACDCConverter.udc"
                 },
                 {
-                    "@id": "@cim17:RotatingMachine.p"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#ACDCTerminal.connected"
                 },
                 {
-                    "@id": "@cim17:CsConverter.targetIdc"
+                    "@id": "https://cim4.eu/ns/nc#RemedialActionScheme.inService"
                 },
                 {
-                    "@id": "@cim:ACDCTerminal.connected"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.avalancheDangerIndex"
                 },
                 {
-                    "@id": "@nc:CurrentDroopOverride.targetValueCapacitiveI"
+                    "@id": "https://cim4.eu/ns/nc#GridPowerCapacity.minImportP"
                 },
                 {
-                    "@id": "@cim17:EnergySource.voltageAngle"
+                    "@id": "http://iec.ch/TC57/CIM100#ActivePowerLimit.value"
                 },
                 {
-                    "@id": "@cim17:ExternalNetworkInjection.referencePriority"
+                    "@id": "http://iec.ch/TC57/CIM100#ACDCConverter.targetPpcc"
                 },
                 {
-                    "@id": "@cim16:ExternalNetworkInjection.p"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#CsConverter.pPccControl"
                 },
                 {
-                    "@id": "@cim16:SynchronousMachine.referencePriority"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#ControlArea.netInterchange"
                 },
                 {
-                    "@id": "@nc:AssessedElement.enabled"
+                    "@id": "https://cim4.eu/ns/nc#InfeedLimit.valueA"
                 },
                 {
-                    "@id": "@cim:PowerElectronicsConnection.q"
+                    "@id": "https://cim4.eu/ns/nc#GridPowerCapacity.regulatingDownAllocation"
                 },
                 {
-                    "@id": "@cim17:VoltageLimit.value"
+                    "@id": "https://cim.ucaiug.io/ns#ACDCConverter.targetPpcc"
                 },
                 {
-                    "@id": "@nc:VoltageInjectionControlFunction.targetValue"
+                    "@id": "https://cim4.eu/ns/nc#LoadFrequencyControlArea.aFRRAvailable"
                 },
                 {
-                    "@id": "@cim16:CsConverter.operatingMode"
+                    "@id": "https://cim.ucaiug.io/ns#RegulatingCondEq.controlEnabled"
                 },
                 {
-                    "@id": "@nc:SSSCController.mode"
+                    "@id": "http://iec.ch/TC57/CIM100#VsConverter.targetPWMfactor"
                 },
                 {
-                    "@id": "@cim17:VsConverter.targetUpcc"
+                    "@id": "https://cim4.eu/ns/nc#BiddingZoneBorder.alreadyAllocatedCapacity"
                 },
                 {
-                    "@id": "@cim16:CsConverter.pPccControl"
+                    "@id": "https://cim4.eu/ns/nc#GeneratingUnit.isRamping"
                 },
                 {
-                    "@id": "@nc:AssessedElement.individualValidationAdjustmentJustification"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#ACDCConverter.idc"
                 },
                 {
-                    "@id": "@cim16:RegulatingControl.targetValueUnitMultiplier"
+                    "@id": "https://cim.ucaiug.io/ns#VoltageLimit.value"
                 },
                 {
-                    "@id": "@cim16:EquivalentInjection.q"
+                    "@id": "https://cim4.eu/ns/nc#AutomationFunction.enabled"
                 },
                 {
-                    "@id": "@cim16:VsConverter.targetQpcc"
+                    "@id": "https://cim.ucaiug.io/ns#ExternalNetworkInjection.q"
                 },
                 {
-                    "@id": "@nc:CircuitShare.contributionFactor"
+                    "@id": "https://cim4.eu/ns/nc#FACTSEquipment.q"
                 },
                 {
-                    "@id": "@nc:BaseCaseCurrentLimit.value"
+                    "@id": "https://cim4.eu/ns/nc#BiddingZoneBorder.availableTransferCapacity"
                 },
                 {
-                    "@id": "@cim:Switch.locked"
+                    "@id": "https://cim.ucaiug.io/ns#VsConverter.droopCompensation"
                 },
                 {
-                    "@id": "@nc:DCCurrentControlFunction.targetValue"
+                    "@id": "https://cim4.eu/ns/nc#GridPowerCapacity.regulatingUpAllocation"
                 },
                 {
-                    "@id": "@cim:RotatingMachine.p"
+                    "@id": "http://iec.ch/TC57/CIM100#EnergySource.reactivePower"
                 },
                 {
-                    "@id": "@nc:PhaseControlFunction.targetValue"
+                    "@id": "https://cim.ucaiug.io/ns#ACDCConverter.q"
                 },
                 {
-                    "@id": "@cim17:SynchronousMachine.referencePriority"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#EnergySource.activePower"
                 },
                 {
-                    "@id": "@nc:RemedialActionGroup.maxRegulatingUp"
+                    "@id": "https://cim4.eu/ns/nc#RemedialActionGroup.maxRegulatingUp"
                 },
                 {
-                    "@id": "@nc:AssessedElement.maxFlow"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#CsConverter.targetGamma"
                 },
                 {
-                    "@id": "@nc:GeneratingUnit.warmStartupCost"
+                    "@id": "http://iec.ch/TC57/CIM100#CurrentLimit.value"
                 },
                 {
-                    "@id": "@cim:TapChanger.controlEnabled"
+                    "@id": "https://cim4.eu/ns/nc#PhaseControlFunction.targetValue"
                 },
                 {
-                    "@id": "@nc:DCPole.maxEconomicP"
+                    "@id": "http://iec.ch/TC57/CIM100#VsConverter.qPccControl"
                 },
                 {
-                    "@id": "@cim16:VsConverter.droop"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#GeneratingUnit.normalPF"
                 },
                 {
-                    "@id": "@cim16:AsynchronousMachine.asynchronousMachineType"
+                    "@id": "https://cim4.eu/ns/nc#DCVoltageSource.voltageSetpoint"
                 },
                 {
-                    "@id": "@cim17:VsConverter.targetPWMfactor"
+                    "@id": "https://cim4.eu/ns/nc#SchedulingArea.p"
                 },
                 {
-                    "@id": "@nc:GridStateAlteration.enabled"
+                    "@id": "http://iec.ch/TC57/CIM100#ApparentPowerLimit.value"
                 },
                 {
-                    "@id": "@cim:ExternalNetworkInjection.referencePriority"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.droughtCode"
                 },
                 {
-                    "@id": "@cim:Switch.open"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.precipitation"
                 },
                 {
-                    "@id": "@nc:AssessedElement.scannedThresholdMargin"
+                    "@id": "https://cim4.eu/ns/nc#HydroPump.participationFactor"
                 },
                 {
-                    "@id": "@nc:AssessedElement.positiveVirtualMargin"
+                    "@id": "https://cim4.eu/ns/nc#BiddingZoneBorder.totalTransferCapacity"
                 },
                 {
-                    "@id": "@cim17:VsConverter.targetPhasePcc"
+                    "@id": "https://cim4.eu/ns/nc#EnergyResourceGroupCapacity.availabilityFactor"
                 },
                 {
-                    "@id": "@nc:ACEmulationControlFunction.referenceP"
+                    "@id": "https://cim4.eu/ns/nc#GeneratingUnit.mustRunQ"
                 },
                 {
-                    "@id": "@cim17:ControlArea.pTolerance"
+                    "@id": "https://cim4.eu/ns/nc#GeneratingUnit.mustRun"
                 },
                 {
-                    "@id": "@cim:GeneratingUnit.startupCost"
+                    "@id": "https://cim.ucaiug.io/ns#ACDCConverter.udc"
                 },
                 {
-                    "@id": "@nc:DCSwitch.locked"
+                    "@id": "https://cim4.eu/ns/nc#AreaReserveResource.activatedP"
                 },
                 {
-                    "@id": "@cim17:BatteryUnit.batteryState"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.snowmelt"
                 },
                 {
-                    "@id": "@nc:DCSwitch.open"
+                    "@id": "https://cim.ucaiug.io/ns#RotatingMachine.q"
                 },
                 {
-                    "@id": "@cim:VoltageLimit.value"
+                    "@id": "https://cim4.eu/ns/nc#GridPowerCapacity.netDCInterchange"
                 },
                 {
-                    "@id": "@nc:BiddingZone.netPosition"
+                    "@id": "https://cim4.eu/ns/nc#DCVoltageControlFunction.targetValue"
                 },
                 {
-                    "@id": "@nc:PowerShiftKeyStrategy.participationFactor"
+                    "@id": "http://iec.ch/TC57/CIM100#EnergyConsumer.q"
                 },
                 {
-                    "@id": "@nc:DCVoltageControlFunction.targetValue"
+                    "@id": "http://iec.ch/TC57/CIM100#RegulatingControl.maxAllowedTargetValue"
                 },
                 {
-                    "@id": "@cim17:VsConverter.targetQpcc"
+                    "@id": "https://cim4.eu/ns/nc#RangeConstraint.value"
                 },
                 {
-                    "@id": "@cim16:TapChanger.controlEnabled"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#CsConverter.operatingMode"
                 },
                 {
-                    "@id": "@nc:GeneratingUnit.mustRunP"
+                    "@id": "http://iec.ch/TC57/CIM100#PowerElectronicsConnection.q"
                 },
                 {
-                    "@id": "@nc:BiddingZoneBorder.alreadyAllocatedFlow"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.minTempAt2m"
                 },
                 {
-                    "@id": "@cim17:ACDCTerminal.connected"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.thunderDays"
                 },
                 {
-                    "@id": "@cim17:ExternalNetworkInjection.q"
+                    "@id": "https://cim4.eu/ns/nc#LoadFrequencyControlArea.fcrContracted"
                 },
                 {
-                    "@id": "@cim16:EnergyConsumer.q"
+                    "@id": "https://cim4.eu/ns/nc#PowerElectronicsUnit.p"
                 },
                 {
-                    "@id": "@nc:RemedialAction.available"
+                    "@id": "https://cim.ucaiug.io/ns#EnergyConsumer.p"
                 },
                 {
-                    "@id": "@nc:ScheduleResource.participationFactor"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#RotatingMachine.q"
                 },
                 {
-                    "@id": "@cim17:VsConverter.droop"
+                    "@id": "https://cim4.eu/ns/nc#AssessedElement.individualValidationAdjustmentShare"
                 },
                 {
-                    "@id": "@cim:RegulatingControl.minAllowedTargetValue"
+                    "@id": "https://cim4.eu/ns/nc#BiddingZoneBorder.alreadyAllocatedFlow"
                 },
                 {
-                    "@id": "@cim:ActivePowerLimit.value"
+                    "@id": "https://cim4.eu/ns/nc#EnergyResourceGroupCapacity.installedCapacityP"
                 },
                 {
-                    "@id": "@cim:VsConverter.targetQpcc"
+                    "@id": "https://cim4.eu/ns/nc#VoltageAngleControlFunction.targetValue"
                 },
                 {
-                    "@id": "@cim:GeneratingUnit.normalPF"
+                    "@id": "http://iec.ch/TC57/CIM100#Switch.locked"
                 },
                 {
-                    "@id": "@nc:FunctionBlock.enabled"
+                    "@id": "https://cim4.eu/ns/nc#DCCurrentControlFunction.targetValue"
                 },
                 {
-                    "@id": "@cim:ACDCConverter.q"
+                    "@id": "https://cim.ucaiug.io/ns#RegulatingControl.targetValueUnitMultiplier"
                 },
                 {
-                    "@id": "@nc:AssessedElement.individualValidationAdjustmentShare"
+                    "@id": "https://cim4.eu/ns/nc#LoadFrequencyControlArea.aFRRActivated"
                 },
                 {
-                    "@id": "@nc:VoltageAngleLimit.value"
+                    "@id": "https://cim4.eu/ns/nc#AreaReserveResource.kind"
                 },
                 {
-                    "@id": "@nc:BiddingZoneBorder.availableTransferCapacity"
+                    "@id": "http://iec.ch/TC57/CIM100#VsConverter.targetPowerFactorPcc"
                 },
                 {
-                    "@id": "@nc:FuelStorage.energyStorage"
+                    "@id": "https://cim4.eu/ns/nc#AssessedElement.coordinatedValidationAdjustment"
                 },
                 {
-                    "@id": "@nc:InfeedLimit.valueW"
+                    "@id": "https://cim.ucaiug.io/ns#RegulatingControl.targetValue"
                 },
                 {
-                    "@id": "@cim17:EquivalentInjection.regulationStatus"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#EquivalentInjection.regulationTarget"
                 },
                 {
-                    "@id": "@nc:EnergyBlockOrder.participationFactor"
+                    "@id": "http://iec.ch/TC57/CIM100#Contingency.mustStudy"
                 },
                 {
-                    "@id": "@nc:DCPole.minEconomicP"
+                    "@id": "https://cim4.eu/ns/nc#AssessedElement.individualValidationAdjustment"
                 },
                 {
-                    "@id": "@cim17:ApparentPowerLimit.value"
+                    "@id": "https://cim4.eu/ns/nc#PowerRemedialAction.maxRegulatingUp"
                 },
                 {
-                    "@id": "@nc:PowerElectronicsUnit.participationFactor"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#VsConverter.qPccControl"
                 },
                 {
-                    "@id": "@cim17:VsConverter.qPccControl"
+                    "@id": "http://iec.ch/TC57/CIM100#GeneratingUnit.startupCost"
                 },
                 {
-                    "@id": "@nc:SchedulingArea.p"
+                    "@id": "https://cim4.eu/ns/nc#ContingencyWithRemedialAction.enabled"
                 },
                 {
-                    "@id": "@nc:GeneratingUnit.mustRun"
+                    "@id": "https://cim4.eu/ns/nc#CurrentDroopControlFunction.targetValueInductive"
                 },
                 {
-                    "@id": "@nc:TCSCController.mode"
+                    "@id": "https://cim4.eu/ns/nc#AreaReserveResource.priority"
                 },
                 {
-                    "@id": "@cim17:CsConverter.operatingMode"
+                    "@id": "http://iec.ch/TC57/CIM100#SynchronousMachine.referencePriority"
                 },
                 {
-                    "@id": "@cim17:VsConverter.qShare"
+                    "@id": "https://cim4.eu/ns/nc#PowerRemedialAction.maxRegulatingDown"
                 },
                 {
-                    "@id": "@cim16:RotatingMachine.p"
+                    "@id": "https://cim.ucaiug.io/ns#VsConverter.targetPowerFactorPcc"
                 },
                 {
-                    "@id": "@cim:PowerElectronicsConnection.p"
+                    "@id": "https://cim.ucaiug.io/ns#EquivalentInjection.p"
                 },
                 {
-                    "@id": "@nc:RemedialActionScheme.armed"
+                    "@id": "https://cim4.eu/ns/nc#PowerShiftKeyStrategy.participationFactor"
                 },
                 {
-                    "@id": "@cim:Contingency.mustStudy"
+                    "@id": "https://cim4.eu/ns/nc#PowerTransferCorridor.enabled"
                 },
                 {
-                    "@id": "@cim17:EnergySource.activePower"
+                    "@id": "http://iec.ch/TC57/CIM100#VsConverter.targetPhasePcc"
                 },
                 {
-                    "@id": "@cim17:EnergyConsumer.q"
+                    "@id": "https://cim4.eu/ns/nc#ScheduleResource.p"
                 },
                 {
-                    "@id": "@cim:EquivalentInjection.q"
+                    "@id": "https://cim4.eu/ns/nc#AreaReserveResource.allocatedP"
                 },
                 {
-                    "@id": "@cim:AsynchronousMachine.asynchronousMachineType"
+                    "@id": "https://cim4.eu/ns/nc#GeneratingUnit.shutdownCost"
                 },
                 {
-                    "@id": "@cim:VsConverter.targetUpcc"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.seaCurrentSpeed"
                 },
                 {
-                    "@id": "@cim17:ACDCConverter.q"
+                    "@id": "https://cim4.eu/ns/nc#CrossBorderRelevance.enabled"
                 },
                 {
-                    "@id": "@cim17:BatteryUnit.storedE"
+                    "@id": "https://cim4.eu/ns/nc#GridPowerCapacity.maxInterchange"
                 },
                 {
-                    "@id": "@cim16:VsConverter.pPccControl"
+                    "@id": "https://cim.ucaiug.io/ns#RegulatingControl.discrete"
                 },
                 {
-                    "@id": "@nc:DCTieCorridor.q"
+                    "@id": "https://cim4.eu/ns/nc#DCPole.p"
                 },
                 {
-                    "@id": "@cim16:ControlArea.netInterchange"
+                    "@id": "http://iec.ch/TC57/CIM100#RegulatingControl.targetValue"
                 },
                 {
-                    "@id": "@cim16:CsConverter.targetAlpha"
+                    "@id": "https://cim.ucaiug.io/ns#ControlArea.netInterchange"
                 },
                 {
-                    "@id": "@cim16:CsConverter.targetIdc"
+                    "@id": "https://cim.ucaiug.io/ns#ControlArea.pTolerance"
                 },
                 {
-                    "@id": "@nc:ACEmulationControlFunction.gain"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.maxTempAt2m"
                 },
                 {
-                    "@id": "@nc:PowerShiftKeyStrategy.enabled"
+                    "@id": "https://cim4.eu/ns/nc#CurrentControlFunction.targetValue"
                 },
                 {
-                    "@id": "@cim17:RegulatingControl.discrete"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.windSpeedAt10m"
                 },
                 {
-                    "@id": "@cim16:RegulatingCondEq.controlEnabled"
+                    "@id": "https://cim4.eu/ns/nc#EnergyBlockOrder.sequence"
                 },
                 {
-                    "@id": "@nc:PowerCapacity.minInterchange"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.windDirectionAt100m"
                 },
                 {
-                    "@id": "@nc:GeneratingUnit.isRamping"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#StaticVarCompensator.q"
                 },
                 {
-                    "@id": "@nc:ActivePowerControlFunction.targetValue"
+                    "@id": "https://cim.ucaiug.io/ns#BatteryUnit.storedE"
                 },
                 {
-                    "@id": "@cim17:PowerElectronicsConnection.q"
+                    "@id": "http://iec.ch/TC57/CIM100#EnergySource.voltageAngle"
                 },
                 {
-                    "@id": "@cim16:TapChanger.step"
+                    "@id": "https://cim4.eu/ns/nc#ImpedanceControlFunction.targetValue"
                 },
                 {
-                    "@id": "@nc:PowerElectronicsUnit.p"
+                    "@id": "https://cim4.eu/ns/nc#SchedulingArea.q"
                 },
                 {
-                    "@id": "@nc:AssessedElement.targetRemainingAvailableMarginJustification"
+                    "@id": "https://cim.ucaiug.io/ns#ExternalNetworkInjection.referencePriority"
                 },
                 {
-                    "@id": "@cim16:ACDCConverter.p"
+                    "@id": "http://iec.ch/TC57/CIM100#GeneratingUnit.normalPF"
                 },
                 {
-                    "@id": "@nc:ACEmulationControlFunction.timeConstant"
+                    "@id": "https://cim.ucaiug.io/ns#EnergySource.activePower"
                 },
                 {
-                    "@id": "@cim16:ExternalNetworkInjection.q"
+                    "@id": "https://cim4.eu/ns/nc#LoadFrequencyControlArea.fcrAvailable"
                 },
                 {
-                    "@id": "@cim16:EnergySource.activePower"
+                    "@id": "http://iec.ch/TC57/CIM100#EquivalentInjection.regulationTarget"
                 },
                 {
-                    "@id": "@cim:EnergySource.voltageAngle"
+                    "@id": "https://cim4.eu/ns/nc#RemedialActionDependency.enabled"
                 },
                 {
-                    "@id": "@cim17:GeneratingUnit.startupCost"
+                    "@id": "https://cim4.eu/ns/nc#DCSwitch.locked"
                 },
                 {
-                    "@id": "@cim:RegulatingControl.enabled"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#ExternalNetworkInjection.p"
                 },
                 {
-                    "@id": "@nc:CurrentControlFunction.targetValue"
+                    "@id": "http://iec.ch/TC57/CIM100#Equipment.inService"
                 },
                 {
-                    "@id": "@nc:AssessedElement.criticalElementJustification"
+                    "@id": "https://cim.ucaiug.io/ns#ApparentPowerLimit.value"
                 },
                 {
-                    "@id": "@nc:EnergyConsumer.participationFactor"
+                    "@id": "https://cim.ucaiug.io/ns#CsConverter.operatingMode"
                 },
                 {
-                    "@id": "@nc:PowerCapacity.netACInterchangeTolerance"
+                    "@id": "https://cim.ucaiug.io/ns#VsConverter.targetUpcc"
                 },
                 {
-                    "@id": "@cim:RegulatingControl.targetValue"
+                    "@id": "http://iec.ch/TC57/CIM100#TapChanger.step"
                 },
                 {
-                    "@id": "@nc:Reservoir.energyStorage"
+                    "@id": "https://cim4.eu/ns/nc#FrequencyControlFunction.targetValue"
                 },
                 {
-                    "@id": "@nc:VoltageControlFunction.targetValue"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#RegulatingControl.discrete"
                 },
                 {
-                    "@id": "@cim17:EquivalentInjection.regulationTarget"
+                    "@id": "http://iec.ch/TC57/CIM100#VsConverter.qShare"
                 },
                 {
-                    "@id": "@cim16:VsConverter.qShare"
+                    "@id": "https://cim.ucaiug.io/ns#RegulatingControl.minAllowedTargetValue"
                 },
                 {
-                    "@id": "@cim16:EnergyConsumer.p"
+                    "@id": "https://cim4.eu/ns/nc#GridStateAlteration.enabled"
                 },
                 {
-                    "@id": "@nc:AssessedElement.individualValidationAdjustment"
+                    "@id": "http://iec.ch/TC57/CIM100#ACDCConverter.p"
                 },
                 {
-                    "@id": "@nc:ThyristorControlledSeriesCompensator.currentSection"
+                    "@id": "http://iec.ch/TC57/CIM100#RegulatingControl.enabled"
                 },
                 {
-                    "@id": "@cim:RegulatingControl.targetDeadband"
+                    "@id": "https://cim4.eu/ns/nc#ActivePowerControlFunction.targetValue"
                 },
                 {
-                    "@id": "@nc:AssessedElement.appointedMargin"
+                    "@id": "http://iec.ch/TC57/CIM100#AsynchronousMachine.asynchronousMachineType"
                 },
                 {
-                    "@id": "@nc:SubstationController.mode"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#ACDCConverter.uc"
                 },
                 {
-                    "@id": "@nc:CurrentDroopOverride.enabled"
+                    "@id": "https://cim4.eu/ns/nc#CurrentDroopOverride.targetValueCapacitiveI"
                 },
                 {
-                    "@id": "@nc:InjectionController.mode"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.globalSolarIrradiance"
                 },
                 {
-                    "@id": "@cim:Equipment.networkAnalysisEnabled"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.freezingPrecipitationDays"
                 },
                 {
-                    "@id": "@cim17:EquivalentInjection.q"
+                    "@id": "https://cim.ucaiug.io/ns#CsConverter.pPccControl"
                 },
                 {
-                    "@id": "@cim17:ActivePowerLimit.value"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.windGustAt10m"
                 },
                 {
-                    "@id": "@nc:StageTrigger.armed"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#ACDCConverter.targetUdc"
                 },
                 {
-                    "@id": "@cim16:ControlArea.pTolerance"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.seaIceThickness"
                 },
                 {
-                    "@id": "@nc:DirectCurrentEquipmentController.mode"
+                    "@id": "http://iec.ch/TC57/CIM100#EquivalentInjection.p"
                 },
                 {
-                    "@id": "@cim17:Equipment.inService"
+                    "@id": "https://cim4.eu/ns/nc#FrequencyControlFunction.frequencyBias"
                 },
                 {
-                    "@id": "@cim17:Switch.locked"
+                    "@id": "https://cim4.eu/ns/nc#PowerShiftKeyStrategy.enabled"
                 },
                 {
-                    "@id": "@nc:RemedialActionGroup.maxRegulatingDown"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.fireWeatherIndex"
                 },
                 {
-                    "@id": "@nc:GeneratingUnit.participationFactor"
+                    "@id": "https://cim4.eu/ns/nc#DCFiringAngleControlFunction.targetValue"
                 },
                 {
-                    "@id": "@cim:EnergySource.reactivePower"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#ACDCConverter.targetPpcc"
                 },
                 {
-                    "@id": "@cim17:SynchronousMachine.operatingMode"
+                    "@id": "https://cim.ucaiug.io/ns#Equipment.networkAnalysisEnabled"
                 },
                 {
-                    "@id": "@cim:RotatingMachine.q"
+                    "@id": "http://iec.ch/TC57/CIM100#ACDCConverter.targetUdc"
                 },
                 {
-                    "@id": "@cim16:EquivalentInjection.regulationStatus"
+                    "@id": "https://cim4.eu/ns/nc#GateInputPin.enabled"
                 },
                 {
-                    "@id": "@nc:AssessedElementWithRemedialAction.enabled"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.runoff"
                 },
                 {
-                    "@id": "@cim17:ACDCConverter.targetPpcc"
+                    "@id": "https://cim4.eu/ns/nc#BiddingZoneBorder.netTransferCapacity"
                 },
                 {
-                    "@id": "@cim:ACDCConverter.targetUdc"
+                    "@id": "http://iec.ch/TC57/CIM100#RegulatingControl.discrete"
                 },
                 {
-                    "@id": "@nc:ContingencyWithRemedialAction.enabled"
+                    "@id": "https://cim4.eu/ns/nc#AssessedElement.positiveVirtualMargin"
                 },
                 {
-                    "@id": "@cim17:RegulatingControl.targetValue"
+                    "@id": "https://cim4.eu/ns/nc#DCEquivalentInjection.p"
                 },
                 {
-                    "@id": "@cim16:RegulatingControl.targetDeadband"
+                    "@id": "https://cim4.eu/ns/nc#GridStateAlteration.participationFactor"
                 },
                 {
-                    "@id": "@nc:InfeedLimit.valueA"
+                    "@id": "http://iec.ch/TC57/CIM100#VsConverter.targetUpcc"
                 },
                 {
-                    "@id": "@cim17:StaticVarCompensator.q"
+                    "@id": "http://iec.ch/TC57/CIM100#CsConverter.operatingMode"
                 },
                 {
-                    "@id": "@nc:EnergyGroup.participationFactor"
+                    "@id": "http://iec.ch/TC57/CIM100#ACDCTerminal.connected"
                 },
                 {
-                    "@id": "@cim:ExternalNetworkInjection.q"
+                    "@id": "https://cim4.eu/ns/nc#InjectionController.mode"
                 },
                 {
-                    "@id": "@cim17:ACDCConverter.p"
+                    "@id": "https://cim.ucaiug.io/ns#AsynchronousMachine.asynchronousMachineType"
                 },
                 {
-                    "@id": "@nc:EnergyBlockOrder.p"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#ControlArea.pTolerance"
                 },
                 {
-                    "@id": "@cim17:TapChanger.step"
+                    "@id": "https://cim4.eu/ns/nc#ThyristorControlledSeriesCompensator.currentSection"
                 },
                 {
-                    "@id": "@nc:PowerRemedialAction.maxRegulatingDown"
+                    "@id": "https://cim4.eu/ns/nc#SchedulingArea.participationFactor"
                 },
                 {
-                    "@id": "@cim17:RegulatingControl.targetValueUnitMultiplier"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#TapChanger.controlEnabled"
                 },
                 {
-                    "@id": "@nc:DCPole.participationFactor"
+                    "@id": "https://cim.ucaiug.io/ns#Equipment.inService"
                 },
                 {
-                    "@id": "@cim:BatteryUnit.storedE"
+                    "@id": "https://cim4.eu/ns/nc#PTCActivePowerSupport.value"
                 },
                 {
-                    "@id": "@cim17:ControlArea.netInterchange"
+                    "@id": "http://iec.ch/TC57/CIM100#ShuntCompensator.sections"
                 },
                 {
-                    "@id": "@nc:CurrentDroopControlFunction.targetValueCapacitive"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#EnergyConsumer.p"
                 },
                 {
-                    "@id": "@cim:CsConverter.pPccControl"
+                    "@id": "https://cim.ucaiug.io/ns#EquivalentInjection.q"
                 },
                 {
-                    "@id": "@cim:EnergyConsumer.q"
+                    "@id": "https://cim4.eu/ns/nc#GridPowerCapacity.netACInterchange"
                 },
                 {
-                    "@id": "@cim16:CsConverter.targetGamma"
+                    "@id": "https://cim.ucaiug.io/ns#EquivalentInjection.regulationTarget"
                 },
                 {
-                    "@id": "@cim16:RegulatingControl.targetValue"
+                    "@id": "https://cim.ucaiug.io/ns#VsConverter.targetQpcc"
                 },
                 {
-                    "@id": "@cim:VsConverter.targetPowerFactorPcc"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#RegulatingControl.targetValueUnitMultiplier"
                 },
                 {
-                    "@id": "@cim:RegulatingCondEq.controlEnabled"
+                    "@id": "http://iec.ch/TC57/CIM100#SynchronousMachine.operatingMode"
                 },
                 {
-                    "@id": "@cim16:SynchronousMachine.operatingMode"
+                    "@id": "http://iec.ch/TC57/CIM100#TapChanger.controlEnabled"
                 },
                 {
-                    "@id": "@nc:FrequencyControlFunction.frequencyBias"
+                    "@id": "https://cim.ucaiug.io/ns#RegulatingControl.maxAllowedTargetValue"
                 },
                 {
-                    "@id": "@cim:VsConverter.droop"
+                    "@id": "http://iec.ch/TC57/CIM100#EnergySource.voltageMagnitude"
                 },
                 {
-                    "@id": "@cim16:VsConverter.qPccControl"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.dewPointTempAt2m"
                 },
                 {
-                    "@id": "@cim16:ShuntCompensator.sections"
+                    "@id": "https://cim.ucaiug.io/ns#ACDCConverter.uc"
                 },
                 {
-                    "@id": "@cim:CsConverter.operatingMode"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#SynchronousMachine.operatingMode"
                 },
                 {
-                    "@id": "@cim16:VsConverter.droopCompensation"
+                    "@id": "https://cim4.eu/ns/nc#DCPole.q"
                 },
                 {
-                    "@id": "@nc:EnergyGroup.p"
+                    "@id": "https://cim4.eu/ns/nc#EnergyResourceGroupCapacity.availableCapacityP"
                 },
                 {
-                    "@id": "@cim:CsConverter.targetIdc"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#TapChanger.step"
                 },
                 {
-                    "@id": "@cim:StaticVarCompensator.q"
+                    "@id": "https://cim.ucaiug.io/ns#GeneratingUnit.normalPF"
                 },
                 {
-                    "@id": "@cim17:CsConverter.pPccControl"
+                    "@id": "https://cim.ucaiug.io/ns#VsConverter.pPccControl"
                 },
                 {
-                    "@id": "@cim17:EnergySource.reactivePower"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.seaCurrentDirection"
                 },
                 {
-                    "@id": "@cim16:RegulatingControl.enabled"
+                    "@id": "https://cim.ucaiug.io/ns#VsConverter.targetPWMfactor"
                 },
                 {
-                    "@id": "@nc:PowerCapacity.minImportP"
+                    "@id": "https://cim4.eu/ns/nc#GeneratingUnit.warmStartupCost"
                 },
                 {
-                    "@id": "@cim16:EquivalentInjection.p"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#EquivalentInjection.regulationStatus"
                 },
                 {
-                    "@id": "@nc:PowerRemedialAction.maxRegulatingUp"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.potentialEvaporation"
                 },
                 {
-                    "@id": "@nc:HydroPump.participationFactor"
+                    "@id": "https://cim.ucaiug.io/ns#ACDCTerminal.connected"
                 },
                 {
-                    "@id": "@cim:SynchronousMachine.referencePriority"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.seaIceConcentration"
                 },
                 {
-                    "@id": "@nc:GeneratingUnit.costCurrency"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#ShuntCompensator.sections"
                 },
                 {
-                    "@id": "@cim:ACDCConverter.targetPpcc"
+                    "@id": "https://cim.ucaiug.io/ns#ActivePowerLimit.value"
                 },
                 {
-                    "@id": "@cim16:RotatingMachine.q"
+                    "@id": "https://cim4.eu/ns/nc#DCSwitch.open"
                 },
                 {
-                    "@id": "@nc:AreaDispatchableUnit.p"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.icingDays"
                 },
                 {
-                    "@id": "@cim17:AsynchronousMachine.asynchronousMachineType"
+                    "@id": "https://cim4.eu/ns/nc#AssessedElement.maxFlow"
                 },
                 {
-                    "@id": "@cim17:EquivalentInjection.p"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.windSpeedAt100m"
                 },
                 {
-                    "@id": "@cim17:GeneratingUnit.normalPF"
+                    "@id": "https://cim4.eu/ns/nc#EnergyBlockOrder.participationFactor"
                 },
                 {
-                    "@id": "@cim:ApparentPowerLimit.value"
+                    "@id": "https://cim4.eu/ns/nc#AssessedElement.maxMarginAdjustment"
                 },
                 {
-                    "@id": "@cim17:CsConverter.targetAlpha"
+                    "@id": "https://cim4.eu/ns/nc#RemedialAction.available"
                 },
                 {
-                    "@id": "@cim17:TapChanger.controlEnabled"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#EquivalentInjection.p"
                 },
                 {
-                    "@id": "@cim16:Switch.open"
+                    "@id": "https://cim4.eu/ns/nc#BiddingZoneBorder.transmissionReliabilityMargin"
                 },
                 {
-                    "@id": "@cim17:VsConverter.pPccControl"
+                    "@id": "http://iec.ch/TC57/CIM100#CsConverter.pPccControl"
                 },
                 {
-                    "@id": "@cim17:ACDCConverter.targetUdc"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#VsConverter.targetQpcc"
                 },
                 {
-                    "@id": "@cim17:ACDCConverter.udc"
+                    "@id": "http://iec.ch/TC57/CIM100#VsConverter.targetQpcc"
                 },
                 {
-                    "@id": "@cim16:ACDCConverter.udc"
+                    "@id": "https://cim.ucaiug.io/ns#CsConverter.targetIdc"
                 },
                 {
-                    "@id": "@cim:ACDCConverter.udc"
+                    "@id": "http://iec.ch/TC57/CIM100#ExternalNetworkInjection.p"
                 },
                 {
-                    "@id": "@cim16:ExternalNetworkInjection.referencePriority"
+                    "@id": "https://cim.ucaiug.io/ns#RegulatingControl.enabled"
                 },
                 {
-                    "@id": "@nc:Contingency.probability"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.hotDays"
                 },
                 {
-                    "@id": "@cim17:RegulatingControl.maxAllowedTargetValue"
+                    "@id": "https://cim.ucaiug.io/ns#EnergyConsumer.q"
                 },
                 {
-                    "@id": "@nc:ImpedanceControlFunction.targetValue"
+                    "@id": "https://cim4.eu/ns/nc#EnergyResourceGroupCapacity.p"
                 },
                 {
-                    "@id": "@nc:PowerCapacity.maxInterchange"
+                    "@id": "http://iec.ch/TC57/CIM100#EquivalentInjection.regulationStatus"
                 },
                 {
-                    "@id": "@nc:ThyristorControlledSeriesCompensator.compensationZ"
+                    "@id": "https://cim4.eu/ns/nc#AssessedElement.targetRemainingAvailableMarginJustification"
                 },
                 {
-                    "@id": "@cim:VsConverter.qPccControl"
+                    "@id": "https://cim4.eu/ns/nc#DCPole.maxEconomicP"
                 },
                 {
-                    "@id": "@cim16:ACDCConverter.targetPpcc"
+                    "@id": "http://iec.ch/TC57/CIM100#VsConverter.pPccControl"
                 },
                 {
-                    "@id": "@nc:StageTrigger.inService"
+                    "@id": "https://cim.ucaiug.io/ns#BatteryUnit.batteryState"
                 },
                 {
-                    "@id": "@cim:EquivalentInjection.regulationTarget"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#EnergySource.reactivePower"
                 },
                 {
-                    "@id": "@cim16:ACDCConverter.q"
+                    "@id": "https://cim4.eu/ns/nc#CurrentDroopControlFunction.targetValueCapacitive"
                 },
                 {
-                    "@id": "@cim17:ShuntCompensator.sections"
+                    "@id": "https://cim.ucaiug.io/ns#ACDCConverter.idc"
                 },
                 {
-                    "@id": "@cim17:ExternalNetworkInjection.p"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.directSolarIrradiance"
                 },
                 {
-                    "@id": "@cim:ExternalNetworkInjection.p"
+                    "@id": "http://iec.ch/TC57/CIM100#BatteryUnit.storedE"
                 },
                 {
-                    "@id": "@cim16:ACDCConverter.targetUdc"
+                    "@id": "https://cim4.eu/ns/nc#CircuitShare.contributionFactor"
                 },
                 {
-                    "@id": "@cim17:RotatingMachine.q"
+                    "@id": "http://iec.ch/TC57/CIM100#ACDCConverter.idc"
                 },
                 {
-                    "@id": "@cim17:RegulatingControl.enabled"
+                    "@id": "https://cim4.eu/ns/nc#RemedialActionScheme.armed"
                 },
                 {
-                    "@id": "@nc:PowerTransferCorridor.enabled"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#CsConverter.targetIdc"
                 },
                 {
-                    "@id": "@nc:AssessedElement.coordinatedValidationAdjustmentJustification"
+                    "@id": "https://cim4.eu/ns/nc#ACEmulationControlFunction.referenceP"
                 },
                 {
-                    "@id": "@nc:PowerFactorControlFunction.targetValue"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#VsConverter.pPccControl"
                 },
                 {
-                    "@id": "@nc:RemedialActionScheme.inService"
+                    "@id": "http://iec.ch/TC57/CIM100#RotatingMachine.p"
                 },
                 {
-                    "@id": "@cim17:RegulatingControl.targetDeadband"
+                    "@id": "https://cim4.eu/ns/nc#AreaReserveResource.contractedP"
                 },
                 {
-                    "@id": "@cim16:StaticVarCompensator.q"
+                    "@id": "https://cim4.eu/ns/nc#PowerFactorControlFunction.targetValue"
                 },
                 {
-                    "@id": "@cim17:CsConverter.targetGamma"
+                    "@id": "http://iec.ch/TC57/CIM100#RegulatingControl.targetValueUnitMultiplier"
                 },
                 {
-                    "@id": "@cim:EnergyConsumer.p"
+                    "@id": "https://cim.ucaiug.io/ns#PowerElectronicsConnection.p"
                 },
                 {
-                    "@id": "@nc:AreaDispatchableUnit.enabled"
+                    "@id": "https://cim4.eu/ns/nc#BiddingZone.netPosition"
                 },
                 {
-                    "@id": "@cim:VsConverter.targetPhasePcc"
+                    "@id": "https://cim4.eu/ns/nc#DCExtinctionAngleControlFunction.targetValue"
                 },
                 {
-                    "@id": "@cim:ACDCConverter.p"
+                    "@id": "https://cim4.eu/ns/nc#AssessedElement.appointedMargin"
                 },
                 {
-                    "@id": "@cim17:CurrentLimit.value"
+                    "@id": "https://cim4.eu/ns/nc#VoltageControlFunction.targetValue"
                 },
                 {
-                    "@id": "@nc:GridStateAlteration.participationFactor"
+                    "@id": "https://cim.ucaiug.io/ns#Switch.open"
                 },
                 {
-                    "@id": "@nc:CurrentDroopOverride.targetValueInductiveI"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#Switch.open"
                 },
                 {
-                    "@id": "@cim:ControlArea.pTolerance"
+                    "@id": "https://cim4.eu/ns/nc#VoltageInjectionControlFunction.targetValue"
                 },
                 {
-                    "@id": "@cim17:VsConverter.targetPowerFactorPcc"
+                    "@id": "https://cim.ucaiug.io/ns#TapChanger.step"
                 },
                 {
-                    "@id": "@cim16:ACDCTerminal.connected"
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#SynchronousMachine.referencePriority"
                 },
                 {
-                    "@id": "@cim:VsConverter.qShare"
+                    "@id": "https://cim.ucaiug.io/ns#VsConverter.qShare"
                 },
                 {
-                    "@id": "@cim:RegulatingControl.targetValueUnitMultiplier"
+                    "@id": "http://iec.ch/TC57/CIM100#CsConverter.targetIdc"
                 },
                 {
-                    "@id": "@cim17:RegulatingControl.minAllowedTargetValue"
+                    "@id": "https://cim4.eu/ns/nc#ThyristorControlledSeriesCompensator.compensationZ"
                 },
                 {
-                    "@id": "@cim16:GeneratingUnit.normalPF"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.waveDirection"
                 },
                 {
-                    "@id": "@cim:BatteryUnit.batteryState"
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.sunshineDuration"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#InfeedLimit.valueW"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#StageTrigger.inService"
+                },
+                {
+                    "@id": "https://cim.ucaiug.io/ns#VsConverter.qPccControl"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.rainfall"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/CIM100#CsConverter.targetAlpha"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#FunctionBlock.enabled"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#ACDCConverter.udc"
+                },
+                {
+                    "@id": "https://cim.ucaiug.io/ns#ACDCConverter.targetUdc"
+                },
+                {
+                    "@id": "https://cim.ucaiug.io/ns#TapChanger.controlEnabled"
+                },
+                {
+                    "@id": "https://cim.ucaiug.io/ns#ExternalNetworkInjection.p"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/CIM100#VsConverter.droopCompensation"
+                },
+                {
+                    "@id": "https://cim.ucaiug.io/ns#EnergySource.reactivePower"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#ACEmulationControlFunction.gain"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#EnergyResourceGroupCapacity.capacityAllocationFactor"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#GeneratingUnit.participationFactor"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#VsConverter.droop"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#AssessedElement.enabled"
+                },
+                {
+                    "@id": "https://cim.ucaiug.io/ns#CsConverter.targetGamma"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/CIM100#StaticVarCompensator.q"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/CIM100#RegulatingCondEq.controlEnabled"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.evaporation"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#RegulatingControl.targetValue"
+                },
+                {
+                    "@id": "https://cim.ucaiug.io/ns#VsConverter.targetPhasePcc"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#ExternalNetworkInjection.q"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#EnergyBlockOrder.p"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/CIM100#CsConverter.targetGamma"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#FuelStorage.energyStorage"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.relativeHumidityAt2m"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.surfacePressure"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#VsConverter.targetUpcc"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.hydroInflow"
+                },
+                {
+                    "@id": "https://cim.ucaiug.io/ns#Switch.locked"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.tempAt2m"
+                },
+                {
+                    "@id": "https://cim.ucaiug.io/ns#EnergySource.voltageMagnitude"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/CIM100#ACDCConverter.uc"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/CIM100#ACDCConverter.q"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#EquivalentInjection.q"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#AsynchronousMachine.asynchronousMachineType"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#GeneratingUnit.mustRunP"
+                },
+                {
+                    "@id": "https://cim.ucaiug.io/ns#Contingency.mustStudy"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#SubstationController.mode"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.populationWeightedTempAt2m"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/CIM100#ExternalNetworkInjection.q"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#AssessedElement.coordinatedValidationAdjustmentJustification"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#ACDCConverter.p"
+                },
+                {
+                    "@id": "https://cim.ucaiug.io/ns#GeneratingUnit.startupCost"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#Contingency.probability"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#Reservoir.energyStorage"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/CIM100#EquivalentInjection.q"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#DCPulseWidthModulationControlFunction.targetValue"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.lightningDensity"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/CIM100#Equipment.networkAnalysisEnabled"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#RotatingMachineController.mode"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#AssessedElement.criticalElementJustification"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#LoadFrequencyControlArea.mFRRActivated"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#RegulatingControl.enabled"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.heatwaveDays"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.hailDays"
+                },
+                {
+                    "@id": "https://cim.ucaiug.io/ns#CurrentLimit.value"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/CIM100#RegulatingControl.minAllowedTargetValue"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.significantWaveHeight"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#EnergyConsumer.participationFactor"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.wavePeriod"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#SSSCController.mode"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#ExternalNetworkInjection.referencePriority"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/CIM100#VoltageLimit.value"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.windDirectionAt10m"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#EnergyConsumer.q"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/CIM100#ControlArea.pTolerance"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#RemedialActionGroup.maxRegulatingDown"
+                },
+                {
+                    "@id": "https://cim.ucaiug.io/ns#StaticVarCompensator.q"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.tropicalNights"
+                },
+                {
+                    "@id": "https://cim.ucaiug.io/ns#VsConverter.droop"
+                },
+                {
+                    "@id": "http://iec.ch/TC57/2013/CIM-schema-cim16#VsConverter.droopCompensation"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#ScheduleResource.participationFactor"
+                },
+                {
+                    "@id": "https://cim4.eu/ns/nc#ClimateZone.seaSurfaceTemp"
                 }
             ],
-            "@dcterms:identifier": "1e0cc4cc-d26d-41b7-a10a-d2ef4beedeb3",
-            "@skos:prefLabel": {
+            "http://purl.org/dc/terms/identifier": "cc8ded0e-3579-4f37-98e1-cd37a405c19c",
+            "http://www.w3.org/2004/02/skos/core#prefLabel": {
                 "@language": "en",
-                "@value": "Property reference values supported by NCP 2.4.2"
+                "@value": "Property reference values supported by NCP 2.5.0"
             }
         },
         {
-            "@id": "https://energy.referencedata.eu/PropertyReference/NCP/5.0.0",
-            "@type": "@dcat:Dataset",
-            "@dcterms:accessRights": {
+            "@id": "https://energy.referencedata.eu/PropertyReference/NCP/5.1.0",
+            "@type": "http://www.w3.org/ns/dcat#Dataset",
+            "http://purl.org/dc/terms/accessRights": {
                 "@id": "https://energy.referencedata.eu/Confidentiality/Public"
             },
-            "@dcterms:conformsTo": [
-                "http://iec.ch/TC57/CIM100",
+            "http://purl.org/dc/terms/conformsTo": [
                 "https://cim.ucaiug.io/ns/17.2",
+                "http://iec.ch/TC57/CIM100",
                 "https://cim4.eu/ns/nc/2.4"
             ],
-            "@dcterms:description": {
+            "http://purl.org/dc/terms/description": {
                 "@language": "en",
                 "@value": "Reference data for the property reference."
             },
-            "@prov:generatedAtTime": "2026-08-05T10:00:00Z",
-            "@dcterms:identifier": "51a87a60-0891-49d7-b6cf-62758406476a",
-            "@dcat:isVersionOf": {
+            "http://www.w3.org/ns/prov#generatedAtTime": "2026-08-09T10:00:00Z",
+            "http://purl.org/dc/terms/identifier": "7b14312c-e3cb-482d-81c8-3da0c5ee965c",
+            "http://www.w3.org/ns/dcat#isVersionOf": {
                 "@id": "https://energy.referencedata.eu/PropertyReference/NCP"
             },
-            "@dcterms:issued": "2026-08-05T10:00:00Z",
-            "@dcterms:license": {
+            "http://purl.org/dc/terms/issued": "2026-08-09T10:00:00Z",
+            "http://purl.org/dc/terms/license": {
                 "@id": "https://creativecommons.org/licenses/by/4.0/"
             },
-            "@dcterms:publisher": "https://energy.referencedata.eu/ENTSO-E",
-            "@dcterms:rights": "Copyright",
-            "@dcterms:rightsHolder": "ENTSO-E",
-            "@dcat:startDate": "2026-08-05T10:00:00Z",
-            "@dcterms:title": "PropertyReference-NCP-5-0-0_RD",
-            "@dcat:version": "5.0.0",
-            "@adms:versionNotes": {
+            "http://purl.org/dc/terms/publisher": "https://energy.referencedata.eu/ENTSO-E",
+            "http://purl.org/dc/terms/rights": "Copyright",
+            "http://purl.org/dc/terms/rightsHolder": "ENTSO-E",
+            "http://www.w3.org/ns/dcat#startDate": "2026-08-09T10:00:00Z",
+            "http://purl.org/dc/terms/title": "PropertyReference-NCP-5-1-0_RD",
+            "http://www.w3.org/ns/dcat#version": "5.1.0",
+            "http://www.w3.org/ns/adms#versionNotes": {
                 "@language": "en",
                 "@value": "Property reference using collection"
             }
