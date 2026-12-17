@@ -1,0 +1,53 @@
+{
+    "@id": "https://energy.referencedata.eu/Confidentiality/SensitiveEnergy",
+    "@type": "http://purl.org/dc/terms/RightsStatement",
+    "http://www.w3.org/ns/dcat#applicableLegislation": [
+        {
+            "@id": "https://lovdata.no/dokument/SF/forskrift/2002-05-07-448"
+        },
+        {
+            "@id": "http://data.europa.eu/eli/dir/2022/2555/oj"
+        },
+        {
+            "@id": "https://lovdata.no/dokument/SF/forskrift/2012-12-07-1157"
+        },
+        {
+            "@id": "https://lovdata.no/dokument/NL/lov/2018-06-01-24"
+        },
+        {
+            "@id": "https://lovdata.no/dokument/NL/lov/1990-06-29-50"
+        }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": {
+        "@id": "http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC"
+    },
+    "http://www.w3.org/2004/02/skos/core#broader": {
+        "@id": "https://energy.referencedata.eu/Confidentiality/SensitiveInfrastructure"
+    },
+    "http://www.w3.org/2004/02/skos/core#definition": {
+        "@language": "en",
+        "@value": "Dataset contains concrete and detailed information about the energy system that can be exploited to damage the power system or weaken the ability to handle extraordinary situations, in accordance with the European or National regulation."
+    },
+    "http://purl.org/dc/terms/identifier": "7be116e1-a70f-40b5-922e-25a53f0449dd",
+    "http://purl.org/dc/terms/isPartOf": {
+        "@id": "https://energy.referencedata.eu/Confidentiality/SensitiveInfrastructure"
+    },
+    "http://www.w3.org/2004/02/skos/core#notation": "SENSITIVE_ENERGY",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Sensitive Energy Infrastructure Data"
+    },
+    "http://www.w3.org/2004/02/skos/core#scopeNote": {
+        "@language": "en",
+        "@value": "Includes operational and planning data whose disclosure could impact power system security, system balance, or security of supply."
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@owl": "http://www.w3.org/2002/07/owl#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

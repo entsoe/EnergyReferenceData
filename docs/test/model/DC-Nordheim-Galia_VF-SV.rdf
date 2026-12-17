@@ -1,0 +1,9 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <provcim:Model rdf:about="https://energy.referencedata.eu/test/model/DC-Nordheim-Galia_VF-SV">
+    <dcterms:description xml:lang="en">DC-Nordheim-Galia Verification results for State Variables (SV) for the Frame DC-Nordheim-Galia-Transmission.</dcterms:description>
+    <dcterms:identifier>7691299a-7412-4c1c-9cc7-b1fff8dd5283</dcterms:identifier>
+    <provcim:modelAuthority rdf:resource="https://energy.referencedata.eu/test/party/DCSO-Nordheim-Galia"/>
+    <skos:prefLabel xml:lang="en">DC-Nordheim-Galia_Verification-StateVariables.</skos:prefLabel>
+    <dcterms:spatial rdf:resource="https://energy.referencedata.eu/test/frame/DC-Nordheim-Galia-Transmission"/>
+  </provcim:Model>
+</rdf:RDF>

@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/Confidentiality/UnknownExternalClassification> a dcterms:RightsStatement ;
+    dcterms:identifier "51378918-8ef6-4cce-9711-4af4539f1ef5" ;
+    skos:definition "The dataset is owned or originated by another organisation, and no confidentiality classification is available to the publishing or cataloguing party. The applicable access rights are therefore not known."@en ;
+    skos:notation "UNKNOWN_EXTERNAL_CLASSIFICATION" ;
+    skos:prefLabel "Unknown External Classification"@en ;
+    skos:scopeNote "This value records lack of known classification because responsibility lies with another organisation. It should not be interpreted as permission to disclose the dataset."@en .
+

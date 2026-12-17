@@ -1,0 +1,10 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <dcterms:LicenseDocument rdf:about="https://energy.referencedata.eu/License/RestrictedDerivationShareAlike">
+    <skos:definition xml:lang="en">Dataset may only be used to derive another dataset. Any derived dataset shall remain subject to the same or equivalent restrictions as the original dataset.</skos:definition>
+    <skos:notation>RESTRICTED-DERIVATION-SA</skos:notation>
+    <skos:prefLabel xml:lang="en">Restricted - Derivation Share Alike</skos:prefLabel>
+    <owl:sameAs rdf:resource="https://opendatacommons.org/licenses/odbl/"/>
+    <skos:scopeNote xml:lang="en">This concept captures a restrictive share-alike pattern for derived datasets. The closest well-known public analogue is ODbL, but this concept is stricter and is normally governed by bespoke contractual terms.</skos:scopeNote>
+    <dcterms:source rdf:resource="https://opendatacommons.org/licenses/odbl/"/>
+  </dcterms:LicenseDocument>
+</rdf:RDF>

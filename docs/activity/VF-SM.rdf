@@ -1,0 +1,8 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <provcim:Assessment rdf:about="https://energy.referencedata.eu/activity/VF-SM">
+    <dcterms:description xml:lang="en">Verification results for Sensitivity Matrix (SM).</dcterms:description>
+    <dcterms:identifier>808564d1-8f55-46cf-947b-cf10b3fd7bc2</dcterms:identifier>
+    <skos:notation>VF-SM</skos:notation>
+    <skos:prefLabel xml:lang="en">Verification - Sensitivity Matrix</skos:prefLabel>
+  </provcim:Assessment>
+</rdf:RDF>

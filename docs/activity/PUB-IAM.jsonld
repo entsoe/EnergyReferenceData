@@ -1,0 +1,23 @@
+{
+    "@id": "https://energy.referencedata.eu/activity/PUB-IAM",
+    "@type": "https://cim4.eu/ns/provcim#Transaction",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Published authoritative data complying to Impact Assessment Matrix (IAM) profile."
+    },
+    "http://purl.org/dc/terms/identifier": "6aee35c0-8d3c-48e6-b278-97cab5e35aa5",
+    "http://www.w3.org/2004/02/skos/core#notation": "PUB-IAM",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Publication - Impact Assessment Matrix"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@dcat": "http://www.w3.org/ns/dcat#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    }
+}

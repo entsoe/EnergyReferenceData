@@ -1,0 +1,23 @@
+{
+    "@id": "https://energy.referencedata.eu/activity/SR-ER",
+    "@type": "https://cim4.eu/ns/provcim#Modeling",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Structural model data complying to Equipment Reliability (ER) profile."
+    },
+    "http://purl.org/dc/terms/identifier": "26d1bdaf-3d81-423e-8f01-90103612b417",
+    "http://www.w3.org/2004/02/skos/core#notation": "SR-ER",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Structural Representation - Equipment Reliability"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@dcat": "http://www.w3.org/ns/dcat#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    }
+}

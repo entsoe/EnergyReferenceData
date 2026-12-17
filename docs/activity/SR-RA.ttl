@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/SR-RA> a provcim:Modeling ;
+    dcterms:description "Structural model data complying to Remedial Action (RA) profile."@en ;
+    dcterms:identifier "da563a46-8f5d-4ca3-a9ed-6b6eda93968d" ;
+    skos:notation "SR-RA" ;
+    skos:prefLabel "Structural Representation - Remedial Action"@en .
+

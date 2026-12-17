@@ -1,0 +1,23 @@
+{
+    "@id": "https://energy.referencedata.eu/activity/VF-TPBD",
+    "@type": "https://cim4.eu/ns/provcim#Assessment",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Verification results for Topology Boundary (TPBD)."
+    },
+    "http://purl.org/dc/terms/identifier": "21f0edf9-7969-4373-8e12-d700384b672d",
+    "http://www.w3.org/2004/02/skos/core#notation": "VF-TPBD",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Verification - Topology Boundary"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@dcat": "http://www.w3.org/ns/dcat#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    }
+}

@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/Svedala_VF-SSH> a provcim:Model ;
+    dcterms:description "TSO-Svedala Verification results for Steady-State Hypothesis (SSH) for the Frame Svedala-Transmission."@en ;
+    dcterms:identifier "980c474f-2c4c-4741-9cbe-716dd246e1af" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/Svedala-Transmission> ;
+    skos:prefLabel "Svedala_Verification-SteadyStateHypothesis."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/TSO-Svedala> .
+

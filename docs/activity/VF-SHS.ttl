@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/VF-SHS> a provcim:Assessment ;
+    dcterms:description "Verification results for Steady State Hypothesis Schedule (SHS)."@en ;
+    dcterms:identifier "d8a40446-ba35-4b15-9886-4a14fe934a13" ;
+    skos:notation "VF-SHS" ;
+    skos:prefLabel "Verification - Steady State Hypothesis Schedule"@en .
+

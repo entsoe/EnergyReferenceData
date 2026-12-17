@@ -1,0 +1,43 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:prof="http://www.w3.org/ns/dx/prof/">
+  <provcim:SupportedProfileCollection rdf:about="https://energy.referencedata.eu/NCP/2.4#support_NC_2_4_of_NCP_2_4_1">
+    <provcim:forVocabulary rdf:resource="https://cim4.eu/ns/nc/2.4"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/EquipmentReliability/2.4"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/SensitivityMatrix/2.3"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/RemedialActionSchedule/2.4"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/PowerSystemProject/2.3"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/AssessedElement/2.4"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/SteadyStateInstruction/2.4"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/PowerSchedule/2.4"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/Contingency/2.3"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/StateInstructionSchedule/2.4"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/MonitoringArea/2.3"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/ImpactAssessmentMatrix/2.4"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/SteadyStateHypothesisSchedule/1.1"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/RemedialAction/2.4"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/SecurityAnalysisResult/2.5"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/AvailabilitySchedule/2.3"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/ObjectRegistry/2.2"/>
+    <skos:prefLabel>"Profiles in the NCP 2.4.1 release that are supported by vocabulary nc 2.4"@en</skos:prefLabel>
+  </provcim:SupportedProfileCollection>
+  <prov:Collection rdf:about="https://energy.referencedata.eu/NCP/2.4#collection_ncp_2_4_release">
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/ObjectRegistry/2.2"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/MonitoringArea/2.3"/>
+    <prov:hadMember rdf:resource="https://cim4.eu/ns/nc/2.4"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/SteadyStateInstruction/2.4"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/Contingency/2.3"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/StateInstructionSchedule/2.4"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/AssessedElement/2.4"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/PowerSystemProject/2.3"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/ImpactAssessmentMatrix/2.4"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/SteadyStateHypothesisSchedule/1.1"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/AvailabilitySchedule/2.3"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/PowerSchedule/2.4"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/EquipmentReliability/2.4"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/RemedialAction/2.4"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/SecurityAnalysisResult/2.5"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/SensitivityMatrix/2.3"/>
+    <prov:hadMember rdf:resource="https://ap.cim4.eu/RemedialActionSchedule/2.4"/>
+    <dcterms:identifier>77802eb8-a069-490e-98be-54032ca9cc8e</dcterms:identifier>
+    <skos:prefLabel>"Namespace and profile supported by NCP 2.4.1"@en</skos:prefLabel>
+  </prov:Collection>
+</rdf:RDF>

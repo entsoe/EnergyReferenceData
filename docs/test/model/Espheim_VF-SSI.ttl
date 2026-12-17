@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/Espheim_VF-SSI> a provcim:Model ;
+    dcterms:description "TSO-Espheim Verification results for Steady State Instruction (SSI) for the Frame Espheim-Transmission."@en ;
+    dcterms:identifier "ea7c893f-2cb7-421c-8c33-5b3c4d8b5056" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/Espheim-Transmission> ;
+    skos:prefLabel "Espheim_Verification-SteadyStateInstruction."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/TSO-Espheim> .
+

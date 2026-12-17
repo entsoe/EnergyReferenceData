@@ -1,0 +1,29 @@
+{
+    "@id": "https://energy.referencedata.eu/Confidentiality/InternalOpen",
+    "@type": "http://purl.org/dc/terms/RightsStatement",
+    "http://www.w3.org/2004/02/skos/core#definition": {
+        "@language": "en",
+        "@value": "Dataset is open for use within the organisation that has published it. It may be shared and reused internally without confidentiality restriction inside that organisation, but it is not public and shall not be disclosed externally unless explicitly permitted."
+    },
+    "http://www.w3.org/2004/02/skos/core#exactMatch": {
+        "@id": "http://publications.europa.eu/resource/authority/access-right/RESTRICTED"
+    },
+    "http://purl.org/dc/terms/identifier": "0080531c-fa18-4d51-8832-4bcbced77c90",
+    "http://www.w3.org/2004/02/skos/core#notation": "INTERNAL_OPEN",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Internal Open"
+    },
+    "http://www.w3.org/2002/07/owl#sameAs": {
+        "@id": "http://publications.europa.eu/resource/authority/access-right/RESTRICTED"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@owl": "http://www.w3.org/2002/07/owl#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

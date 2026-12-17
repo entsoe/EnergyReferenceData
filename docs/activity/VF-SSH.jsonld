@@ -1,0 +1,23 @@
+{
+    "@id": "https://energy.referencedata.eu/activity/VF-SSH",
+    "@type": "https://cim4.eu/ns/provcim#Assessment",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Verification results for Steady State Hypothesis (SSH)."
+    },
+    "http://purl.org/dc/terms/identifier": "415e58b7-5010-4224-bda9-706413ff64ce",
+    "http://www.w3.org/2004/02/skos/core#notation": "VF-SSH",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Verification - Steady State Hypothesis"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@dcat": "http://www.w3.org/ns/dcat#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    }
+}

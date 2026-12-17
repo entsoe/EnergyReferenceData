@@ -1,0 +1,28 @@
+{
+    "@id": "https://energy.referencedata.eu/test/model/Svedala_SR-AE",
+    "@type": "https://cim4.eu/ns/provcim#Model",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "TSO-Svedala Structural model data complying to Assessed Element (AE) for the Frame Svedala-Transmission."
+    },
+    "http://purl.org/dc/terms/identifier": "cb2897cc-effb-4f8f-8f74-1a466b77da65",
+    "https://cim4.eu/ns/provcim#modelAuthority": {
+        "@id": "https://energy.referencedata.eu/test/party/TSO-Svedala"
+    },
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Svedala_StructuralRepresentation-AssessedElement."
+    },
+    "http://purl.org/dc/terms/spatial": {
+        "@id": "https://energy.referencedata.eu/test/frame/Svedala-Transmission"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

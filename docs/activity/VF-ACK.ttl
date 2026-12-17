@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/VF-ACK> a provcim:Assessment ;
+    dcterms:description "Verification results for Acknowledgement (ACK)."@en ;
+    dcterms:identifier "2557eb91-c16c-4e7a-b44b-ee26b6dc0708" ;
+    skos:notation "VF-ACK" ;
+    skos:prefLabel "Verification - Acknowledgement"@en .
+

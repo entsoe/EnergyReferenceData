@@ -1,0 +1,8 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <provcim:Transaction rdf:about="https://energy.referencedata.eu/activity/PUB-RAS">
+    <dcterms:description xml:lang="en">Published authoritative data complying to Remedial Action Schedule (RAS) profile.</dcterms:description>
+    <dcterms:identifier>fdbe781a-7831-478a-a4e4-b5df9c564738</dcterms:identifier>
+    <skos:notation>PUB-RAS</skos:notation>
+    <skos:prefLabel xml:lang="en">Publication - Remedial Action Schedule</skos:prefLabel>
+  </provcim:Transaction>
+</rdf:RDF>

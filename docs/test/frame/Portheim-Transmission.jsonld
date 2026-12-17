@@ -1,0 +1,25 @@
+{
+    "@id": "https://energy.referencedata.eu/test/frame/Portheim-Transmission",
+    "@type": "https://cim4.eu/ns/provcim#Frame",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Recognized transmission frame representing the spatial applicability of resources related to the Portheim transmission grid. Models version describing different elements of the grid fits into."
+    },
+    "http://purl.org/dc/terms/identifier": "630d8bc5-cdae-4f2b-8714-52a3a9479e2b",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Portheim-Transmission"
+    },
+    "@context": {
+        "@qudt": "http://qudt.org/schema/qudt/",
+        "@unit": "http://qudt.org/vocab/unit/",
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@geo": "http://www.opengis.net/ont/geosparql#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

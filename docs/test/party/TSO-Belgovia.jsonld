@@ -1,0 +1,29 @@
+{
+    "@id": "https://energy.referencedata.eu/test/party/TSO-Belgovia",
+    "@type": [
+        "http://www.w3.org/ns/prov#Agent",
+        "https://cim4.eu/ns/nc#TransmissionSystemOperator"
+    ],
+    "https://cim.ucaiug.io/ns#IdentifiedObject.description": "Transmission System Operator (TSO) post and function performed by Belgovia",
+    "https://cim.ucaiug.io/ns#IdentifiedObject.mRID": "361023fe-e4cb-4606-8060-c25344a0b527",
+    "https://cim.ucaiug.io/ns#IdentifiedObject.name": "TSO-Belgovia",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Recognized party acting as the transmission system operator for Belgovia."
+    },
+    "http://purl.org/dc/terms/identifier": "361023fe-e4cb-4606-8060-c25344a0b527",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "TSO-Belgovia"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@nc": "https://cim4.eu/ns/nc#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@cim": "https://cim.ucaiug.io/ns#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

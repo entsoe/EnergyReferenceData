@@ -1,0 +1,434 @@
+{
+    "@id": "https://energy.referencedata.eu/test/ModelScheme/NCP/1.0#collection_ncp_model",
+    "@type": "http://www.w3.org/ns/prov#Collection",
+    "http://www.w3.org/ns/prov#hadMember": [
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Svedala_SR-EQ"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Svedala_VF-EQ"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Svedala_AD-SSH"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Svedala_VF-SSH"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Svedala_AC-TP"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Svedala_VF-TP"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Svedala_AC-SV"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Svedala_VF-SV"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Svedala_SR-AE"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Svedala_VF-AE"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Svedala_SD-AS"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Svedala_VF-AS"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Svedala_SR-CO"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Svedala_VF-CO"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Svedala_SR-ER"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Svedala_VF-ER"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Svedala_SR-RA"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Svedala_VF-RA"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Svedala_SD-RAS"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Svedala_VF-RAS"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Svedala_SD-SIS"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Svedala_VF-SIS"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Svedala_AD-SSI"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Svedala_VF-SSI"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Galia_SR-EQ"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Galia_VF-EQ"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Galia_AD-SSH"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Galia_VF-SSH"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Galia_AC-TP"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Galia_VF-TP"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Galia_AC-SV"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Galia_VF-SV"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Galia_SR-AE"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Galia_VF-AE"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Galia_SR-CO"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Galia_VF-CO"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Galia_SR-ER"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Galia_VF-ER"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Galia_SR-RA"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Galia_VF-RA"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Galia_SD-RAS"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Galia_VF-RAS"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Belgovia_SR-EQ"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Belgovia_VF-EQ"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Belgovia_AD-SSH"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Belgovia_VF-SSH"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Belgovia_AC-TP"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Belgovia_VF-TP"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Belgovia_AC-SV"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Belgovia_VF-SV"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Belgovia_SR-AE"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Belgovia_VF-AE"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Belgovia_SR-CO"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Belgovia_VF-CO"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Belgovia_SR-ER"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Belgovia_VF-ER"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Belgovia_SD-PS"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Belgovia_VF-PS"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Belgovia_SR-RA"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Belgovia_VF-RA"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Belgovia_SD-RAS"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Belgovia_VF-RAS"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Belgovia_SD-SHS"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Belgovia_VF-SHS"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Belgovia_SD-SIS"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Belgovia_VF-SIS"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Britheim_SR-EQ"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Britheim_VF-EQ"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Britheim_AD-SSH"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Britheim_VF-SSH"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Britheim_AC-TP"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Britheim_VF-TP"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Britheim_AC-SV"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Britheim_VF-SV"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Britheim_SR-AE"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Britheim_VF-AE"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Britheim_SR-CO"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Britheim_VF-CO"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Espheim_SR-EQ"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Espheim_VF-EQ"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Espheim_AD-SSH"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Espheim_VF-SSH"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Espheim_AC-TP"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Espheim_VF-TP"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Espheim_AC-SV"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Espheim_VF-SV"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Espheim_SR-AE"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Espheim_VF-AE"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Espheim_SR-CO"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Espheim_VF-CO"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Espheim_SR-ER"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Espheim_VF-ER"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Espheim_SR-OR"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Espheim_VF-OR"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Espheim_SR-RA"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Espheim_VF-RA"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Espheim_SD-RAS"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Espheim_VF-RAS"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Espheim_SD-SIS"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Espheim_VF-SIS"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Espheim_AD-SSI"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Espheim_VF-SSI"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Nordheim_SR-EQ"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Nordheim_VF-EQ"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Nordheim_AD-SSH"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Nordheim_VF-SSH"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Nordheim_AC-TP"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Nordheim_VF-TP"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Nordheim_AC-SV"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Nordheim_VF-SV"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Portheim_SR-EQ"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Portheim_VF-EQ"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Portheim_AD-SSH"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Portheim_VF-SSH"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Portheim_AC-TP"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Portheim_VF-TP"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Portheim_AC-SV"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/Portheim_VF-SV"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/DC-Espheim-Svedala_SR-EQ"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/DC-Espheim-Svedala_VF-EQ"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/DC-Espheim-Svedala_AD-SSH"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/DC-Espheim-Svedala_VF-SSH"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/DC-Espheim-Svedala_AC-TP"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/DC-Espheim-Svedala_VF-TP"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/DC-Espheim-Svedala_AC-SV"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/DC-Espheim-Svedala_VF-SV"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/DC-Espheim-Svedala_SR-CO"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/DC-Espheim-Svedala_VF-CO"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/DC-Espheim-Svedala_SR-RA"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/DC-Espheim-Svedala_VF-RA"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/DC-Nordheim-Galia_SR-EQ"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/DC-Nordheim-Galia_VF-EQ"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/DC-Nordheim-Galia_AD-SSH"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/DC-Nordheim-Galia_VF-SSH"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/DC-Nordheim-Galia_AC-TP"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/DC-Nordheim-Galia_VF-TP"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/DC-Nordheim-Galia_AC-SV"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/model/DC-Nordheim-Galia_VF-SV"
+        }
+    ],
+    "http://purl.org/dc/terms/identifier": "3c0d7db0-6380-4ce8-ac1f-39bb5687311c",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Collection of recognized models for NCP and ReliCapGrid."
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

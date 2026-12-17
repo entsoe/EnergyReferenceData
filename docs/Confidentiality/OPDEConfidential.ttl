@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/Confidentiality/OPDEConfidential> a dcterms:RightsStatement ;
+    dcterms:identifier "4cd9b326-1275-4da7-9724-28c5e1deeb87" ;
+    dcterms:isPartOf <https://energy.referencedata.eu/Confidentiality/Sensitive> ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC> ;
+    skos:definition "Dataset contains sensitive information and shall be protected against unauthorised access, disclosure, or redistribution."@en ;
+    skos:notation "OPDE_CONFIDENTIAL" ;
+    skos:prefLabel "OPDE Confidential"@en .
+

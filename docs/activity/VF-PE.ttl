@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/VF-PE> a provcim:Assessment ;
+    dcterms:description "Verification results for Protection Equipment (PE)."@en ;
+    dcterms:identifier "164995b1-5a54-4336-8222-f811016db7a4" ;
+    skos:notation "VF-PE" ;
+    skos:prefLabel "Verification - Protection Equipment"@en .
+

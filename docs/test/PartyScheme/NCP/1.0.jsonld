@@ -1,0 +1,48 @@
+{
+    "@id": "https://energy.referencedata.eu/test/PartyScheme/NCP/1.0#collection_ncp_party",
+    "@type": "http://www.w3.org/ns/prov#Collection",
+    "http://www.w3.org/ns/prov#hadMember": [
+        {
+            "@id": "https://energy.referencedata.eu/test/party/TSO-Svedala"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/party/TSO-Galia"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/party/TSO-Belgovia"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/party/TSO-Britheim"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/party/TSO-Espheim"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/party/TSO-Nordheim"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/party/TSO-Portheim"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/party/DCSO-Espheim-Svedala"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/party/DCSO-Nordheim-Galia"
+        }
+    ],
+    "http://purl.org/dc/terms/identifier": "a4dbeec3-f598-4a47-a3e1-df76eb1bfbb9",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Collection of recognized parties for NCP and ReliCapGrid."
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@nc": "https://cim4.eu/ns/nc#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@cim": "https://cim.ucaiug.io/ns#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "@id": "https://energy.referencedata.eu/test/model/Nordheim_VF-TP",
+    "@type": "https://cim4.eu/ns/provcim#Model",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "TSO-Nordheim Verification results for Topology (TP) for the Frame Nordheim-Transmission."
+    },
+    "http://purl.org/dc/terms/identifier": "6b3cb45c-d3a4-4e24-bd24-769342c29252",
+    "https://cim4.eu/ns/provcim#modelAuthority": {
+        "@id": "https://energy.referencedata.eu/test/party/TSO-Nordheim"
+    },
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Nordheim_Verification-Topology."
+    },
+    "http://purl.org/dc/terms/spatial": {
+        "@id": "https://energy.referencedata.eu/test/frame/Nordheim-Transmission"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/Svedala_VF-SIS> a provcim:Model ;
+    dcterms:description "TSO-Svedala Verification results for State Instruction Schedule (SIS) for the Frame Svedala-Transmission."@en ;
+    dcterms:identifier "0cf4e34c-ffe3-4caa-b60b-1685e1ffb88b" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/Svedala-Transmission> ;
+    skos:prefLabel "Svedala_Verification-StateInstructionSchedule."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/TSO-Svedala> .
+

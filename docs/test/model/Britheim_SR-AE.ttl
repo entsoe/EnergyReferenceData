@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/Britheim_SR-AE> a provcim:Model ;
+    dcterms:description "TSO-Britheim Structural model data complying to Assessed Element (AE) for the Frame Britheim-Transmission."@en ;
+    dcterms:identifier "67ec06db-78df-44c9-830c-c92e9eb13261" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/Britheim-Transmission> ;
+    skos:prefLabel "Britheim_StructuralRepresentation-AssessedElement."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/TSO-Britheim> .
+

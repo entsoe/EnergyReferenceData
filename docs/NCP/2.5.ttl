@@ -1,0 +1,27 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/NCP/2.5#collection_ncp_2_5_release> a prov:Collection ;
+    dcterms:identifier "087af3e6-f30e-45bc-ad4a-5c53d321716a" ;
+    skos:prefLabel "\"Namespace and profile supported by NCP 2.5\"@en" ;
+    prov:hadMember <https://ap.cim4.eu/AssessedElement/2.4>,
+        <https://ap.cim4.eu/AvailabilitySchedule/2.4>,
+        <https://ap.cim4.eu/Contingency/2.3>,
+        <https://ap.cim4.eu/DatasetMetadata/3.0>,
+        <https://ap.cim4.eu/EquipmentReliability/2.5>,
+        <https://ap.cim4.eu/GridDisturbance/1.1>,
+        <https://ap.cim4.eu/ImpactAssessmentMatrix/2.4>,
+        <https://ap.cim4.eu/MonitoringArea/2.3>,
+        <https://ap.cim4.eu/ObjectRegistry/3.0>,
+        <https://ap.cim4.eu/PowerSchedule/2.5>,
+        <https://ap.cim4.eu/PowerSystemProject/2.3>,
+        <https://ap.cim4.eu/RemedialAction/2.5>,
+        <https://ap.cim4.eu/RemedialActionSchedule/2.4>,
+        <https://ap.cim4.eu/SecurityAnalysisResult/2.5>,
+        <https://ap.cim4.eu/SensitivityMatrix/2.3>,
+        <https://ap.cim4.eu/StateInstructionSchedule/2.5>,
+        <https://ap.cim4.eu/SteadyStateHypothesisSchedule/1.1>,
+        <https://ap.cim4.eu/SteadyStateInstruction/2.5>,
+        <https://cim4.eu/ns/nc/2.5> .
+

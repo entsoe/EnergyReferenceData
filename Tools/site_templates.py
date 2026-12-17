@@ -4,7 +4,7 @@ Templates are filled with str.format(). CSS and JS live in their own
 constants and are inserted as values, so they don't need doubled braces.
 """
 
-GITHUB_URL = "https://github.com/Haigutus/Energy-Reference-Data"
+GITHUB_URL = "https://github.com/entsoe/EnergyReferenceData"
 
 ANALYTICS = """
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-L1R5VF4NBS"></script>
@@ -52,6 +52,7 @@ CSS = """
   --sans: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
 }
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { scroll-behavior: smooth; }
 body {
   margin: 0; font-family: var(--sans); color: var(--text);
@@ -173,6 +174,7 @@ a { color: inherit; }
   color: var(--muted);
 }
 .kind.codelist { color: var(--cool); }
+.kind.test { color: #8a5a00; }
 .version {
   font-family: var(--mono); font-size: 12px; font-weight: 500;
   padding: 3px 8px; border-radius: 6px; background: var(--paper); border: 1px solid var(--line);
@@ -438,6 +440,7 @@ frontpage_body_template = """
           <button class="chip" data-filter="" aria-pressed="true">All</button>
           <button class="chip" data-filter="codelist" aria-pressed="false">ENTSO-E codelists</button>
           <button class="chip" data-filter="reference" aria-pressed="false">Reference data</button>
+          <button class="chip" data-filter="test" aria-pressed="false">Test data</button>
         </div>
         <span class="result-count" id="count" data-unit="schemes"></span>
       </div>
@@ -476,7 +479,7 @@ def scheme_hero(meta, kicker):
     return f"""
     <header class="hero compact">
       <div class="wrap">
-        <div class="crumbs"><a href="../">All schemes</a> &nbsp;/&nbsp; {kicker}</div>
+        <div class="crumbs"><a href="{meta.get('root', '../')}">All schemes</a> &nbsp;/&nbsp; {kicker}</div>
         <h1 property="skos:prefLabel">{meta['prefLabel']}</h1>
         <p class="lead" property="skos:definition" lang="en">{meta['definition']}</p>
         <div class="facts">
@@ -486,9 +489,9 @@ def scheme_hero(meta, kicker):
           <span>ID <code property="dcterms:identifier">{meta['identifier']}</code></span>
         </div>
         <div class="downloads">
-          <a href="../{meta['path']}.rdf">{DOWNLOAD_ICON}RDF/XML</a>
-          <a href="../{meta['path']}.jsonld">{DOWNLOAD_ICON}JSON-LD</a>
-          <a href="../{meta['path']}.ttl">{DOWNLOAD_ICON}Turtle</a>
+          <a href="{meta.get('root', '../')}{meta['path']}.rdf">{DOWNLOAD_ICON}RDF/XML</a>
+          <a href="{meta.get('root', '../')}{meta['path']}.jsonld">{DOWNLOAD_ICON}JSON-LD</a>
+          <a href="{meta.get('root', '../')}{meta['path']}.ttl">{DOWNLOAD_ICON}Turtle</a>
         </div>
       </div>
     </header>"""
@@ -519,22 +522,36 @@ def table_section(head_cells, rows, placeholder, unit):
 
 def concept_scheme_page(meta, concept_rows):
     path = meta["path"]
+    root = meta.get("root", "../")
     head_extra = f"""
-    <link rel="alternate" type="application/rdf+xml" href="../{path}.rdf" title="RDF/XML" />
-    <link rel="alternate" type="application/ld+json" href="../{path}.jsonld" title="JSON-LD" />
-    <link rel="alternate" type="text/turtle" href="../{path}.ttl" title="Turtle" />"""
+    <link rel="alternate" type="application/rdf+xml" href="{root}{path}.rdf" title="RDF/XML" />
+    <link rel="alternate" type="application/ld+json" href="{root}{path}.jsonld" title="JSON-LD" />
+    <link rel="alternate" type="text/turtle" href="{root}{path}.ttl" title="Turtle" />"""
+    unit = meta.get("concept_unit", "concepts")
+    if unit in ("concept", "resource"):
+        unit += "s"
     body = f"""
     <div typeof="skos:ConceptScheme dcat:Dataset">{scheme_hero(meta, meta['kind_label'])}</div>""" + table_section(
-        '<th>Label</th><th>Definition</th><th>Identifier</th><th>Formats</th>',
+        meta.get("head_cells", '<th>Label</th><th>Definition</th><th>Identifier</th><th>Formats</th>'),
         concept_rows,
-        f"Filter {meta['concept_count']} concepts by label, definition or identifier&hellip;",
-        "concepts",
+        f"Filter {meta['concept_count']} {unit} by label, definition or identifier&hellip;",
+        unit,
     )
-    return page(f"{meta['prefLabel']} &middot; SKOS Concept Scheme &middot; Energy Reference Data", body, "../", head_extra)
+    return page(f"{meta['prefLabel']} &middot; Energy Reference Data", body, root, head_extra)
 
 
 concept_table_row_html_template = """
 <tr data-item typeof="skos:Concept"><td class="label" property="skos:prefLabel"><a href="{url}.rdf">{prefLabel}</a></td><td class="def" property="skos:definition" lang="en">{definition}</td><td class="id"><button class="ident" title="Copy identifier"><span property="dcterms:identifier">{identifier}</span></button></td><td class="fmt"><div class="formats"><a href="{url}.rdf">RDF</a><a href="{url}.jsonld">JSON-LD</a><a href="{url}.ttl">TTL</a></div></td></tr>"""
+
+
+# A general RDF resource (activity, license, profile, ...) in a reference dataset.
+resource_table_row_html_template = """
+<tr data-item><td class="label"><a href="{url}">{prefLabel}</a> <span class="ns">{type}</span></td><td class="def">{definition}</td><td class="id"><button class="ident" title="Copy URI"><span>{identifier}</span></button></td><td class="fmt"><div class="formats"><a href="{url}.rdf">RDF</a><a href="{url}.jsonld">JSON-LD</a><a href="{url}.ttl">TTL</a></div></td></tr>"""
+
+
+# A resource defined outside energy.referencedata.eu: linked, no download pills.
+resource_table_row_external_html_template = """
+<tr data-item><td class="label"><a href="{url}" rel="noopener">{prefLabel}</a> <span class="ns">{type}</span></td><td class="def">{definition}</td><td class="id"><button class="ident" title="Copy URI"><span>{identifier}</span></button></td><td class="fmt"></td></tr>"""
 
 
 # --------------------------------------------------------------- collection

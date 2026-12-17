@@ -1,0 +1,9 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <dcterms:RightsStatement rdf:about="https://energy.referencedata.eu/Confidentiality/Unclassified">
+    <skos:definition xml:lang="en">No confidentiality classification has been assigned to the dataset.</skos:definition>
+    <dcterms:identifier>ef58471e-08a0-4c8b-b488-3e5ef4a21422</dcterms:identifier>
+    <skos:notation>UNCLASSIFIED</skos:notation>
+    <skos:prefLabel xml:lang="en">Unclassified</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">This value records that classification has not been performed. It does not by itself imply public, restricted, or non-public access.</skos:scopeNote>
+  </dcterms:RightsStatement>
+</rdf:RDF>

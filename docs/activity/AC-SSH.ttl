@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/AC-SSH> a provcim:Modeling ;
+    dcterms:description "Analytical results complying to Steady State Hypothesis (SSH) profile."@en ;
+    dcterms:identifier "e89cd874-c9b8-48f5-906c-4329c907b34a" ;
+    skos:notation "AC-SSH" ;
+    skos:prefLabel "Analytical Computation - Steady State Hypothesis"@en .
+

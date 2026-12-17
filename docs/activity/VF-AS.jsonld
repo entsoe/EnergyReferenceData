@@ -1,0 +1,23 @@
+{
+    "@id": "https://energy.referencedata.eu/activity/VF-AS",
+    "@type": "https://cim4.eu/ns/provcim#Assessment",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Verification results for Availability Schedule (AS)."
+    },
+    "http://purl.org/dc/terms/identifier": "40df8eb6-ab53-4d0b-81a2-d0aa9d9a02c3",
+    "http://www.w3.org/2004/02/skos/core#notation": "VF-AS",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Verification - Availability Schedule"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@dcat": "http://www.w3.org/ns/dcat#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    }
+}

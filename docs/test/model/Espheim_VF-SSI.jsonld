@@ -1,0 +1,28 @@
+{
+    "@id": "https://energy.referencedata.eu/test/model/Espheim_VF-SSI",
+    "@type": "https://cim4.eu/ns/provcim#Model",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "TSO-Espheim Verification results for Steady State Instruction (SSI) for the Frame Espheim-Transmission."
+    },
+    "http://purl.org/dc/terms/identifier": "ea7c893f-2cb7-421c-8c33-5b3c4d8b5056",
+    "https://cim4.eu/ns/provcim#modelAuthority": {
+        "@id": "https://energy.referencedata.eu/test/party/TSO-Espheim"
+    },
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Espheim_Verification-SteadyStateInstruction."
+    },
+    "http://purl.org/dc/terms/spatial": {
+        "@id": "https://energy.referencedata.eu/test/frame/Espheim-Transmission"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

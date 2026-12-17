@@ -1,0 +1,23 @@
+{
+    "@id": "https://energy.referencedata.eu/activity/VF-SV",
+    "@type": "https://cim4.eu/ns/provcim#Assessment",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Verification results for State Variables (SV)."
+    },
+    "http://purl.org/dc/terms/identifier": "4cfa4af9-4d16-43c8-ad0b-dfb79a3265ca",
+    "http://www.w3.org/2004/02/skos/core#notation": "VF-SV",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Verification - State Variables"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@dcat": "http://www.w3.org/ns/dcat#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    }
+}

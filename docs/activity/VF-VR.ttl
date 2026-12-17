@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/VF-VR> a provcim:Assessment ;
+    dcterms:description "Verification results for Verification Report (VR)."@en ;
+    dcterms:identifier "02c9b6a0-a6ae-4540-b75a-64bf5f4015a4" ;
+    skos:notation "VF-VR" ;
+    skos:prefLabel "Verification - Verification Report"@en .
+

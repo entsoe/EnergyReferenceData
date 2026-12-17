@@ -1,0 +1,46 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/NCP/2.4#collection_ncp_2_4_release> a prov:Collection ;
+    dcterms:identifier "77802eb8-a069-490e-98be-54032ca9cc8e" ;
+    skos:prefLabel "\"Namespace and profile supported by NCP 2.4.1\"@en" ;
+    prov:hadMember <https://ap.cim4.eu/AssessedElement/2.4>,
+        <https://ap.cim4.eu/AvailabilitySchedule/2.3>,
+        <https://ap.cim4.eu/Contingency/2.3>,
+        <https://ap.cim4.eu/EquipmentReliability/2.4>,
+        <https://ap.cim4.eu/ImpactAssessmentMatrix/2.4>,
+        <https://ap.cim4.eu/MonitoringArea/2.3>,
+        <https://ap.cim4.eu/ObjectRegistry/2.2>,
+        <https://ap.cim4.eu/PowerSchedule/2.4>,
+        <https://ap.cim4.eu/PowerSystemProject/2.3>,
+        <https://ap.cim4.eu/RemedialAction/2.4>,
+        <https://ap.cim4.eu/RemedialActionSchedule/2.4>,
+        <https://ap.cim4.eu/SecurityAnalysisResult/2.5>,
+        <https://ap.cim4.eu/SensitivityMatrix/2.3>,
+        <https://ap.cim4.eu/StateInstructionSchedule/2.4>,
+        <https://ap.cim4.eu/SteadyStateHypothesisSchedule/1.1>,
+        <https://ap.cim4.eu/SteadyStateInstruction/2.4>,
+        <https://cim4.eu/ns/nc/2.4> .
+
+<https://energy.referencedata.eu/NCP/2.4#support_NC_2_4_of_NCP_2_4_1> a provcim:SupportedProfileCollection ;
+    skos:prefLabel "\"Profiles in the NCP 2.4.1 release that are supported by vocabulary nc 2.4\"@en" ;
+    prov:hadMember <https://ap.cim4.eu/AssessedElement/2.4>,
+        <https://ap.cim4.eu/AvailabilitySchedule/2.3>,
+        <https://ap.cim4.eu/Contingency/2.3>,
+        <https://ap.cim4.eu/EquipmentReliability/2.4>,
+        <https://ap.cim4.eu/ImpactAssessmentMatrix/2.4>,
+        <https://ap.cim4.eu/MonitoringArea/2.3>,
+        <https://ap.cim4.eu/ObjectRegistry/2.2>,
+        <https://ap.cim4.eu/PowerSchedule/2.4>,
+        <https://ap.cim4.eu/PowerSystemProject/2.3>,
+        <https://ap.cim4.eu/RemedialAction/2.4>,
+        <https://ap.cim4.eu/RemedialActionSchedule/2.4>,
+        <https://ap.cim4.eu/SecurityAnalysisResult/2.5>,
+        <https://ap.cim4.eu/SensitivityMatrix/2.3>,
+        <https://ap.cim4.eu/StateInstructionSchedule/2.4>,
+        <https://ap.cim4.eu/SteadyStateHypothesisSchedule/1.1>,
+        <https://ap.cim4.eu/SteadyStateInstruction/2.4> ;
+    provcim:forVocabulary <https://cim4.eu/ns/nc/2.4> .
+

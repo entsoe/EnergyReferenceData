@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/VF-SM> a provcim:Assessment ;
+    dcterms:description "Verification results for Sensitivity Matrix (SM)."@en ;
+    dcterms:identifier "808564d1-8f55-46cf-947b-cf10b3fd7bc2" ;
+    skos:notation "VF-SM" ;
+    skos:prefLabel "Verification - Sensitivity Matrix"@en .
+

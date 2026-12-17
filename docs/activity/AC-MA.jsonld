@@ -1,0 +1,23 @@
+{
+    "@id": "https://energy.referencedata.eu/activity/AC-MA",
+    "@type": "https://cim4.eu/ns/provcim#Modeling",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Analytical results complying to Monitoring Area (MA) profile."
+    },
+    "http://purl.org/dc/terms/identifier": "89891fc4-1a25-480f-a4e8-971957ec707f",
+    "http://www.w3.org/2004/02/skos/core#notation": "AC-MA",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Analytical Computation - Monitoring Area"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@dcat": "http://www.w3.org/ns/dcat#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    }
+}

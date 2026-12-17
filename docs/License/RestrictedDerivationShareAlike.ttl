@@ -1,0 +1,12 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/License/RestrictedDerivationShareAlike> a dcterms:LicenseDocument ;
+    dcterms:source <https://opendatacommons.org/licenses/odbl/> ;
+    owl:sameAs <https://opendatacommons.org/licenses/odbl/> ;
+    skos:definition "Dataset may only be used to derive another dataset. Any derived dataset shall remain subject to the same or equivalent restrictions as the original dataset."@en ;
+    skos:notation "RESTRICTED-DERIVATION-SA" ;
+    skos:prefLabel "Restricted - Derivation Share Alike"@en ;
+    skos:scopeNote "This concept captures a restrictive share-alike pattern for derived datasets. The closest well-known public analogue is ODbL, but this concept is stricter and is normally governed by bespoke contractual terms."@en .
+

@@ -1,0 +1,9 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/License/InformationalUseOnly> a dcterms:LicenseDocument ;
+    skos:definition "Dataset may only be accessed and used for information, reference, or viewing purposes. Redistribution, modification, extraction into other datasets, and creation of derived datasets are not permitted unless explicitly stated otherwise."@en ;
+    skos:notation "INFO-ONLY" ;
+    skos:prefLabel "Informational Use Only"@en ;
+    skos:scopeNote "This concept is intended for cases where data is provided for awareness, consultation, or understanding, but not for reuse or republication."@en .
+

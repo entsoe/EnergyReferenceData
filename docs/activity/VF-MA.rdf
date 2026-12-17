@@ -1,0 +1,8 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <provcim:Assessment rdf:about="https://energy.referencedata.eu/activity/VF-MA">
+    <dcterms:description xml:lang="en">Verification results for Monitoring Area (MA).</dcterms:description>
+    <dcterms:identifier>d7f5faf4-e885-4244-8e90-a4b7a1554432</dcterms:identifier>
+    <skos:notation>VF-MA</skos:notation>
+    <skos:prefLabel xml:lang="en">Verification - Monitoring Area</skos:prefLabel>
+  </provcim:Assessment>
+</rdf:RDF>

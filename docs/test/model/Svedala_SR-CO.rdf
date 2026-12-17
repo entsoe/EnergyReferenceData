@@ -1,0 +1,9 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <provcim:Model rdf:about="https://energy.referencedata.eu/test/model/Svedala_SR-CO">
+    <dcterms:description xml:lang="en">TSO-Svedala Structural model data complying to Contingency (CO) for the Frame Svedala-Transmission.</dcterms:description>
+    <dcterms:identifier>dee8f207-94b7-4aad-aaa2-9dd2ab8f1e1e</dcterms:identifier>
+    <provcim:modelAuthority rdf:resource="https://energy.referencedata.eu/test/party/TSO-Svedala"/>
+    <skos:prefLabel xml:lang="en">Svedala_StructuralRepresentation-Contingency.</skos:prefLabel>
+    <dcterms:spatial rdf:resource="https://energy.referencedata.eu/test/frame/Svedala-Transmission"/>
+  </provcim:Model>
+</rdf:RDF>

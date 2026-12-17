@@ -1,0 +1,9 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/frame/Belgovia-Transmission> a provcim:Frame ;
+    dcterms:description "Recognized transmission frame representing the spatial applicability of resources related to the Belgovia transmission grid. Models version describing different elements of the grid fits into."@en ;
+    dcterms:identifier "58e82671-202c-411a-8fd6-f2558e04b244" ;
+    skos:prefLabel "Belgovia-Transmission"@en .
+

@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/AS-SR> a provcim:Assessment ;
+    dcterms:description "Assessment results complying to Simulation Results (SR) profile."@en ;
+    dcterms:identifier "c641056f-691e-4abf-a6d5-749b2234bb43" ;
+    skos:notation "AS-SR" ;
+    skos:prefLabel "Assessment - Simulation Results"@en .
+

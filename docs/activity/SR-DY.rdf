@@ -1,0 +1,8 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <provcim:Modeling rdf:about="https://energy.referencedata.eu/activity/SR-DY">
+    <dcterms:description xml:lang="en">Structural model data complying to Dynamics (DY) profile.</dcterms:description>
+    <dcterms:identifier>04bc264b-1b95-4c5b-a3f8-dabaddd50967</dcterms:identifier>
+    <skos:notation>SR-DY</skos:notation>
+    <skos:prefLabel xml:lang="en">Structural Representation - Dynamics</skos:prefLabel>
+  </provcim:Modeling>
+</rdf:RDF>

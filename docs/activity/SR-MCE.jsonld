@@ -1,0 +1,23 @@
+{
+    "@id": "https://energy.referencedata.eu/activity/SR-MCE",
+    "@type": "https://cim4.eu/ns/provcim#Modeling",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Structural model data complying to Market Congestion Entities (MCE) profile."
+    },
+    "http://purl.org/dc/terms/identifier": "808f0950-d690-401e-bad4-c9e75fc09dd9",
+    "http://www.w3.org/2004/02/skos/core#notation": "SR-MCE",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Structural Representation - Market Congestion Entities"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@dcat": "http://www.w3.org/ns/dcat#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    }
+}

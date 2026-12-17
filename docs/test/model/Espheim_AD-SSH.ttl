@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/Espheim_AD-SSH> a provcim:Model ;
+    dcterms:description "TSO-Espheim Assumed operating conditions complying to Steady-State Hypothesis (SSH) for the Frame Espheim-Transmission."@en ;
+    dcterms:identifier "d6bc21fd-9dba-4f9b-b9eb-0b24a203b138" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/Espheim-Transmission> ;
+    skos:prefLabel "Espheim_AssumptionDefinition-SteadyStateHypothesis."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/TSO-Espheim> .
+

@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/SD-PS> a provcim:Modeling ;
+    dcterms:description "Planned schedule data complying to Power Schedule (PS) profile."@en ;
+    dcterms:identifier "5310570f-9e1e-4808-9e1e-7072b7368f93" ;
+    skos:notation "SD-PS" ;
+    skos:prefLabel "Schedule Definition - Power Schedule"@en .
+

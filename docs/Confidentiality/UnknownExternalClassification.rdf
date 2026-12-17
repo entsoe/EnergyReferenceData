@@ -1,0 +1,9 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <dcterms:RightsStatement rdf:about="https://energy.referencedata.eu/Confidentiality/UnknownExternalClassification">
+    <skos:definition xml:lang="en">The dataset is owned or originated by another organisation, and no confidentiality classification is available to the publishing or cataloguing party. The applicable access rights are therefore not known.</skos:definition>
+    <dcterms:identifier>51378918-8ef6-4cce-9711-4af4539f1ef5</dcterms:identifier>
+    <skos:notation>UNKNOWN_EXTERNAL_CLASSIFICATION</skos:notation>
+    <skos:prefLabel xml:lang="en">Unknown External Classification</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">This value records lack of known classification because responsibility lies with another organisation. It should not be interpreted as permission to disclose the dataset.</skos:scopeNote>
+  </dcterms:RightsStatement>
+</rdf:RDF>

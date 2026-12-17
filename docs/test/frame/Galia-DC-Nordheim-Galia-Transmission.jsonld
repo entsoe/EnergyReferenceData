@@ -1,0 +1,33 @@
+{
+    "@id": "https://energy.referencedata.eu/test/frame/Galia-DC-Nordheim-Galia-Transmission",
+    "@type": "https://cim4.eu/ns/provcim#BoundaryFrame",
+    "https://cim4.eu/ns/provcim#connectsFrame": [
+        {
+            "@id": "https://energy.referencedata.eu/test/frame/Galia-Transmission"
+        },
+        {
+            "@id": "https://energy.referencedata.eu/test/frame/DC-Nordheim-Galia-Transmission"
+        }
+    ],
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Recognized boundary frame as dcterms:spatial between the Galia transmission grid and the DC-Nordheim-Galia HVDC interconnector Frame that a provcim:Model can fit into."
+    },
+    "http://purl.org/dc/terms/identifier": "897def11-c4e3-4439-9bcb-960a41af6ac9",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Galia-DC-Nordheim-Galia-Transmission"
+    },
+    "@context": {
+        "@qudt": "http://qudt.org/schema/qudt/",
+        "@unit": "http://qudt.org/vocab/unit/",
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@geo": "http://www.opengis.net/ont/geosparql#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

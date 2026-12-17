@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/Belgovia_AD-SSH> a provcim:Model ;
+    dcterms:description "TSO-Belgovia Assumed operating conditions complying to Steady-State Hypothesis (SSH) for the Frame Belgovia-Transmission."@en ;
+    dcterms:identifier "13d64825-6a97-4377-9a9e-b953935cc57d" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/Belgovia-Transmission> ;
+    skos:prefLabel "Belgovia_AssumptionDefinition-SteadyStateHypothesis."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/TSO-Belgovia> .
+

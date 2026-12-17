@@ -1,0 +1,7 @@
+<rdf:RDF xmlns:qudt="http://qudt.org/schema/qudt/" xmlns:unit="http://qudt.org/vocab/unit/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:geo="http://www.opengis.net/ont/geosparql#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <provcim:Frame rdf:about="https://energy.referencedata.eu/test/frame/Portheim-Transmission">
+    <dcterms:description xml:lang="en">Recognized transmission frame representing the spatial applicability of resources related to the Portheim transmission grid. Models version describing different elements of the grid fits into.</dcterms:description>
+    <dcterms:identifier>630d8bc5-cdae-4f2b-8714-52a3a9479e2b</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">Portheim-Transmission</skos:prefLabel>
+  </provcim:Frame>
+</rdf:RDF>

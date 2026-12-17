@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/SR-OP> a provcim:Modeling ;
+    dcterms:description "Structural model data complying to Equipment Operation (OP) profile."@en ;
+    dcterms:identifier "35b1d328-b0cb-4579-a63e-7b44aed0a90c" ;
+    skos:notation "SR-OP" ;
+    skos:prefLabel "Structural Representation - Equipment Operation"@en .
+

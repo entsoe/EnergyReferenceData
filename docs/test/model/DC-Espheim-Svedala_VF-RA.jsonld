@@ -1,0 +1,28 @@
+{
+    "@id": "https://energy.referencedata.eu/test/model/DC-Espheim-Svedala_VF-RA",
+    "@type": "https://cim4.eu/ns/provcim#Model",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "DC-Espheim-Svedala Verification results for Remedial Action (RA) for the Frame DC-Espheim-Svedala-Transmission."
+    },
+    "http://purl.org/dc/terms/identifier": "003f6a11-99e9-4d39-b808-081820384faf",
+    "https://cim4.eu/ns/provcim#modelAuthority": {
+        "@id": "https://energy.referencedata.eu/test/party/DCSO-Espheim-Svedala"
+    },
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "DC-Espheim-Svedala_Verification-RemedialAction."
+    },
+    "http://purl.org/dc/terms/spatial": {
+        "@id": "https://energy.referencedata.eu/test/frame/DC-Espheim-Svedala-Transmission"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

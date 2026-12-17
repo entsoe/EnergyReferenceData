@@ -1,0 +1,10 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <dcterms:RightsStatement rdf:about="https://energy.referencedata.eu/Confidentiality/Public">
+    <skos:definition xml:lang="en">Dataset is publicly accessible and may be made available without confidentiality restriction, subject to the applicable license and any other legal obligations.</skos:definition>
+    <skos:exactMatch rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
+    <dcterms:identifier>91797843-ebb8-4f55-9b76-243e53f49092</dcterms:identifier>
+    <skos:notation>PUBLIC</skos:notation>
+    <skos:prefLabel xml:lang="en">Public</skos:prefLabel>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
+  </dcterms:RightsStatement>
+</rdf:RDF>

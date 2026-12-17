@@ -1,0 +1,9 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <provcim:Model rdf:about="https://energy.referencedata.eu/test/model/Britheim_VF-SV">
+    <dcterms:description xml:lang="en">TSO-Britheim Verification results for State Variables (SV) for the Frame Britheim-Transmission.</dcterms:description>
+    <dcterms:identifier>026fb83d-cd84-40f4-a6ed-98a1a1d75ee8</dcterms:identifier>
+    <provcim:modelAuthority rdf:resource="https://energy.referencedata.eu/test/party/TSO-Britheim"/>
+    <skos:prefLabel xml:lang="en">Britheim_Verification-StateVariables.</skos:prefLabel>
+    <dcterms:spatial rdf:resource="https://energy.referencedata.eu/test/frame/Britheim-Transmission"/>
+  </provcim:Model>
+</rdf:RDF>

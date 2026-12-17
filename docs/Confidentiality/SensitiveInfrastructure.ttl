@@ -1,0 +1,16 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/Confidentiality/SensitiveInfrastructure> a dcterms:RightsStatement ;
+    dcterms:identifier "251e7f88-dbd3-48e0-aea6-669f8cd67e8c" ;
+    dcterms:isPartOf <https://energy.referencedata.eu/Confidentiality/Sensitive> ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC> ;
+    skos:broader <https://energy.referencedata.eu/Confidentiality/Sensitive> ;
+    skos:definition "Dataset contains information about critical or sensitive infrastructure and shall be protected against unauthorised access, disclosure, or redistribution."@en ;
+    skos:notation "SENSITIVE_INFRASTRUCTURE" ;
+    skos:prefLabel "Sensitive Infrastructure Data"@en ;
+    dcat:applicableLegislation <http://data.europa.eu/eli/dir/2022/2555/oj>,
+        <http://data.europa.eu/eli/dir/2022/2557/oj>,
+        <https://lovdata.no/dokument/NL/lov/2018-06-01-24> .
+

@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/Svedala_VF-RAS> a provcim:Model ;
+    dcterms:description "TSO-Svedala Verification results for Remedial Action Schedule (RAS) for the Frame Svedala-Transmission."@en ;
+    dcterms:identifier "c82f2b35-87b7-4eaf-af0f-7a4f6a23e88b" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/Svedala-Transmission> ;
+    skos:prefLabel "Svedala_Verification-RemedialActionSchedule."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/TSO-Svedala> .
+

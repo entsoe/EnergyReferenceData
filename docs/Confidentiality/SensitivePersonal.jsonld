@@ -1,0 +1,36 @@
+{
+    "@id": "https://energy.referencedata.eu/Confidentiality/SensitivePersonal",
+    "@type": "http://purl.org/dc/terms/RightsStatement",
+    "http://www.w3.org/ns/dcat#applicableLegislation": {
+        "@id": "http://data.europa.eu/eli/reg/2016/679/oj"
+    },
+    "http://www.w3.org/2004/02/skos/core#broadMatch": {
+        "@id": "http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC"
+    },
+    "http://www.w3.org/2004/02/skos/core#definition": {
+        "@language": "en",
+        "@value": "Dataset contains personal data, including special categories of personal data, and shall be processed in accordance with Regulation (EU) 2016/679 (GDPR), including strict controls on access, processing, disclosure, and retention."
+    },
+    "http://purl.org/dc/terms/identifier": "ec8c443e-edab-4256-80b2-4a7824f754ab",
+    "http://purl.org/dc/terms/isPartOf": {
+        "@id": "https://energy.referencedata.eu/Confidentiality/Sensitive"
+    },
+    "http://www.w3.org/2004/02/skos/core#notation": "SENSITIVE_PERSONAL_DATA",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Sensitive Personal Data"
+    },
+    "http://www.w3.org/2004/02/skos/core#scopeNote": {
+        "@language": "en",
+        "@value": "Includes special categories of personal data as defined in Article 9 of Regulation (EU) 2016/679 (GDPR)."
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@owl": "http://www.w3.org/2002/07/owl#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

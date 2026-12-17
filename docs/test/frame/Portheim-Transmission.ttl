@@ -1,0 +1,9 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/frame/Portheim-Transmission> a provcim:Frame ;
+    dcterms:description "Recognized transmission frame representing the spatial applicability of resources related to the Portheim transmission grid. Models version describing different elements of the grid fits into."@en ;
+    dcterms:identifier "630d8bc5-cdae-4f2b-8714-52a3a9479e2b" ;
+    skos:prefLabel "Portheim-Transmission"@en .
+

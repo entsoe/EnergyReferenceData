@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/Espheim_VF-CO> a provcim:Model ;
+    dcterms:description "TSO-Espheim Verification results for Contingency (CO) for the Frame Espheim-Transmission."@en ;
+    dcterms:identifier "9330589b-9ba1-4b34-931b-5eca4dfc4fe5" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/Espheim-Transmission> ;
+    skos:prefLabel "Espheim_Verification-Contingency."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/TSO-Espheim> .
+

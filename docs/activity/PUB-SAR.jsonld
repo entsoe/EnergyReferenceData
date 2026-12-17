@@ -1,0 +1,23 @@
+{
+    "@id": "https://energy.referencedata.eu/activity/PUB-SAR",
+    "@type": "https://cim4.eu/ns/provcim#Transaction",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Published authoritative data complying to Security Analysis Results (SAR) profile."
+    },
+    "http://purl.org/dc/terms/identifier": "8b4c38ea-0a99-4dca-b4af-7f79f235bfd1",
+    "http://www.w3.org/2004/02/skos/core#notation": "PUB-SAR",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Publication - Security Analysis Results"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@dcat": "http://www.w3.org/ns/dcat#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    }
+}

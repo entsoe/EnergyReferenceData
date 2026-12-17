@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/VF-PSP> a provcim:Assessment ;
+    dcterms:description "Verification results for Power System Project (PSP)."@en ;
+    dcterms:identifier "47fa8c6f-8819-489b-8b8e-10696503ea98" ;
+    skos:notation "VF-PSP" ;
+    skos:prefLabel "Verification - Power System Project"@en .
+

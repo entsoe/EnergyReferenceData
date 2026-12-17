@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/PUB-SM> a provcim:Transaction ;
+    dcterms:description "Published authoritative data complying to Sensitivity Matrix (SM) profile."@en ;
+    dcterms:identifier "51f06006-8b2d-4d7d-a8ff-d38bbdb2d372" ;
+    skos:notation "PUB-SM" ;
+    skos:prefLabel "Publication - Sensitivity Matrix"@en .
+

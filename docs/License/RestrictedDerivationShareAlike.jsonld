@@ -1,0 +1,32 @@
+{
+    "@id": "https://energy.referencedata.eu/License/RestrictedDerivationShareAlike",
+    "@type": "http://purl.org/dc/terms/LicenseDocument",
+    "http://www.w3.org/2004/02/skos/core#definition": {
+        "@language": "en",
+        "@value": "Dataset may only be used to derive another dataset. Any derived dataset shall remain subject to the same or equivalent restrictions as the original dataset."
+    },
+    "http://www.w3.org/2004/02/skos/core#notation": "RESTRICTED-DERIVATION-SA",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Restricted - Derivation Share Alike"
+    },
+    "http://www.w3.org/2002/07/owl#sameAs": {
+        "@id": "https://opendatacommons.org/licenses/odbl/"
+    },
+    "http://www.w3.org/2004/02/skos/core#scopeNote": {
+        "@language": "en",
+        "@value": "This concept captures a restrictive share-alike pattern for derived datasets. The closest well-known public analogue is ODbL, but this concept is stricter and is normally governed by bespoke contractual terms."
+    },
+    "http://purl.org/dc/terms/source": {
+        "@id": "https://opendatacommons.org/licenses/odbl/"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@owl": "http://www.w3.org/2002/07/owl#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

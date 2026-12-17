@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/AD-SET> a provcim:Modeling ;
+    dcterms:description "Assumed operating conditions complying to Simulation Settings (SET) profile."@en ;
+    dcterms:identifier "f9f738b8-77f8-4320-97a1-58c7ff52ef1e" ;
+    skos:notation "AD-SET" ;
+    skos:prefLabel "Assumption Definition - Simulation Settings"@en .
+

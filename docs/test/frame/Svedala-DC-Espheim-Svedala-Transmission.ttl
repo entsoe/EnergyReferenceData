@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/frame/Svedala-DC-Espheim-Svedala-Transmission> a provcim:BoundaryFrame ;
+    dcterms:description "Recognized boundary frame as dcterms:spatial between the Svedala transmission grid and the DC-Espheim-Svedala HVDC interconnector Frame that a provcim:Model can fit into."@en ;
+    dcterms:identifier "dd715bb8-66d5-4dae-8f9b-3d4fbf52c1d6" ;
+    skos:prefLabel "Svedala-DC-Espheim-Svedala-Transmission"@en ;
+    provcim:connectsFrame <https://energy.referencedata.eu/test/frame/DC-Espheim-Svedala-Transmission>,
+        <https://energy.referencedata.eu/test/frame/Svedala-Transmission> .
+

@@ -1,0 +1,15 @@
+@prefix cim: <https://cim.ucaiug.io/ns#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix nc: <https://cim4.eu/ns/nc#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/party/DCSO-Nordheim-Galia> a prov:Agent,
+        nc:DirectCurrentSystemOperator ;
+    dcterms:description "Recognized party representing the post of operating the joint entity for the DC-Nordheim-Galia HVDC interconnector,"@en ;
+    dcterms:identifier "a1211023-b0a3-4d43-8876-183e6a5ea46a" ;
+    skos:prefLabel "DCSO-Nordheim-Galia"@en ;
+    cim:IdentifiedObject.description "Joint operating entity post and function performed for the DC-Nordheim-Galia HVDC interconnector between Nordheim and Galia" ;
+    cim:IdentifiedObject.mRID "a1211023-b0a3-4d43-8876-183e6a5ea46a" ;
+    cim:IdentifiedObject.name "DCSO-Nordheim-Galia" .
+

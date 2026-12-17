@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/SR-DY> a provcim:Modeling ;
+    dcterms:description "Structural model data complying to Dynamics (DY) profile."@en ;
+    dcterms:identifier "04bc264b-1b95-4c5b-a3f8-dabaddd50967" ;
+    skos:notation "SR-DY" ;
+    skos:prefLabel "Structural Representation - Dynamics"@en .
+

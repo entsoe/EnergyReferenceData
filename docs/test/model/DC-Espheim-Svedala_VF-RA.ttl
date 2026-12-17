@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/DC-Espheim-Svedala_VF-RA> a provcim:Model ;
+    dcterms:description "DC-Espheim-Svedala Verification results for Remedial Action (RA) for the Frame DC-Espheim-Svedala-Transmission."@en ;
+    dcterms:identifier "003f6a11-99e9-4d39-b808-081820384faf" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/DC-Espheim-Svedala-Transmission> ;
+    skos:prefLabel "DC-Espheim-Svedala_Verification-RemedialAction."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/DCSO-Espheim-Svedala> .
+

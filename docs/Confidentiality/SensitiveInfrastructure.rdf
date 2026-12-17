@@ -1,0 +1,14 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <dcterms:RightsStatement rdf:about="https://energy.referencedata.eu/Confidentiality/SensitiveInfrastructure">
+    <dcat:applicableLegislation rdf:resource="http://data.europa.eu/eli/dir/2022/2557/oj"/>
+    <dcat:applicableLegislation rdf:resource="http://data.europa.eu/eli/dir/2022/2555/oj"/>
+    <dcat:applicableLegislation rdf:resource="https://lovdata.no/dokument/NL/lov/2018-06-01-24"/>
+    <skos:broadMatch rdf:resource="http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC"/>
+    <skos:broader rdf:resource="https://energy.referencedata.eu/Confidentiality/Sensitive"/>
+    <skos:definition xml:lang="en">Dataset contains information about critical or sensitive infrastructure and shall be protected against unauthorised access, disclosure, or redistribution.</skos:definition>
+    <dcterms:identifier>251e7f88-dbd3-48e0-aea6-669f8cd67e8c</dcterms:identifier>
+    <dcterms:isPartOf rdf:resource="https://energy.referencedata.eu/Confidentiality/Sensitive"/>
+    <skos:notation>SENSITIVE_INFRASTRUCTURE</skos:notation>
+    <skos:prefLabel xml:lang="en">Sensitive Infrastructure Data</skos:prefLabel>
+  </dcterms:RightsStatement>
+</rdf:RDF>

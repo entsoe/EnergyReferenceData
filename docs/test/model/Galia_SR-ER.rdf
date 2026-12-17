@@ -1,0 +1,9 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <provcim:Model rdf:about="https://energy.referencedata.eu/test/model/Galia_SR-ER">
+    <dcterms:description xml:lang="en">TSO-Galia Structural model data complying to Equipment Reliability (ER) for the Frame Galia-Transmission.</dcterms:description>
+    <dcterms:identifier>1bb76e95-a59d-4aa6-9399-5ad4a763db87</dcterms:identifier>
+    <provcim:modelAuthority rdf:resource="https://energy.referencedata.eu/test/party/TSO-Galia"/>
+    <skos:prefLabel xml:lang="en">Galia_StructuralRepresentation-EquipmentReliability.</skos:prefLabel>
+    <dcterms:spatial rdf:resource="https://energy.referencedata.eu/test/frame/Galia-Transmission"/>
+  </provcim:Model>
+</rdf:RDF>

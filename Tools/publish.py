@@ -6,6 +6,7 @@ from datetime import datetime
 from html import escape
 import sys
 
+from publish_resources import publish_resource_dataset
 from site_templates import (
     redirect_html_template,
     table_row_html_template,
@@ -314,11 +315,23 @@ def main(html_only=False):
           encoding="utf-8"
       )
 
+  # General reference datasets (activities, licenses, profiles, test data, ...),
+  # moved here from ReliCapGrid so that ERD is their master.
+  resource_files = sorted(Path("../ReferenceData").glob("*/*.xml"))
+  for source in resource_files:
+    # Always published in full: these datasets are small, so --html-only
+    # still produces their per-resource files.
+    meta, count = publish_resource_dataset(
+        source, publish_item, publication_base_path, format_date, html_only=False
+    )
+    total_concepts += count
+    frontpage_rows += table_row_html_template.format(**meta)
+
   print(f"Generating frontpage to {publication_base_path}")
   Path(publication_base_path).joinpath(
       "index.html"
   ).write_text(
-      frontpage(frontpage_rows, len(data_to_publish), f"{total_concepts:,}"),
+      frontpage(frontpage_rows, len(data_to_publish) + len(resource_files), f"{total_concepts:,}"),
       encoding="utf-8"
   )
   print("Done")

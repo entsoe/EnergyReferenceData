@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/Espheim_SR-RA> a provcim:Model ;
+    dcterms:description "TSO-Espheim Structural model data complying to Remedial Action (RA) for the Frame Espheim-Transmission."@en ;
+    dcterms:identifier "e0cae1fd-7734-4347-9121-d76ca51b18a5" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/Espheim-Transmission> ;
+    skos:prefLabel "Espheim_StructuralRepresentation-RemedialAction."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/TSO-Espheim> .
+

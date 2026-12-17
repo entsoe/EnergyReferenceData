@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/AC-MA> a provcim:Modeling ;
+    dcterms:description "Analytical results complying to Monitoring Area (MA) profile."@en ;
+    dcterms:identifier "89891fc4-1a25-480f-a4e8-971957ec707f" ;
+    skos:notation "AC-MA" ;
+    skos:prefLabel "Analytical Computation - Monitoring Area"@en .
+

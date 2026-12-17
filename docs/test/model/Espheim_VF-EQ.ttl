@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/Espheim_VF-EQ> a provcim:Model ;
+    dcterms:description "TSO-Espheim Verification results for Core Equipment (EQ) for the Frame Espheim-Transmission."@en ;
+    dcterms:identifier "80482cab-146e-46ac-9fc4-fbf5cc929fe7" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/Espheim-Transmission> ;
+    skos:prefLabel "Espheim_Verification-EquipmentCore."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/TSO-Espheim> .
+

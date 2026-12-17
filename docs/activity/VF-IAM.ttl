@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/VF-IAM> a provcim:Assessment ;
+    dcterms:description "Verification results for Impact Assessment Matrix (IAM)."@en ;
+    dcterms:identifier "ba45a7c2-49fb-4fc7-a861-510a704feb0f" ;
+    skos:notation "VF-IAM" ;
+    skos:prefLabel "Verification - Impact Assessment Matrix"@en .
+

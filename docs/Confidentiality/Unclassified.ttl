@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/Confidentiality/Unclassified> a dcterms:RightsStatement ;
+    dcterms:identifier "ef58471e-08a0-4c8b-b488-3e5ef4a21422" ;
+    skos:definition "No confidentiality classification has been assigned to the dataset."@en ;
+    skos:notation "UNCLASSIFIED" ;
+    skos:prefLabel "Unclassified"@en ;
+    skos:scopeNote "This value records that classification has not been performed. It does not by itself imply public, restricted, or non-public access."@en .
+

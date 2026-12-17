@@ -1,0 +1,28 @@
+{
+    "@id": "https://energy.referencedata.eu/test/model/DC-Espheim-Svedala_AC-TP",
+    "@type": "https://cim4.eu/ns/provcim#Model",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "DC-Espheim-Svedala Analytical results complying to Topology (TP) for the Frame DC-Espheim-Svedala-Transmission."
+    },
+    "http://purl.org/dc/terms/identifier": "db8ff34d-7f85-4ed5-aa83-a839b5c40b82",
+    "https://cim4.eu/ns/provcim#modelAuthority": {
+        "@id": "https://energy.referencedata.eu/test/party/DCSO-Espheim-Svedala"
+    },
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "DC-Espheim-Svedala_AnalyticalComputation-Topology."
+    },
+    "http://purl.org/dc/terms/spatial": {
+        "@id": "https://energy.referencedata.eu/test/frame/DC-Espheim-Svedala-Transmission"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@dcat": "http://www.w3.org/ns/dcat#"
+    }
+}

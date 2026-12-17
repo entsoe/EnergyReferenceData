@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/VF-AS> a provcim:Assessment ;
+    dcterms:description "Verification results for Availability Schedule (AS)."@en ;
+    dcterms:identifier "40df8eb6-ab53-4d0b-81a2-d0aa9d9a02c3" ;
+    skos:notation "VF-AS" ;
+    skos:prefLabel "Verification - Availability Schedule"@en .
+

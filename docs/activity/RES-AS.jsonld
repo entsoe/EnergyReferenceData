@@ -1,0 +1,23 @@
+{
+    "@id": "https://energy.referencedata.eu/activity/RES-AS",
+    "@type": "https://cim4.eu/ns/provcim#Transaction",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Formal response complying to Availability Schedule (AS) profile."
+    },
+    "http://purl.org/dc/terms/identifier": "6c1cc461-9420-4d36-9ee3-36a40ccfdedf",
+    "http://www.w3.org/2004/02/skos/core#notation": "RES-AS",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Response - Availability Schedule"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@dcat": "http://www.w3.org/ns/dcat#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    }
+}

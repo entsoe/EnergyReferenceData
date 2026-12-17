@@ -1,0 +1,11 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:nc="https://cim4.eu/ns/nc#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:cim="https://cim.ucaiug.io/ns#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <prov:Agent rdf:about="https://energy.referencedata.eu/test/party/TSO-Portheim">
+    <cim:IdentifiedObject.description>Transmission System Operator (TSO) post and function performed by Portheim</cim:IdentifiedObject.description>
+    <cim:IdentifiedObject.mRID>476ea5f3-6315-4738-bbbc-c3a652c568d2</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>TSO-Portheim</cim:IdentifiedObject.name>
+    <dcterms:description xml:lang="en">Recognized party acting as the transmission system operator for Portheim.</dcterms:description>
+    <dcterms:identifier>476ea5f3-6315-4738-bbbc-c3a652c568d2</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">TSO-Portheim</skos:prefLabel>
+    <rdf:type rdf:resource="https://cim4.eu/ns/nc#TransmissionSystemOperator"/>
+  </prov:Agent>
+</rdf:RDF>

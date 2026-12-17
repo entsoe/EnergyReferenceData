@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/AC-IAM> a provcim:Modeling ;
+    dcterms:description "Analytical results complying to Impact Assessment Matrix (IAM) profile."@en ;
+    dcterms:identifier "7320c336-ef3b-407a-ac9b-6e5a1a64cc32" ;
+    skos:notation "AC-IAM" ;
+    skos:prefLabel "Analytical Computation - Impact Assessment Matrix"@en .
+

@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/Belgovia_AC-SV> a provcim:Model ;
+    dcterms:description "TSO-Belgovia Analytical results complying to State Variables (SV) for the Frame Belgovia-Transmission."@en ;
+    dcterms:identifier "87321442-0943-4e5b-b2c4-8bad5f86b9c4" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/Belgovia-Transmission> ;
+    skos:prefLabel "Belgovia_AnalyticalComputation-StateVariables."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/TSO-Belgovia> .
+

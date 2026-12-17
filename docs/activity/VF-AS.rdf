@@ -1,0 +1,8 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <provcim:Assessment rdf:about="https://energy.referencedata.eu/activity/VF-AS">
+    <dcterms:description xml:lang="en">Verification results for Availability Schedule (AS).</dcterms:description>
+    <dcterms:identifier>40df8eb6-ab53-4d0b-81a2-d0aa9d9a02c3</dcterms:identifier>
+    <skos:notation>VF-AS</skos:notation>
+    <skos:prefLabel xml:lang="en">Verification - Availability Schedule</skos:prefLabel>
+  </provcim:Assessment>
+</rdf:RDF>

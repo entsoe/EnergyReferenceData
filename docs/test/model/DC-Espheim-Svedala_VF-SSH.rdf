@@ -1,0 +1,9 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <provcim:Model rdf:about="https://energy.referencedata.eu/test/model/DC-Espheim-Svedala_VF-SSH">
+    <dcterms:description xml:lang="en">DC-Espheim-Svedala Verification results for Steady-State Hypothesis (SSH) for the Frame DC-Espheim-Svedala-Transmission.</dcterms:description>
+    <dcterms:identifier>7665baa5-fa69-4ed4-a66a-3396191c30b9</dcterms:identifier>
+    <provcim:modelAuthority rdf:resource="https://energy.referencedata.eu/test/party/DCSO-Espheim-Svedala"/>
+    <skos:prefLabel xml:lang="en">DC-Espheim-Svedala_Verification-SteadyStateHypothesis.</skos:prefLabel>
+    <dcterms:spatial rdf:resource="https://energy.referencedata.eu/test/frame/DC-Espheim-Svedala-Transmission"/>
+  </provcim:Model>
+</rdf:RDF>

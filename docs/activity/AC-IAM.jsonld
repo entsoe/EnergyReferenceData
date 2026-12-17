@@ -1,0 +1,23 @@
+{
+    "@id": "https://energy.referencedata.eu/activity/AC-IAM",
+    "@type": "https://cim4.eu/ns/provcim#Modeling",
+    "http://purl.org/dc/terms/description": {
+        "@language": "en",
+        "@value": "Analytical results complying to Impact Assessment Matrix (IAM) profile."
+    },
+    "http://purl.org/dc/terms/identifier": "7320c336-ef3b-407a-ac9b-6e5a1a64cc32",
+    "http://www.w3.org/2004/02/skos/core#notation": "AC-IAM",
+    "http://www.w3.org/2004/02/skos/core#prefLabel": {
+        "@language": "en",
+        "@value": "Analytical Computation - Impact Assessment Matrix"
+    },
+    "@context": {
+        "@dcterms": "http://purl.org/dc/terms/",
+        "@skos": "http://www.w3.org/2004/02/skos/core#",
+        "@adms": "http://www.w3.org/ns/adms#",
+        "@prov": "http://www.w3.org/ns/prov#",
+        "@dcat": "http://www.w3.org/ns/dcat#",
+        "@provcim": "https://cim4.eu/ns/provcim#",
+        "@rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    }
+}

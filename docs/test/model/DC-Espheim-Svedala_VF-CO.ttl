@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/DC-Espheim-Svedala_VF-CO> a provcim:Model ;
+    dcterms:description "DC-Espheim-Svedala Verification results for Contingency (CO) for the Frame DC-Espheim-Svedala-Transmission."@en ;
+    dcterms:identifier "91c534f6-e5fc-4494-90ba-b5a2ce545e46" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/DC-Espheim-Svedala-Transmission> ;
+    skos:prefLabel "DC-Espheim-Svedala_Verification-Contingency."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/DCSO-Espheim-Svedala> .
+

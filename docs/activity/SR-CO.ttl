@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/SR-CO> a provcim:Modeling ;
+    dcterms:description "Structural model data complying to Contingency (CO) profile."@en ;
+    dcterms:identifier "a3d03b9d-9ec3-479d-8760-cdaaffe8194a" ;
+    skos:notation "SR-CO" ;
+    skos:prefLabel "Structural Representation - Contingency"@en .
+

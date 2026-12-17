@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/SD-RAS> a provcim:Modeling ;
+    dcterms:description "Planned schedule data complying to Remedial Action Schedule (RAS) profile."@en ;
+    dcterms:identifier "59664c83-f813-4df8-88c7-9724c171949e" ;
+    skos:notation "SD-RAS" ;
+    skos:prefLabel "Schedule Definition - Remedial Action Schedule"@en .
+

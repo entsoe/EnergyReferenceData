@@ -1,0 +1,13 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <dcterms:RightsStatement rdf:about="https://energy.referencedata.eu/Confidentiality/MarketSensitive">
+    <dcat:applicableLegislation rdf:resource="http://data.europa.eu/eli/reg/2013/543/oj"/>
+    <dcat:applicableLegislation rdf:resource="http://data.europa.eu/eli/reg/2011/1227/oj"/>
+    <skos:broadMatch rdf:resource="http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC"/>
+    <skos:definition xml:lang="en">Dataset contains commercially or regulatorily sensitive market information, including information that may influence competition, market behaviour, trading positions, prices, or transparency obligations if disclosed inappropriately.</skos:definition>
+    <dcterms:identifier>4cd9b326-1275-4da7-9724-28c5e1deeb87</dcterms:identifier>
+    <dcterms:isPartOf rdf:resource="https://energy.referencedata.eu/Confidentiality/Sensitive"/>
+    <skos:notation>MARKET_SENSITIVE</skos:notation>
+    <skos:prefLabel xml:lang="en">Market Sensitive Data</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Includes inside information as defined in REMIT. Some data may be confidential prior to publication but become mandatory public under transparency obligations.</skos:scopeNote>
+  </dcterms:RightsStatement>
+</rdf:RDF>

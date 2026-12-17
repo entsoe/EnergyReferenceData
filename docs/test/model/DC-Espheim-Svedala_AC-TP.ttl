@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/DC-Espheim-Svedala_AC-TP> a provcim:Model ;
+    dcterms:description "DC-Espheim-Svedala Analytical results complying to Topology (TP) for the Frame DC-Espheim-Svedala-Transmission."@en ;
+    dcterms:identifier "db8ff34d-7f85-4ed5-aa83-a839b5c40b82" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/DC-Espheim-Svedala-Transmission> ;
+    skos:prefLabel "DC-Espheim-Svedala_AnalyticalComputation-Topology."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/DCSO-Espheim-Svedala> .
+

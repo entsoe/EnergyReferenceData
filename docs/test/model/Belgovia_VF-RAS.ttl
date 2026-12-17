@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/Belgovia_VF-RAS> a provcim:Model ;
+    dcterms:description "TSO-Belgovia Verification results for Remedial Action Schedule (RAS) for the Frame Belgovia-Transmission."@en ;
+    dcterms:identifier "124a5af6-51ec-4b9c-99a7-1d0cd140304b" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/Belgovia-Transmission> ;
+    skos:prefLabel "Belgovia_Verification-RemedialActionSchedule."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/TSO-Belgovia> .
+

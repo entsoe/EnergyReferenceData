@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/SR-AE> a provcim:Modeling ;
+    dcterms:description "Structural model data complying to Assessed Element (AE) profile."@en ;
+    dcterms:identifier "a5fa7e0f-1a84-4693-8f5c-2e57e30d7e44" ;
+    skos:notation "SR-AE" ;
+    skos:prefLabel "Structural Representation - Assessed Element"@en .
+

@@ -1,0 +1,9 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:provcim="https://cim4.eu/ns/provcim#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <provcim:Model rdf:about="https://energy.referencedata.eu/test/model/Nordheim_AC-SV">
+    <dcterms:description xml:lang="en">TSO-Nordheim Analytical results complying to State Variables (SV) for the Frame Nordheim-Transmission.</dcterms:description>
+    <dcterms:identifier>28fa8eac-1001-4f85-80a6-b93f5dd6cf5d</dcterms:identifier>
+    <provcim:modelAuthority rdf:resource="https://energy.referencedata.eu/test/party/TSO-Nordheim"/>
+    <skos:prefLabel xml:lang="en">Nordheim_AnalyticalComputation-StateVariables.</skos:prefLabel>
+    <dcterms:spatial rdf:resource="https://energy.referencedata.eu/test/frame/Nordheim-Transmission"/>
+  </provcim:Model>
+</rdf:RDF>

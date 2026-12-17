@@ -1,0 +1,11 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/model/Svedala_AD-SSI> a provcim:Model ;
+    dcterms:description "TSO-Svedala Assumed operating conditions complying to Steady State Instruction (SSI) for the Frame Svedala-Transmission."@en ;
+    dcterms:identifier "42c1f4c3-c0b1-4ac4-9a85-70f51efb232f" ;
+    dcterms:spatial <https://energy.referencedata.eu/test/frame/Svedala-Transmission> ;
+    skos:prefLabel "Svedala_AssumptionDefinition-SteadyStateInstruction."@en ;
+    provcim:modelAuthority <https://energy.referencedata.eu/test/party/TSO-Svedala> .
+

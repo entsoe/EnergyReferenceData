@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix provcim: <https://cim4.eu/ns/provcim#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/activity/VF-EQ> a provcim:Assessment ;
+    dcterms:description "Verification results for Core Equipment (EQ)."@en ;
+    dcterms:identifier "441835fe-8a39-4d0e-b6c0-935266138da9" ;
+    skos:notation "VF-EQ" ;
+    skos:prefLabel "Verification - Core Equipment"@en .
+

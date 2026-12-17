@@ -1,0 +1,15 @@
+@prefix cim: <https://cim.ucaiug.io/ns#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix nc: <https://cim4.eu/ns/nc#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://energy.referencedata.eu/test/party/TSO-Svedala> a prov:Agent,
+        nc:TransmissionSystemOperator ;
+    dcterms:description "Recognized party acting as the transmission system operator for Svedala."@en ;
+    dcterms:identifier "b9fbb881-573b-4e98-9b7b-31f00a45ebe0" ;
+    skos:prefLabel "TSO-Svedala"@en ;
+    cim:IdentifiedObject.description "Transmission System Operator (TSO) post and function performed by Svedala" ;
+    cim:IdentifiedObject.mRID "b9fbb881-573b-4e98-9b7b-31f00a45ebe0" ;
+    cim:IdentifiedObject.name "TSO-Svedala" .
+

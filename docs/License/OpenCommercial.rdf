@@ -1,0 +1,10 @@
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:adms="http://www.w3.org/ns/adms#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcat="http://www.w3.org/ns/dcat#">
+  <dcterms:LicenseDocument rdf:about="https://energy.referencedata.eu/License/OpenCommercial">
+    <skos:definition xml:lang="en">Dataset may be published, copied, used, transformed, and incorporated into other datasets, including for commercial purposes.</skos:definition>
+    <skos:notation>OPEN-COMMERCIAL</skos:notation>
+    <skos:prefLabel xml:lang="en">Open - Commercial Use Allowed</skos:prefLabel>
+    <owl:sameAs rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <skos:scopeNote xml:lang="en">This concept is intended for datasets that are openly reusable, including in commercial products and services. Attribution obligations may still apply through the underlying legal license.</skos:scopeNote>
+    <dcterms:source rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+  </dcterms:LicenseDocument>
+</rdf:RDF>
